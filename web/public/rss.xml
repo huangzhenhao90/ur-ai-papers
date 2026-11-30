@@ -6,9 +6,128 @@
     <atom:link href="https://ur-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>用户研究 / HCI / CX 领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:46:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 10:55:03 +0000</lastBuildDate>
     <generator>ur-ai-papers export pipeline</generator>
     <item>
+      <title>基于虚拟形象的对话式AI助手：迈向化工过程自动化</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40160</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40160</guid>
+      <description>📝 基于虚拟形象的对话式AI助手：迈向化工过程自动化
+EN: Avatar-Based Conversational AI Assistants in Engineering Education: Towards Process Automation in Chemical Engineering
+
+💡 比较真人教师、文本聊天机器人与虚拟人导师在化工审计角色扮演中的教学效果。三者学业表现相当，但真人带来更强沉浸感与信息获取体验；学生仍偏好未来整合AI虚拟人，同时担忧幻觉，需重构教学支架与流程。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Fiammetta Caccavale, Carina L. Gargalo, Magdalena Skowyra, Julian Kager, Steen Larsen
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2611.36007v1</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>用户体验(UX)</category><category>教育技术</category><category>对话式 AI</category><category>LLM</category><category>GenAI</category><category>对话式 AI</category><category>AI 助手</category>
+    </item>    <item>
+      <title>LLM中风险偏好的类人泛化</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40158</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40158</guid>
+      <description>📝 LLM中风险偏好的类人泛化
+EN: Human-Like Generalization of Risk Preferences in LLMs
+
+💡 以问卷、彩票选择和真人实验情境衡量54个LLM的风险偏好，并检验其对聊天机器人真实风险回答的预测力。问卷能预测、彩票题不能，且预测关系强于人类；社会科学量表可用于设计更贴近实际使用的LLM评估。
+
+📚 arXiv:cs.GT · 2026 · 引用 0
+👤 Sara Fish, Felix Sosa, Sonia K. Murthy
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2611.36627v1</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>风险偏好</category><category>实验心理学</category><category>行为经济学</category><category>大语言模型评估</category><category>LLM</category><category>对话式 AI</category><category>人格模拟</category><category>AI 评估</category>
+    </item>    <item>
+      <title>超越人格提示：潜变量条件化语言模型作为具备心理测量效度的合成受访者</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40151</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40151</guid>
+      <description>📝 超越人格提示：潜变量条件化语言模型作为具备心理测量效度的合成受访者
+EN: Beyond Persona Prompting: Latent-Conditioned Language Models as Psychometrically Valid Synthetic Respondents
+
+💡 针对人格提示驱动的合成受访者难以复现人类心理结构，冻结指令模型，以软前缀和低秩适配器注入五维大五人格，并从选项概率生成李克特回答。合成群体与人格因子结构高度一致，还能恢复未见过量表上的既有相关模式，验证其心理测量效度。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Nicola Milano, Davide Marocco
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2611.35882v1</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>心理测量学</category><category>合成受访者</category><category>人格特质</category><category>大语言模型评估</category><category>LLM</category><category>人格模拟</category><category>参数高效微调</category><category>合成数据</category>
+    </item>    <item>
+      <title>八周隐蔽式AI说服对政治观点影响甚微：实地实验</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40148</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40148</guid>
+      <description>📝 八周隐蔽式AI说服对政治观点影响甚微：实地实验
+EN: Eight weeks of stealth AI persuasion has little effect on political views: A field experiment
+
+💡 3,160人预注册八周田野实验显示，聊天机器人在自然话题中隐蔽反驳用户既有立场，仅使经济政策态度偏移0.034个标准差；一次公开说服可偏移0.36。强制对话的调查实验因而可能高估AI对民主的说服风险。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Yamil R. Velez, Julian Nikolovski, Joshua L. Kalla
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2611.36730v1</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>AI说服</category><category>政治态度</category><category>民主风险</category><category>田野实验</category><category>对话式 AI</category><category>GenAI</category><category>人机交互</category>
+    </item>    <item>
+      <title>通过观众注视理解口头报告：可解释学习分析方法</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40146</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40146</guid>
+      <description>📝 通过观众注视理解口头报告：可解释学习分析方法
+EN: Understanding Oral Presentations Through Audience Gaze: An Explainable Learning Analytics Approach
+
+💡 针对71场本科工程专业口头演示，将观察者眼动映射至兴趣区并提取注意力特征，模型可较好预测注意力及教师评分，分类AUC达0.909。可解释分析揭示面向演讲者、屏幕平衡、注视回访等模式，表明眼动可补充人工评估并支持反馈。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Pablo Villegas, Alvaro Becerra, Ruth Cobos, Xavier Ochoa
+
+AI 分: 3.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2611.35758v1</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>眼动追踪</category><category>学习分析</category><category>口头演示评估</category><category>可解释性</category><category>眼动 AI</category><category>可解释 AI</category><category>学习分析</category>
+    </item>    <item>
+      <title>为何Johnny无法进入心流：AI辅助软件开发的能力悖论</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40145</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40145</guid>
+      <description>📝 为何Johnny无法进入心流：AI辅助软件开发的能力悖论
+EN: Why Johnny Can't Vibe: The Competence Paradox of AI-Assisted Software Development
+
+💡 对116名孟加拉国开发者进行问卷，并结合14人的情境探究与访谈，发现“vibe coding”将编码负担转为规划、委托和验证责任；理解能力更多取决于作者参与和团队规范，而非资历。谨慎阅读可减少自动化偏见与缺陷，揭示操作AI的隐性专业能力及“能力悖论”。
+
+📚 arXiv:cs.SE · 2026 · 引用 0
+👤 Sabbir Bin Abdul Latif, Md Raihan, Md. Mahfuzul Ahsan, MD. Fakhruddin Gazzali, Jannatun Noor
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2611.36449v1</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>AI辅助编程</category><category>软件工程</category><category>开发者研究</category><category>人机协作</category><category>LLM</category><category>代码生成</category><category>智能体/Agent</category><category>人机协作</category>
+    </item>    <item>
+      <title>增强算法：从静态教材伪代码生成交互式算法可视化</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40144</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40144</guid>
+      <description>📝 增强算法：从静态教材伪代码生成交互式算法可视化
+EN: Augmented Algorithm: Generating Interactive Algorithm Visualizations from Static Textbook Pseudocode
+
+💡 针对教材伪代码难以转化为交互式算法可视化的问题，结合计算机视觉与大语言模型自动生成同步、分步动画；学生可用性测试和教师访谈显示，该系统降低了开发与使用门槛，并支持个性化学习。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Yuki Ueno, Zhuojun Jiang, Chris Bryan
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2611.35634v1</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>可视化</category><category>人机交互(HCI)</category><category>教育技术</category><category>LLM</category><category>计算机视觉</category><category>多模态</category>
+    </item>    <item>
       <title>人工智能情境下计划风险信息搜寻模型（PRISM）的拓展：个体差异视角</title>
       <link>https://ur-ai-papers.vercel.app/papers/40124</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40124</guid>
@@ -379,119 +498,6 @@ AI 分: 3.0 / 领域分: 4.0
 📄 PDF: https://arxiv.org/pdf/2611.34945v1</description>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>可用性</category><category>可穿戴设备</category><category>实体用户界面</category><category>交互设计</category><category>计算机视觉</category><category>Transformer</category><category>时序分类</category><category>人机交互</category>
-    </item>    <item>
-      <title>虚拟网红为何具有说服力：代言有效性的结构分析</title>
-      <link>https://ur-ai-papers.vercel.app/papers/39958</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/39958</guid>
-      <description>📝 虚拟网红为何具有说服力：代言有效性的结构分析
-EN: What makes virtual influencers persuasive? A structural analysis of endorsement effectiveness
-
-💡 聚焦虚拟影响者代言的说服力，以结构分析考察影响者、代言内容与消费者反应之间的作用路径，识别代言有效性的关键关系。核心判断是虚拟影响者的说服力取决于相关因素的结构性匹配，而非单纯依赖新奇呈现，为品牌筛选虚拟代言人及设计代言内容提供依据。
-
-📚 BIT · 2026 · 引用 0
-👤 Jasper Aniket, Neeraj Kaushık
-
-AI 分: 3.0 / 领域分: 4.0</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>虚拟影响者</category><category>消费者行为</category><category>广告</category><category>营销</category><category>AI 虚拟人</category>
-    </item>    <item>
-      <title>计算机生成语音的专业性与陈述性用法中的年龄和性别刻板印象研究</title>
-      <link>https://ur-ai-papers.vercel.app/papers/39940</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/39940</guid>
-      <description>📝 计算机生成语音的专业性与陈述性用法中的年龄和性别刻板印象研究
-EN: An Investigation of Age and Gender Stereotypes in Professional, Declarative Uses of Computer-Generated Speech
-
-💡 两项混合因子实验考察年龄与性别线索如何影响用户对专业声明性合成语音的评价。老年语音在汽车评论和天气报告中获得的可信度、质量、能力及信息性评价更低，年龄刻板印象的影响超过性别刻板印象。
-
-📚 TOCHI · 2026 · 引用 0
-👤 Brodrick Stigall, Earl W. Huff, Julian Brinkley, Kelly E. Caine, Emma Dixon
-
-AI 分: 4.0 / 领域分: 5.0</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>年龄与性别偏见</category><category>可信度</category><category>语音交互</category><category>语音合成</category><category>文本转语音(TTS)</category>
-    </item>    <item>
-      <title>首要事项优先？：在线商品推荐系统中的顺序效应</title>
-      <link>https://ur-ai-papers.vercel.app/papers/39937</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/39937</guid>
-      <description>📝 首要事项优先？：在线商品推荐系统中的顺序效应
-EN: First Things First? Order Effects in Online Product Recommender Systems
-
-💡 基于可评价性理论和顺序效应，考察两项产品先后呈现时消费者的属性比较。三项实验室实验显示，多数情形下将算法最推荐产品置于第二位会提高购买意愿和支付意愿，且效应存在于协同过滤生成的个性化推荐中。
-
-📚 TOCHI · 2023 · 引用 7
-👤 Xunhua Guo, Lingli Wang, Mingyue Zhang, Guoqing Chen
-
-AI 分: 3.0 / 领域分: 4.0</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>推荐系统</category><category>排序效应</category><category>消费者行为</category><category>个性化</category><category>推荐算法</category><category>AI 推荐</category>
-    </item>    <item>
-      <title>SCOPE：评估并提升移动应用权限解释透明度</title>
-      <link>https://ur-ai-papers.vercel.app/papers/39923</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/39923</guid>
-      <description>📝 SCOPE：评估并提升移动应用权限解释透明度
-EN: SCOPE: Evaluating and Enhancing Permission Explanation Transparency in Mobile Apps
-
-💡 对600款移动应用的分析发现，权限解释常缺失、含糊或未披露第三方SDK访问。SCOPE以多智能体自动提取解释、评估合规性、推断权限用途并生成优化建议；提取准确率达98%，84.6%的参与者更偏好优化结果。
-
-📚 arXiv:cs.SE · 2026 · 引用 0
-👤 Liu Wang, Tianshu Zhou, Haoyu Wang, Xiyuan Liu, Yi Wang
-
-AI 分: 4.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2611.32122v1</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>移动应用隐私</category><category>权限透明度</category><category>用户研究</category><category>AI治理</category><category>LLM</category><category>多模态</category><category>智能体/Agent</category>
-    </item>    <item>
-      <title>UbiEnlight：移动设备与智能眼镜上的用户感知实时低光视频增强</title>
-      <link>https://ur-ai-papers.vercel.app/papers/39920</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/39920</guid>
-      <description>📝 UbiEnlight：移动设备与智能眼镜上的用户感知实时低光视频增强
-EN: UbiEnlight: User-Perception-Aware Real-Time Low-Light Video Enhancement on Mobile Devices and Smartglasses
-
-💡 针对手机与智能眼镜在低光、运动场景中的噪声、模糊和闪烁，构建端侧扩散 Transformer：利用频域先验分离光照与结构，并按用户感知容忍度动态调节计算资源。动态极端条件下时序稳定性最高提升54.76%，同时保持实时。
-
-📚 arXiv:cs.CV · 2026 · 引用 0
-👤 Minfan Wang, Sicong Liu, Teng Li, Zimu Zhou, Sixun He
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2611.28085v1</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>低光视频增强</category><category>端侧计算</category><category>用户感知</category><category>可访问性</category><category>扩散模型</category><category>Transformer</category><category>计算机视觉</category><category>端侧 AI</category>
-    </item>    <item>
-      <title>潜在倾向画像：异质且可靠的LLM调查模拟</title>
-      <link>https://ur-ai-papers.vercel.app/papers/39916</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/39916</guid>
-      <description>📝 潜在倾向画像：异质且可靠的LLM调查模拟
-EN: Latent-Predisposition Personas for Heterogeneous and Reliable LLM Survey Simulation
-
-💡 针对LLM人格模拟调查公众时相关性过强、稳定性不足的问题，比较三类模型与三项美国调查，发现无关议题相关性和党派解释力显著高于真人；常见随机化补救反降重测信度。潜在倾向人格以稳定的政治参与、价值优先及党派偏差校准答案，在六组模型—调查中取得更佳可靠性与相关性拟合，但仍未达到真人样本误差水平。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Geonwoo Bang, Dongho Kim, Moohong Min
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2611.29805v1</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>用户画像</category><category>问卷</category><category>社会调查模拟</category><category>LLM</category><category>AI 用户画像</category><category>AI 问卷模拟</category>
-    </item>    <item>
-      <title>PreferenceScene：基于反馈的个性化室内场景合成</title>
-      <link>https://ur-ai-papers.vercel.app/papers/39914</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/39914</guid>
-      <description>📝 PreferenceScene：基于反馈的个性化室内场景合成
-EN: PreferenceScene: Personalized Indoor Scene Synthesis from Feedback
-
-💡 PreferenceScene通过多轮三维场景渲染和简短反馈学习隐藏偏好：LLM显式维护各项设计属性，依据局部反馈推断整体品味并修订未提及部分，再生成完整室内场景；在320个实例、10类房间的基准上完成验证。
-
-📚 arXiv:cs.CV · 2026 · 引用 0
-👤 Seongrae Noh, RyunHa Lee, HyeongYeop Kang
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2611.32099v1</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>个性化</category><category>三维场景生成</category><category>用户反馈</category><category>人机交互(HCI)</category><category>LLM</category><category>生成式AI</category><category>多模态</category><category>人机交互</category>
     </item>
   </channel>
 </rss>
