@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T18:28:40.123154Z",
+  "generated_at": "2026-12-02T23:41:01.570041Z",
   "totals": {
-    "papers_indexed": 33969,
-    "papers_scored": 18566,
-    "papers_ai_relevant": 2378
+    "papers_indexed": 34049,
+    "papers_scored": 18638,
+    "papers_ai_relevant": 2386
   },
   "journals": [
     {
@@ -20,8 +20,8 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/computers-in-human-behavior",
-      "papers_indexed": 6507,
-      "papers_ai_relevant": 404
+      "papers_indexed": 6529,
+      "papers_ai_relevant": 407
     },
     {
       "abbr": "TOCHI",
@@ -63,7 +63,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies",
-      "papers_indexed": 2029,
+      "papers_indexed": 2030,
       "papers_ai_relevant": 261
     },
     {
@@ -77,8 +77,8 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/interacting-with-computers",
-      "papers_indexed": 741,
-      "papers_ai_relevant": 38
+      "papers_indexed": 742,
+      "papers_ai_relevant": 39
     },
     {
       "abbr": "TiiS",
@@ -92,7 +92,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://dl.acm.org/journal/tiis",
-      "papers_indexed": 301,
+      "papers_indexed": 302,
       "papers_ai_relevant": 123
     },
     {
@@ -107,7 +107,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.tandfonline.com/journals/tbit20",
-      "papers_indexed": 1984,
+      "papers_indexed": 1993,
       "papers_ai_relevant": 235
     },
     {
@@ -122,7 +122,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://direct.mit.edu/desi",
-      "papers_indexed": 410,
+      "papers_indexed": 412,
       "papers_ai_relevant": 1
     },
     {
@@ -136,7 +136,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221036",
-      "papers_indexed": 831,
+      "papers_indexed": 838,
       "papers_ai_relevant": 68
     },
     {
@@ -151,7 +151,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://academic.oup.com/jcr",
-      "papers_indexed": 2504,
+      "papers_indexed": 2505,
       "papers_ai_relevant": 14
     },
     {
@@ -166,7 +166,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/loi/jmx",
-      "papers_indexed": 2347,
+      "papers_indexed": 2350,
       "papers_ai_relevant": 17
     },
     {
@@ -181,7 +181,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/loi/mrj",
-      "papers_indexed": 2489,
+      "papers_indexed": 2492,
       "papers_ai_relevant": 15
     },
     {
@@ -210,7 +210,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://onlinelibrary.wiley.com/journal/15327663",
-      "papers_indexed": 1134,
+      "papers_indexed": 1136,
       "papers_ai_relevant": 21
     },
     {
@@ -224,7 +224,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://link.springer.com/journal/11747",
-      "papers_indexed": 1632,
+      "papers_indexed": 1634,
       "papers_ai_relevant": 21
     },
     {
@@ -239,7 +239,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/loi/jsr",
-      "papers_indexed": 762,
+      "papers_indexed": 763,
       "papers_ai_relevant": 40
     },
     {
@@ -269,7 +269,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://onlinelibrary.wiley.com/journal/17456606",
-      "papers_indexed": 733,
+      "papers_indexed": 737,
       "papers_ai_relevant": 9
     },
     {
@@ -284,7 +284,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/journal-of-retailing",
-      "papers_indexed": 950,
+      "papers_indexed": 952,
       "papers_ai_relevant": 9
     },
     {
@@ -314,7 +314,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.warc.com/journalissue/JAR",
-      "papers_indexed": 1192,
+      "papers_indexed": 1194,
       "papers_ai_relevant": 18
     },
     {
@@ -567,8 +567,8 @@
       ],
       "lang": "en",
       "publisher_toc": "https://arxiv.org/",
-      "papers_indexed": 3138,
-      "papers_ai_relevant": 935
+      "papers_indexed": 3155,
+      "papers_ai_relevant": 939
     }
   ],
   "facets": {
@@ -602,24 +602,24 @@
       "2023": 209,
       "2024": 193,
       "2025": 380,
-      "2026": 1266,
+      "2026": 1274,
       "2027": 9
     },
     "journals": {
-      "CHB": 404,
-      "arXiv:cs.HC": 334,
+      "CHB": 407,
+      "arXiv:cs.HC": 336,
       "IJHCS": 261,
       "BIT": 235,
       "arXiv:cs.SE": 155,
       "TiiS": 123,
       "arXiv:cs.AI": 113,
       "arXiv": 99,
-      "arXiv:cs.CL": 94,
+      "arXiv:cs.CL": 95,
       "TOCHI": 84,
       "THMS": 68,
-      "arXiv:cs.CY": 52,
+      "arXiv:cs.CY": 53,
       "JSR": 40,
-      "IwC": 38,
+      "IwC": 39,
       "JAMS": 21,
       "JCP": 21,
       "JAR": 18,
@@ -656,42 +656,42 @@
       "arXiv:cs.CC": 1
     },
     "topic_tags": {
-      "人机交互(HCI)": 1205,
-      "用户研究方法": 734,
-      "人机协作": 657,
-      "信任": 536,
-      "用户体验(UX)": 395,
-      "消费者行为": 394,
+      "人机交互(HCI)": 1211,
+      "用户研究方法": 735,
+      "人机协作": 658,
+      "信任": 538,
+      "用户体验(UX)": 396,
+      "消费者行为": 395,
       "AI 采用": 306,
       "可解释性": 249,
-      "情感计算": 232,
-      "伦理": 198,
+      "情感计算": 236,
+      "伦理": 199,
       "AI 助手": 188,
       "可用性": 187,
-      "对话式 AI": 177,
-      "AI 治理": 174,
+      "对话式 AI": 178,
+      "AI 治理": 175,
       "AI采用": 173,
       "可用性测试": 171,
       "人机交互": 167,
-      "个性化": 165,
+      "个性化": 166,
       "多模态交互": 134,
       "推荐系统": 123,
       "可视化": 109,
-      "AI治理": 100,
-      "用户画像": 94,
+      "AI治理": 101,
+      "用户画像": 95,
       "营销": 89,
-      "服务设计": 87,
+      "服务设计": 88,
       "问卷": 85,
       "服务体验": 72,
       "可访问性": 70,
       "访谈": 70,
       "HCI": 65,
       "儿童/老人/无障碍": 64,
-      "在线社区": 58,
+      "在线社区": 59,
       "AI助手": 52,
       "智能体": 48,
+      "对话式AI": 45,
       "客户体验(CX)": 44,
-      "对话式AI": 44,
       "广告": 42,
       "眼动追踪": 36,
       "软件工程": 31,
@@ -708,33 +708,33 @@
       "用户研究": 14
     },
     "ai_type_tags": {
-      "LLM": 829,
-      "AI 助手": 617,
-      "智能体/Agent": 598,
-      "GenAI": 597,
-      "人机交互": 566,
-      "对话式 AI": 498,
-      "人机协作": 443,
+      "LLM": 832,
+      "AI 助手": 620,
+      "智能体/Agent": 599,
+      "GenAI": 598,
+      "人机交互": 572,
+      "对话式 AI": 502,
+      "人机协作": 444,
       "多模态": 312,
-      "AI助手": 241,
+      "AI助手": 242,
       "可解释 AI": 204,
-      "对话式AI": 140,
+      "对话式AI": 141,
       "推荐算法": 132,
       "情感识别": 107,
       "可解释AI": 102,
       "ChatGPT": 100,
       "AI 推荐": 89,
-      "AI 治理": 77,
+      "AI 治理": 78,
       "图像生成": 52,
-      "AI治理": 42,
+      "AI治理": 43,
       "AI推荐": 37,
       "可用性 AI": 32,
       "机器学习": 28,
+      "情感计算": 22,
       "AI 客服": 22,
       "AI 用户画像": 22,
       "AI 访谈分析": 20,
       "个性化": 20,
-      "情感计算": 19,
       "自然语言处理": 17,
       "眼动 AI": 17,
       "AI客服": 15

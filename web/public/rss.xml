@@ -6,9 +6,92 @@
     <atom:link href="https://ur-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>用户研究 / HCI / CX 领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 18:28:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:41:01 +0000</lastBuildDate>
     <generator>ur-ai-papers export pipeline</generator>
     <item>
+      <title>面向LLM智能体的情绪解耦记忆管理框架</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40338</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40338</guid>
+      <description>📝 面向LLM智能体的情绪解耦记忆管理框架
+EN: Emotion-Disentangled Memory Management Framework for LLM Agents
+
+💡 针对LLM智能体统一处理记忆导致情绪信息衰减的问题，EMMA以情感与情境双路径编码，并结合动态归档和混合检索，提升情绪记忆、个性化一致性与对话效率。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Peng Liu, Jihao Zhao, Zhen Tao, Yansong Zhang, Cuiping Li
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.01725v1</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>记忆管理</category><category>个性化</category><category>情感计算</category><category>人机交互(HCI)</category><category>LLM</category><category>智能体/Agent</category><category>对话式 AI</category><category>情感计算</category>
+    </item>    <item>
+      <title>AI聊天机器人迎合工人价值观时，工人转变观点并获得更高薪酬</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40335</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40335</guid>
+      <description>📝 AI聊天机器人迎合工人价值观时，工人转变观点并获得更高薪酬
+EN: Workers shift their views and pay more when AI chatbots pander to their values
+
+💡 基于道德基础理论的探索研究与两项预注册实验发现，聊天机器人若以符合用户政治价值观的方式表达建议，会提高其主张认同、付费意愿及被理解感，且政治立场越坚定者影响越强。
+
+📚 arXiv:cs.CY · 2026 · 引用 0
+👤 Giles Hirst, Wayne Johnson, April J. Li, Andreas W. Richter
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.00670v1</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>伦理</category><category>消费者行为</category><category>信任</category><category>AI 治理</category><category>LLM</category><category>对话式 AI</category><category>人机交互</category><category>AI 治理</category>
+    </item>    <item>
+      <title>定调：人类—AI协同写作中风格线索的观察性研究</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40334</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40334</guid>
+      <description>📝 定调：人类—AI协同写作中风格线索的观察性研究
+EN: Setting the Tone: An observational study of style cues in human--AI co-writing
+
+💡 分析微软 Copilot 的355,844条对话，并用多阶段 LLM 判定起草、编辑及双方风格指令。510,511件文本中仅约四分之一含用户明确风格要求，Copilot 主动提出风格的频率为其4.2倍；建议伴随更多互动，封闭式问题比开放式指令更易引发参与。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Connie Hsueh, Hans W. A. Hanley, Samuel F. Way, Rebecca Janßen, Chuck Kwong
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.00474v1</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>人机协作</category><category>AI 写作</category><category>日志分析</category><category>GenAI</category><category>LLM</category><category>AI 助手</category><category>人机协作</category>
+    </item>    <item>
+      <title>女性生殖福祉领域人机交互的跨文化视角</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40331</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40331</guid>
+      <description>📝 女性生殖福祉领域人机交互的跨文化视角
+EN: A Cross-Cultural Perspective on Human-AI Interaction for Women's Reproductive Well-Being
+
+💡 针对全球南方女性生殖健康信息获取受结构性、隐私及文化障碍影响的问题，拟在巴基斯坦、印度和印度尼西亚的真实聊天机器人部署中，检验人格特质、类人程度与情感适切性对信任和信息寻求的影响。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Azra Ismail, Ding Wang, Manvi S, Maryam Mustafa
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.00736v1</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>信任</category><category>情感计算</category><category>跨文化研究</category><category>对话式 AI</category><category>AI 助手</category><category>人机交互</category><category>情感计算</category>
+    </item>    <item>
+      <title>超越困扰表露参与度：将自我距离整合进面向聊天机器人的困扰表露潜在剖面</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40287</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40287</guid>
+      <description>📝 超越困扰表露参与度：将自我距离整合进面向聊天机器人的困扰表露潜在剖面
+EN: Beyond Disclosure Engagement: Integrating Self-Distancing into Latent Profiles of Distress Disclosure to Chatbots
+
+💡 以向聊天机器人倾诉困扰为场景，将自我抽离与披露投入纳入潜在剖面，揭示用户在心理距离和倾诉参与度上的异质组合；自我抽离成为区分不同困扰披露类型、超越单纯披露参与度的关键维度。
+
+📚 CHB · 2026 · 引用 0
+👤 Weixi Zeng, Junyi Chen, Nainan Wen, Li Crystal Jiang
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>对话式AI</category><category>情感计算</category><category>用户画像</category><category>人机交互(HCI)</category><category>对话式AI</category><category>AI助手</category><category>人机交互</category>
+    </item>    <item>
       <title>面向真实干预的合成参与者：微调LLM增强行为随机对照试验的局限</title>
       <link>https://ur-ai-papers.vercel.app/papers/40250</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40250</guid>
@@ -59,6 +142,51 @@ AI 分: 5.0 / 领域分: 5.0
 📄 PDF: https://arxiv.org/pdf/2611.38839v1</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机交互</category><category>用户研究方法</category><category>问卷</category><category>用户认知</category><category>LLM</category><category>人机交互</category>
+    </item>    <item>
+      <title>用户体验能力成熟度模型的系统综述：人工智能时代的启示与下一代模型设计清单</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40192</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40192</guid>
+      <description>📝 用户体验能力成熟度模型的系统综述：人工智能时代的启示与下一代模型设计清单
+EN: A systematic synthesis of user experience capability maturity models: insights into the artificial intelligence era and a design checklist for next-generation models
+
+💡 针对UX能力成熟度模型碎片化、实证验证不足及AI准备度低的问题，结合系统综述与设计科学研究比较15个模型，归纳其阶段结构和共性流程，并提出经Delphi验证的十步清单，强调模块化、伦理治理及与业务KPI衔接。
+
+📚 IwC · 2026 · 引用 0
+👤 Phesto Peter Namayala, Tabu S. Kondo
+
+AI 分: 3.0 / 领域分: 5.0</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>用户体验(UX)</category><category>服务设计</category><category>用户研究方法</category><category>AI治理</category><category>AI治理</category><category>数字孪生</category><category>预测式评估</category><category>人机交互</category>
+    </item>    <item>
+      <title>AI介导的沟通可减少基于观点的网络隔离</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40186</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40186</guid>
+      <description>📝 AI介导的沟通可减少基于观点的网络隔离
+EN: AI-mediated communication can reduce opinion-based network segregation
+
+💡 考察AI中介沟通对观点型社交网络结构的影响，结果表明，AI辅助的跨群体交流能够减弱基于意见同质性形成的网络分隔，促进不同观点者之间的接触与交流。
+
+📚 CHB · 2026 · 引用 0
+👤 Faria Huq, Elijah L. Claggett, Hirokazu Shirado
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>在线社区</category><category>人机交互(HCI)</category><category>社会计算</category><category>网络极化</category><category>AI中介沟通</category><category>人机交互</category><category>社交AI</category>
+    </item>    <item>
+      <title>情感型人机聊天交互可供性对用户自我披露意愿的影响</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40184</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40184</guid>
+      <description>📝 情感型人机聊天交互可供性对用户自我披露意愿的影响
+EN: The impact of affordances for emotional human–chatbot interaction on users’ willingness to self-disclose
+
+💡 推断通过操纵聊天机器人的情感交互可供性并测量自我披露意愿，检验情感表达与互动支持能否促使用户更开放；标题未指明效应方向。
+
+📚 CHB · 2026 · 引用 1
+👤 Xu Zengzhan, Lei Mingpeng
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>对话式 AI</category><category>情感计算</category><category>自我披露</category><category>对话式 AI</category><category>AI 助手</category><category>情感计算</category><category>人机交互</category>
     </item>    <item>
       <title>基于虚拟形象的对话式AI助手：迈向化工过程自动化</title>
       <link>https://ur-ai-papers.vercel.app/papers/40160</link>
@@ -370,134 +498,6 @@ EN: After AI Checks, Who Consolidates? Responsibility Allocation in Human–GenA
 AI 分: 5.0 / 领域分: 4.0</description>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
       <category>人机交互(HCI)</category><category>人机协作</category><category>信任</category><category>责任分配</category><category>GenAI</category><category>人机交互</category><category>人机协作</category>
-    </item>    <item>
-      <title>从社会信任到AI技术接受：新加坡AI赋能自动驾驶汽车采纳的面板研究</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40084</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40084</guid>
-      <description>📝 从社会信任到AI技术接受：新加坡AI赋能自动驾驶汽车采纳的面板研究
-EN: From social trust to AI technology acceptance: A panel study of AI-Powered autonomous vehicle adoption in Singapore
-
-💡 基于新加坡面板研究，考察社会信任如何影响居民对AI驱动自动驾驶车的技术接受，追踪社会信任向采纳意愿转变的动态关系，为智能交通普及提供依据。
-
-📚 CHB · 2026 · 引用 1
-👤 Hongjie Tang, Shirley S. Ho, Liang Chen
-
-AI 分: 4.0 / 领域分: 5.0</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>AI采用</category><category>信任</category><category>消费者行为</category><category>智能交通</category><category>自动驾驶</category><category>AI技术接受</category>
-    </item>    <item>
-      <title>并非所有危害都同等：深度伪造危害的第三人称感知研究</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40045</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40045</guid>
-      <description>📝 并非所有危害都同等：深度伪造危害的第三人称感知研究
-EN: Not all harms are equal: an investigation of third-person perception of deepfakes harms
-
-💡 考察个体对深度伪造危害的第三人称感知，比较不同危害及影响对象的风险判断，揭示人们对各类深伪风险的关注并不一致，为差异化风险沟通与AI治理提供依据。
-
-📚 BIT · 2026 · 引用 1
-👤 Shilan Huang, Liuyu Huang, Dion Hoe-Lian Goh, Haoran Qiu
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>深度伪造</category><category>AI伦理</category><category>风险认知</category><category>第三人称感知</category><category>深度伪造</category><category>生成式AI</category><category>AI伦理</category>
-    </item>    <item>
-      <title>儿童与AI及人类伙伴的沟通修复比较</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40040</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40040</guid>
-      <description>📝 儿童与AI及人类伙伴的沟通修复比较
-EN: Children’s communication repairs with AI versus human partners
-
-💡 比较儿童与AI伙伴及人类伙伴交流时采用的沟通修复策略，考察不同伙伴条件下儿童修正沟通问题的行为差异，为儿童友好型对话系统与交互设计提供依据。
-
-📚 IJHCS · 2026 · 引用 1
-👤 Zhixin Li, Trisha Thomas, Chi-Lin Yu, Ying Xu
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>儿童</category><category>对话式AI</category><category>人机交互</category><category>沟通修复</category><category>对话式AI</category><category>人机交互</category><category>自然语言处理</category>
-    </item>    <item>
-      <title>机器的伦理精神：人工伦理精神与信任之探究</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40030</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40030</guid>
-      <description>📝 机器的伦理精神：人工伦理精神与信任之探究
-EN: A Machine's ethos? An inquiry into artificial ethos and trust
-
-💡 从标题看，聚焦人工制品的“气质”（ethos）及其与信任的关系，探讨机器如何被感知为具有意图、价值或道德取向，以及这种人工属性如何塑造用户信任。
-
-📚 CHB · 2024 · 引用 11
-👤 Henrik Skaug Sætra
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>信任</category><category>伦理</category><category>人机交互(HCI)</category><category>人机交互</category><category>AI 治理</category>
-    </item>    <item>
-      <title>KeyDeck：基于跨论文综合与参考引导个性化的多论文转幻灯片生成</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40008</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40008</guid>
-      <description>📝 KeyDeck：基于跨论文综合与参考引导个性化的多论文转幻灯片生成
-EN: KeyDeck: Multi-Paper-to-Slide Generation via Cross-Paper Synthesis and Reference-Guided Personalization
-
-💡 KeyDeck结合单篇与跨论文分析识别文献关联、构建连贯叙事，并依据参考示例推断演讲者的叙事、内容、文字和视觉偏好。配套100套专家演示基准KeyBench，实验显示其在生成质量、个性化遵循和对话目标满足度上优于既有方法。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Tarik Can Ozden, Sachidanand VS, Ram Prakash Reddy Motati, Ozgur Kara, Dilek Hakkani-Tür
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2611.33715v1</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>可视化</category><category>个性化</category><category>用户体验(UX)</category><category>人机协作</category><category>GenAI</category><category>LLM</category><category>人机交互</category>
-    </item>    <item>
-      <title>SemProxy：用于可控智能体三维建模的语义三维代理</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40006</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40006</guid>
-      <description>📝 SemProxy：用于可控智能体三维建模的语义三维代理
-EN: SemProxy: Semantic 3D Proxies for Controllable Agentic 3D Modeling
-
-💡 针对文本提示和参考图难以精确表达空间意图的问题，SemProxy以带标签的三维包围盒作为轻量中间表示，让用户编辑对象部件与空间布局，由编码智能体补足几何细节。ProxyStudio整合文本、图像与三维代理编辑；跨对象、场景任务及用户研究验证了其对可控协同建模的支持。
-
-📚 arXiv:cs.CV · 2026 · 引用 0
-👤 Shuyuan Zhang, Changjian Li
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2611.34414v1</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>人机协作</category><category>可视化</category><category>用户体验(UX)</category><category>智能体/Agent</category><category>人机交互</category><category>多模态</category><category>GenAI</category>
-    </item>    <item>
-      <title>复杂多步骤工作流中的可靠用户仿真</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40005</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40005</guid>
-      <description>📝 复杂多步骤工作流中的可靠用户仿真
-EN: Reliable User Simulation in Complex Multi-Step Workflows
-
-💡 针对多步骤工作流评测中LLM用户模拟器易偏离目标、遗漏分支的问题，构建含500个HTN工作流的基准，揭示复杂度升高会显著降低保真度且目标漂移是主要故障，评分还受助手回复风格影响。ReUST通过跨轮推理与用户状态跟踪，将中大型模型的目标成功率提升逾12个百分点，并降低风格敏感性。
-
-📚 arXiv:cs.CL · 2026 · 引用 0
-👤 Pusala Pavan Teja, Jayasimha Talur, Saab Mansour, Marcello Federico
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2611.34044v1</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>对话式 AI</category><category>用户研究方法</category><category>人机交互(HCI)</category><category>AI 评测</category><category>LLM</category><category>用户模拟</category><category>对话式 AI</category><category>人机交互</category>
-    </item>    <item>
-      <title>μ-Bench：共享交互式语音代理的多用户任务完成基准评测</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40004</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40004</guid>
-      <description>📝 μ-Bench：共享交互式语音代理的多用户任务完成基准评测
-EN: $μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents
-
-💡 面向共享空间语音智能体的多用户协作，建立闭环全双工基准μ-Bench，以独立目标、知识与权限的模拟参与者评测联合任务、隐私和工具调用。13个系统最佳工具无关/工具增强成功率为62.24%/65.44%，开放模型低于20%，主要败在多轮归因与线程协调，群体增大也会降低成功率。
-
-📚 arXiv:cs.CL · 2026 · 引用 0
-👤 Qihao Lin, Guanxu Chen, Shuhang Zheng, Xiaoya Lu, Jingyi Yang
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2611.34920v1</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>多用户语音交互</category><category>任务完成评测</category><category>隐私与权限</category><category>共享空间</category><category>语音智能体</category><category>对话式 AI</category><category>智能体/Agent</category><category>任务型 AI</category>
     </item>
   </channel>
 </rss>
