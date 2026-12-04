@@ -6,9 +6,88 @@
     <atom:link href="https://ur-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>用户研究 / HCI / CX 领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 23:41:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 02:50:06 +0000</lastBuildDate>
     <generator>ur-ai-papers export pipeline</generator>
     <item>
+      <title>How Selection Shapes Diversity in LLM Ecosystems</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40433</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40433</guid>
+      <description>📝 How Selection Shapes Diversity in LLM Ecosystems
+
+💡 基于演化动力学建立重复选择下LLM种群性状分布的分析框架，识别共存、专门化和集中三种状态，并由选择强度、情境感知路由及多样性支持决定。AI原生社交平台实验复现三种状态，同时表明表面多样性可能存在局部不稳定性。
+
+📚 arXiv:cs.MA · 2026 · 引用 0
+👤 Maya Okawa
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.03445v1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI生态</category><category>模型路由</category><category>多样性</category><category>在线社区</category><category>LLM</category><category>智能体/Agent</category><category>推荐算法</category><category>人机交互</category>
+    </item>    <item>
+      <title>Evaluating the Relational Fidelity of LLM-Generated Human Belief Networks</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40425</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40425</guid>
+      <description>📝 Evaluating the Relational Fidelity of LLM-Generated Human Belief Networks
+
+💡 以World Values Survey第七波中国样本的3036名受访者和115项态度为基准，检验五类LLM按人口特征生成的“硅基样本”。所有模型均过度聚集、模块化更高，与人类网络的问卷域结构对齐更弱，仅恢复28.6%—53.4%的同号显著关联；误差随社会阶层下降而增大，政治文化与政体领域通常最难复现。
+
+📚 arXiv:cs.CY · 2026 · 引用 0
+👤 Zhanghao Li, Jing Zeng, Jiaxuan Xia, Qi Xi
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.03791v1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>用户研究方法</category><category>问卷</category><category>社会信念网络</category><category>人口统计偏差</category><category>LLM</category><category>AI用户画像</category><category>合成数据</category>
+    </item>    <item>
+      <title>The Curious Case of Character.Ai! Design Intent, Situated Use, and the Talking Machine: An HCI Perspective</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40423</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40423</guid>
+      <description>📝 The Curious Case of Character.Ai! Design Intent, Situated Use, and the Talking Machine: An HCI Perspective
+
+💡 综合创始人公开陈述、技术报告、既有用户研究与诉讼材料，从HCI视角比较Character.AI的设计意图、界面预设用户和实际使用。研究发现，拟人化互动设计使娱乐角色常被当作陪伴与情感支持来源，由此产生定位、界面与研究认知之间的张力，并引发未成年人安全与产品伦理责任争议。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Shivam Shukla
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.04575v1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>用户体验(UX)</category><category>对话式AI</category><category>AI伦理</category><category>LLM</category><category>对话式AI</category><category>人机交互</category><category>情感计算</category>
+    </item>    <item>
+      <title>面向在线分享活动的AI介导双向协助探索</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40422</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40422</guid>
+      <description>📝 面向在线分享活动的AI介导双向协助探索
+EN: Exploring AI-Mediated Bi-Directional Assistance for Online Sharing Activities
+
+💡 通过19人设计访谈及Slack、移动端原型部署，考察分享者与接收者对双向AI协助的预期和体验。接收者更接受AI代拟分享内容，却不愿接受AI代拟回复，因为前者可表达互动意愿，后者需体现个人投入；设计应降低参与门槛并保留分享的社会意义。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Zeyu Wang, Juse Manuel Davila Mancilla, Leyi Zhang, Ziyu Tang, Yuanchun Shi
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.03478v1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>用户研究方法</category><category>在线社区</category><category>GenAI</category><category>智能体/Agent</category><category>AI 助手</category>
+    </item>    <item>
+      <title>The effects of privacy policy presentation and length on trust in recommender systems: an online experiment</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40373</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40373</guid>
+      <description>📝 The effects of privacy policy presentation and length on trust in recommender systems: an online experiment
+
+💡 通过在线实验改变推荐系统隐私政策的呈现方式和篇幅，比较用户信任差异，检验隐私告知的可理解性、显著性与信任效应，为优化隐私政策设计提供依据。
+
+📚 BIT · 2026 · 引用 1
+👤 Marc Schewe, Štěpán Bahník
+
+AI 分: 4.0 / 领域分: 5.0</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>信任</category><category>隐私</category><category>推荐系统</category><category>在线实验</category><category>AI 推荐</category><category>推荐算法</category>
+    </item>    <item>
       <title>面向LLM智能体的情绪解耦记忆管理框架</title>
       <link>https://ur-ai-papers.vercel.app/papers/40338</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40338</guid>
@@ -92,6 +171,68 @@ AI 分: 5.0 / 领域分: 5.0</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>对话式AI</category><category>情感计算</category><category>用户画像</category><category>人机交互(HCI)</category><category>对话式AI</category><category>AI助手</category><category>人机交互</category>
     </item>    <item>
+      <title>Can AI reflect public opinion? Evidence from replicating Hainmueller and Hopkins’ immigration experiment with LLMs</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40286</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40286</guid>
+      <description>📝 Can AI reflect public opinion? Evidence from replicating Hainmueller and Hopkins’ immigration experiment with LLMs
+
+💡 以LLM复刻Hainmueller与Hopkins的移民偏好实验，通过比较模型生成的政策偏好与真人实验结果，检验AI能否反映公众意见及其潜在偏差。
+
+📚 CHB · 2026 · 引用 1
+👤 Yajing Chen, Ming Lei, Zhanyu Liu, Man Tang, Jie She
+
+AI 分: 5.0 / 领域分: 3.0</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>公众意见</category><category>移民态度</category><category>实验法</category><category>社会心理学</category><category>LLM</category><category>GenAI</category>
+    </item>    <item>
+      <title>超越使用与不使用的二分法：用户对AI客服的非使用行为形态与动机</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40285</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40285</guid>
+      <description>📝 超越使用与不使用的二分法：用户对AI客服的非使用行为形态与动机
+EN: Beyond the dichotomy of use and Not-Use: Forms and motivations of user non-use behaviors toward AI customer service
+
+💡 将AI客服的“不使用”拆分为抵制、延迟、绕开等多种行为，考察信任、隐私、便利性、控制感及既有习惯等动机。研究强调不使用并非单一拒绝，识别具体行为类型及其成因有助于优化AI客服设计。
+
+📚 CHB · 2026 · 引用 1
+👤 Junchen Yao, Dongqi Yan, Hongzhong Zhang
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI 客服</category><category>AI 拒绝</category><category>消费者行为</category><category>服务体验</category><category>AI 客服</category><category>对话式 AI</category><category>AI 助手</category><category>信任</category>
+    </item>    <item>
+      <title>反馈式选区操纵：以诚实反馈引导习得判断</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40254</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40254</guid>
+      <description>📝 反馈式选区操纵：以诚实反馈引导习得判断
+EN: Feedback Gerrymandering: Steering Learned Judgments with Honest Feedback
+
+💡 在总工作量和各内容评判次数不变、反馈真实的情况下，仅调整参与者与评判项的分配即可操纵模型学到的分数与决策，形成“反馈杰利蝾螈化”。对话式AI安全与视频危害实验表明，内容配额和独立参考校准可抑制操纵；组织还需审计不同内容实际受谁判断影响。
+
+📚 arXiv:cs.GT · 2026 · 引用 0
+👤 Jiayuan Liu, Mingyu Guo, Vincent Conitzer
+
+AI 分: 4.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2611.40097v1</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI 治理</category><category>伦理</category><category>众包</category><category>数据治理</category><category>对话式 AI</category><category>AI 安全</category><category>可解释 AI</category>
+    </item>    <item>
+      <title>DynaDrive-Bench: Evaluating LLM Driving Agents on User Experience in a Dynamic City</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40253</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40253</guid>
+      <description>📝 DynaDrive-Bench: Evaluating LLM Driving Agents on User Experience in a Dynamic City
+
+💡 针对静态规划难以衡量动态城市整日出行体验的问题，基于真实路网构建分钟级模拟器，综合评估8个LLM驾驶智能体。结果显示，高任务完成率会掩盖体验不佳；模拟后行动可稳定改善表现。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Jingjie Hu, Lei Li, Jiayi Su, Runmin Cong, Cong Zhang
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2611.39889v1</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>用户体验(UX)</category><category>人机交互(HCI)</category><category>可用性</category><category>交通出行</category><category>LLM</category><category>智能体/Agent</category><category>人机交互</category>
+    </item>    <item>
       <title>面向真实干预的合成参与者：微调LLM增强行为随机对照试验的局限</title>
       <link>https://ur-ai-papers.vercel.app/papers/40250</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40250</guid>
@@ -143,6 +284,36 @@ AI 分: 5.0 / 领域分: 5.0
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机交互</category><category>用户研究方法</category><category>问卷</category><category>用户认知</category><category>LLM</category><category>人机交互</category>
     </item>    <item>
+      <title>EXPRESS：服务机器人角色与服务类型：消费者行为反应的多方法考察</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40219</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40219</guid>
+      <description>📝 EXPRESS：服务机器人角色与服务类型：消费者行为反应的多方法考察
+EN: EXPRESS: Service Robot Roles and Service Types: A Multi-method Investigation of Consumer Behavioral Responses
+
+💡 融合银行真实选择数据、邮件行为、眼动、支付意愿与在线实验，检验体验型/信任型服务和协助/替代机器人角色对消费者反应的影响。机器人角色仅在信任型服务中显著影响评价；机器心智与AI个性化会削弱该效应，能力感知和评价不确定性解释其成因。
+
+📚 JIM · 2026 · 引用 0
+👤 Qi Yao, Liangjun Peng, Wenkai Zhou
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>消费者行为</category><category>服务体验</category><category>服务机器人</category><category>个性化</category><category>服务机器人</category><category>个性化 AI</category><category>人机交互</category>
+    </item>    <item>
+      <title>食品选择与推荐系统使用的认识论价值：以法国Yuka的感知价值为例</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40194</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40194</guid>
+      <description>📝 食品选择与推荐系统使用的认识论价值：以法国Yuka的感知价值为例
+EN: Food choice and the epistemic value of the consumption of recommender systems: the case of Yuka’s perceived value in France
+
+💡 以法国Yuka食品推荐应用为案例，分析用户借助推荐系统进行食物选择时获得的价值，区分决策支持与知识、确定性等认知收益。研究揭示，推荐服务不仅影响“选什么”，还可能改变用户对食品信息可信度及自身选择质量的认知。
+
+📚 BIT · 2023 · 引用 18
+👤 Ronan de Kervenoael, Alexandre Schwob, Rajibul Hasan, Sara Kemari
+
+AI 分: 4.0 / 领域分: 4.0</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>推荐系统</category><category>消费者行为</category><category>食物选择</category><category>用户体验(UX)</category><category>推荐算法</category><category>AI 推荐</category><category>个性化</category><category>决策支持</category>
+    </item>    <item>
       <title>用户体验能力成熟度模型的系统综述：人工智能时代的启示与下一代模型设计清单</title>
       <link>https://ur-ai-papers.vercel.app/papers/40192</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40192</guid>
@@ -187,6 +358,21 @@ EN: The impact of affordances for emotional human–chatbot interaction on users
 AI 分: 5.0 / 领域分: 5.0</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机交互(HCI)</category><category>对话式 AI</category><category>情感计算</category><category>自我披露</category><category>对话式 AI</category><category>AI 助手</category><category>情感计算</category><category>人机交互</category>
+    </item>    <item>
+      <title>内容伪装：多样化发帖模式如何影响人类识别AI赋能社交机器人</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40182</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40182</guid>
+      <description>📝 内容伪装：多样化发帖模式如何影响人类识别AI赋能社交机器人
+EN: Content camouflage: How diversified posting patterns influence human detection of AI-enabled social bots
+
+💡 以多样化发帖模式为切入点，考察社交平台用户识别AI社交机器人的表现，聚焦内容伪装及机器人规避检测的可能性。结果提示，行为模式差异会削弱人工辨识，需将内容与活动多样性纳入机器人检测及平台治理。
+
+📚 CHB · 2026 · 引用 2
+👤 C.J. Saucier, M. Wack, D. Linvill, A. Okoronkwo, G. Tatineni
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>在线社区</category><category>人机交互(HCI)</category><category>AI 治理</category><category>内容伪装</category><category>社交机器人</category><category>AI 内容检测</category><category>人机交互</category><category>智能体/Agent</category>
     </item>    <item>
       <title>基于虚拟形象的对话式AI助手：迈向化工过程自动化</title>
       <link>https://ur-ai-papers.vercel.app/papers/40160</link>
@@ -305,199 +491,6 @@ AI 分: 5.0 / 领域分: 5.0
 📄 PDF: https://arxiv.org/pdf/2611.36730v1</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <category>AI说服</category><category>政治态度</category><category>民主风险</category><category>田野实验</category><category>对话式 AI</category><category>GenAI</category><category>人机交互</category>
-    </item>    <item>
-      <title>通过观众注视理解口头报告：可解释学习分析方法</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40146</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40146</guid>
-      <description>📝 通过观众注视理解口头报告：可解释学习分析方法
-EN: Understanding Oral Presentations Through Audience Gaze: An Explainable Learning Analytics Approach
-
-💡 针对71场本科工程专业口头演示，将观察者眼动映射至兴趣区并提取注意力特征，模型可较好预测注意力及教师评分，分类AUC达0.909。可解释分析揭示面向演讲者、屏幕平衡、注视回访等模式，表明眼动可补充人工评估并支持反馈。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Pablo Villegas, Alvaro Becerra, Ruth Cobos, Xavier Ochoa
-
-AI 分: 3.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2611.35758v1</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>眼动追踪</category><category>学习分析</category><category>口头演示评估</category><category>可解释性</category><category>眼动 AI</category><category>可解释 AI</category><category>学习分析</category>
-    </item>    <item>
-      <title>为何Johnny无法进入心流：AI辅助软件开发的能力悖论</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40145</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40145</guid>
-      <description>📝 为何Johnny无法进入心流：AI辅助软件开发的能力悖论
-EN: Why Johnny Can't Vibe: The Competence Paradox of AI-Assisted Software Development
-
-💡 对116名孟加拉国开发者进行问卷，并结合14人的情境探究与访谈，发现“vibe coding”将编码负担转为规划、委托和验证责任；理解能力更多取决于作者参与和团队规范，而非资历。谨慎阅读可减少自动化偏见与缺陷，揭示操作AI的隐性专业能力及“能力悖论”。
-
-📚 arXiv:cs.SE · 2026 · 引用 0
-👤 Sabbir Bin Abdul Latif, Md Raihan, Md. Mahfuzul Ahsan, MD. Fakhruddin Gazzali, Jannatun Noor
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2611.36449v1</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>AI辅助编程</category><category>软件工程</category><category>开发者研究</category><category>人机协作</category><category>LLM</category><category>代码生成</category><category>智能体/Agent</category><category>人机协作</category>
-    </item>    <item>
-      <title>增强算法：从静态教材伪代码生成交互式算法可视化</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40144</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40144</guid>
-      <description>📝 增强算法：从静态教材伪代码生成交互式算法可视化
-EN: Augmented Algorithm: Generating Interactive Algorithm Visualizations from Static Textbook Pseudocode
-
-💡 针对教材伪代码难以转化为交互式算法可视化的问题，结合计算机视觉与大语言模型自动生成同步、分步动画；学生可用性测试和教师访谈显示，该系统降低了开发与使用门槛，并支持个性化学习。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Yuki Ueno, Zhuojun Jiang, Chris Bryan
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2611.35634v1</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>可视化</category><category>人机交互(HCI)</category><category>教育技术</category><category>LLM</category><category>计算机视觉</category><category>多模态</category>
-    </item>    <item>
-      <title>Comparing Dialogue Management Strategies with a Modular Platform for Conversational Agent Voting Advice Applications</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40143</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40143</guid>
-      <description>📝 Comparing Dialogue Management Strategies with a Modular Platform for Conversational Agent Voting Advice Applications
-
-💡 将带护栏、查询路由、事实检索与立场分类模块的LLM聊天机器人嵌入投票建议应用，对比反应式助手与主动式访谈者。75人研究显示：前者主要问答事实，后者多用是/否题引导用户表达；后者更易被感知具有政治立场并诱导选择，但可用性、政治兴趣和投票确定性无显著差异。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Selene Báez Santamaría, Patric Salvisberg, Fynn Bachmann
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2611.37484v1</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>对话式AI</category><category>投票建议应用</category><category>政治参与</category><category>用户研究方法</category><category>LLM</category><category>对话式AI</category><category>AI助手</category><category>人机交互</category>
-    </item>    <item>
-      <title>消费者与AI智能体互动中的不确定性与信任动态</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40141</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40141</guid>
-      <description>📝 消费者与AI智能体互动中的不确定性与信任动态
-EN: Uncertainty and trust dynamics in consumer–
-                    &amp;lt;scp&amp;gt;AI&amp;lt;/scp&amp;gt;
-                    agent interactions
-
-💡 面向消费者的自主AI代理会因偏好、决策过程和结果对齐偏差引发不同不确定性。探索性、简单高风险及复杂高风险场景各有突出不确定性，应通过理解、控制和定制代理来降低不确定性并校准信任。
-
-📚 JCP · 2026 · 引用 1
-👤 Erik Hermann, Stefano Puntoni, David A. Schweidel
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jcpy.70049</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>信任</category><category>消费者行为</category><category>人机交互</category><category>用户控制</category><category>智能体/Agent</category><category>人机交互</category><category>可解释 AI</category>
-    </item>    <item>
-      <title>人工智能情境下计划风险信息搜寻模型（PRISM）的拓展：个体差异视角</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40124</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40124</guid>
-      <description>📝 人工智能情境下计划风险信息搜寻模型（PRISM）的拓展：个体差异视角
-EN: Extending the planned risk information seeking model (PRISM) in the context of artificial intelligence: from the perspective of individual differences
-
-💡 将计划性风险信息寻求模型（PRISM）扩展至人工智能情境，纳入个体差异，分析不同用户特征如何影响风险信息的规划、搜索与评估，以及由此产生的判断和决策差异，为解释AI环境中的风险信息行为提供框架。
-
-📚 BIT · 2025 · 引用 1
-👤 Pengya Ai, Benjamin Li, Bo Hu, Heng Zhang
-
-AI 分: 4.0 / 领域分: 4.0</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-      <category>风险信息寻求</category><category>个体差异</category><category>用户画像</category><category>人机交互(HCI)</category><category>人工智能</category><category>人机交互</category><category>AI 助手</category>
-    </item>    <item>
-      <title>生成式AI：助手还是陪伴者？健康信息搜寻与AI生成建议采纳意愿的双路径模型</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40117</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40117</guid>
-      <description>📝 生成式AI：助手还是陪伴者？健康信息搜寻与AI生成建议采纳意愿的双路径模型
-EN: Generative AI as Assistant or Companion? A Dual-Path Model of Health Information-Seeking and AI-Generated Advice Adoption Intentions
-
-💡 在健康信息情境中，将生成式AI区分为“助手”与“伙伴”角色，并以双路径模型连接角色感知、信息寻求与采纳AI建议意愿，考察用户为何以及在何种条件下接受AI健康建议，为健康信息交互设计提供解释框架。
-
-📚 CHB · 2026 · 引用 0
-👤 Joon Soo Lim, Nalae Hong
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-      <category>健康信息寻求</category><category>AI 助手</category><category>人机关系</category><category>建议采纳</category><category>GenAI</category><category>对话式 AI</category><category>AI 助手</category><category>人机交互</category>
-    </item>    <item>
-      <title>泛在学习情境下整合设计对员工学习投入度的影响：基于深度学习的混合多阶段方法</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40114</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40114</guid>
-      <description>📝 泛在学习情境下整合设计对员工学习投入度的影响：基于深度学习的混合多阶段方法
-EN: Exploring the impact of integrated design on employee learning engagement in the ubiquitous learning context: A deep learning-based hybrid multistage approach
-
-💡 面向泛在学习场景，考察一体化设计对员工学习投入的影响，并以深度学习驱动的混合多阶段方法识别关键因素、评估并预测参与度，为培训设计优化提供依据。
-
-📚 CHB · 2025 · 引用 6
-👤 Dawei SHANG, Caiyi ZHANG, Li JIN
-
-AI 分: 3.0 / 领域分: 3.0</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-      <category>员工学习投入</category><category>泛在学习</category><category>培训设计</category><category>深度学习</category><category>深度学习</category>
-    </item>    <item>
-      <title>大规模质性量化（MSQQ）：通过AI辅助分析扩展质性解读的混合方法整合框架</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40105</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40105</guid>
-      <description>📝 大规模质性量化（MSQQ）：通过AI辅助分析扩展质性解读的混合方法整合框架
-EN: Mass-Scale Qualitative Quantification (MSQQ): A Mixed Methods Integration Framework for Scaling Qualitative Interpretation Through AI-Assisted Analysis
-
-💡 针对大规模语料定性编码难以量化且AI结果缺乏独立效度的问题，提出MSQQ混合方法框架，通过编码本构建、模型指令、验证编码、统计变量化及案例回溯等可审计环节，结合人工验证、可靠性评估、错误分析与聚合规则连接质性解释和统计分析。
-
-📚 JMMR · 2026 · 引用 0
-👤 Chen Sabag-Ben Porat
-
-AI 分: 4.0 / 领域分: 5.0
-
-📄 PDF: https://doi.org/10.1177/15586898261511849</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>混合研究方法</category><category>定性数据分析</category><category>用户研究方法</category><category>AI辅助编码</category><category>文本分析</category><category>AI辅助编码</category><category>人机协作</category>
-    </item>    <item>
-      <title>组装流：理解AI赋能世界在线体验的统一理论框架</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40097</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40097</guid>
-      <description>📝 组装流：理解AI赋能世界在线体验的统一理论框架
-EN: Assembling flow: A unified theoretical framework for understanding online experience in an AI-powered world
-
-💡 从标题看，旨在构建理解AI驱动在线体验的统一理论框架，整合“心流”与界面要素，解释用户投入和流畅体验的形成机制，为AI嵌入在线服务的设计与评估提供理论视角。
-
-📚 JAMS · 2026 · 引用 1
-👤 Donna L. Hoffman, Thomas P. Novak
-
-AI 分: 3.0 / 领域分: 5.0</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>用户体验(UX)</category><category>人机交互(HCI)</category><category>服务体验</category><category>人机交互</category>
-    </item>    <item>
-      <title>对使用AI决策支持系统的工具性与体验性态度：概念界定与测量</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40086</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40086</guid>
-      <description>📝 对使用AI决策支持系统的工具性与体验性态度：概念界定与测量
-EN: Conceptualizing and Measuring Instrumental and Experiential Attitudes Toward Working with AI Decision-Support Systems
-
-💡 面向员工使用AI决策支持系统时过度或不足依赖的问题，从工具性态度、享乐性体验态度及能动性体验态度三个维度刻画人机决策角色变化，并开发、验证18题量表，为评估技术接受、掌控感与合理依赖提供测量工具。
-
-📚 TOCHI · 2026 · 引用 0
-👤 Kees Maton, Anna‐Sophie Ulfert, Pascale Marie Le Blanc, Philippe P. F. M. Van de Calseyde
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>技术接受</category><category>用户体验(UX)</category><category>信任与依赖</category><category>人机协作</category><category>AI决策支持</category><category>AI推荐</category><category>人机交互</category>
-    </item>    <item>
-      <title>AI核查后由谁整合：Human–GenAI探究中的责任分配</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40085</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40085</guid>
-      <description>📝 AI核查后由谁整合：Human–GenAI探究中的责任分配
-EN: After AI Checks, Who Consolidates? Responsibility Allocation in Human–GenAI Inquiry
-
-💡 聚焦GenAI完成检查后由谁整合结论并承担责任，分析AI核查情境下人类与GenAI之间的责任分配，揭示自动化检查如何改变后续确认、判断与问责边界。
-
-📚 CHB · 2026 · 引用 0
-👤 Chia-Mei Lu, Shu Ching Yang
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>人机协作</category><category>信任</category><category>责任分配</category><category>GenAI</category><category>人机交互</category><category>人机协作</category>
     </item>
   </channel>
 </rss>
