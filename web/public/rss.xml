@@ -6,13 +6,29 @@
     <atom:link href="https://ur-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>用户研究 / HCI / CX 领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 02:50:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:05:07 +0000</lastBuildDate>
     <generator>ur-ai-papers export pipeline</generator>
     <item>
-      <title>How Selection Shapes Diversity in LLM Ecosystems</title>
+      <title>PISA 2015协作问题解决评估：计算机智能体能替代人类吗？</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40447</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40447</guid>
+      <description>📝 PISA 2015协作问题解决评估：计算机智能体能替代人类吗？
+EN: The assessment of collaborative problem solving in PISA 2015: Can computer agents replace humans?
+
+💡 聚焦PISA 2015协作问题解决测评，评估计算机智能体参与协作的表现及其替代人类伙伴的可行性，并讨论其教育测量价值与局限。
+
+📚 CHB · 2020 · 引用 61
+👤 Katharina Herborn, Matthias Stadler, Maida Mustafić, Samuel Greiff
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>协作问题解决</category><category>教育测量</category><category>人机协作</category><category>智能体评估</category><category>智能体/Agent</category><category>人机协作</category><category>自动评估</category>
+    </item>    <item>
+      <title>选择机制如何塑造LLM生态系统的多样性</title>
       <link>https://ur-ai-papers.vercel.app/papers/40433</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40433</guid>
-      <description>📝 How Selection Shapes Diversity in LLM Ecosystems
+      <description>📝 选择机制如何塑造LLM生态系统的多样性
+EN: How Selection Shapes Diversity in LLM Ecosystems
 
 💡 基于演化动力学建立重复选择下LLM种群性状分布的分析框架，识别共存、专门化和集中三种状态，并由选择强度、情境感知路由及多样性支持决定。AI原生社交平台实验复现三种状态，同时表明表面多样性可能存在局部不稳定性。
 
@@ -25,10 +41,11 @@ AI 分: 5.0 / 领域分: 3.0
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI生态</category><category>模型路由</category><category>多样性</category><category>在线社区</category><category>LLM</category><category>智能体/Agent</category><category>推荐算法</category><category>人机交互</category>
     </item>    <item>
-      <title>Evaluating the Relational Fidelity of LLM-Generated Human Belief Networks</title>
+      <title>评估LLM生成的人类信念网络之关系保真度</title>
       <link>https://ur-ai-papers.vercel.app/papers/40425</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40425</guid>
-      <description>📝 Evaluating the Relational Fidelity of LLM-Generated Human Belief Networks
+      <description>📝 评估LLM生成的人类信念网络之关系保真度
+EN: Evaluating the Relational Fidelity of LLM-Generated Human Belief Networks
 
 💡 以World Values Survey第七波中国样本的3036名受访者和115项态度为基准，检验五类LLM按人口特征生成的“硅基样本”。所有模型均过度聚集、模块化更高，与人类网络的问卷域结构对齐更弱，仅恢复28.6%—53.4%的同号显著关联；误差随社会阶层下降而增大，政治文化与政体领域通常最难复现。
 
@@ -41,10 +58,11 @@ AI 分: 5.0 / 领域分: 3.0
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>用户研究方法</category><category>问卷</category><category>社会信念网络</category><category>人口统计偏差</category><category>LLM</category><category>AI用户画像</category><category>合成数据</category>
     </item>    <item>
-      <title>The Curious Case of Character.Ai! Design Intent, Situated Use, and the Talking Machine: An HCI Perspective</title>
+      <title>Character.Ai的奇特案例：设计意图、情境化使用与会说话的机器：HCI视角</title>
       <link>https://ur-ai-papers.vercel.app/papers/40423</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40423</guid>
-      <description>📝 The Curious Case of Character.Ai! Design Intent, Situated Use, and the Talking Machine: An HCI Perspective
+      <description>📝 Character.Ai的奇特案例：设计意图、情境化使用与会说话的机器：HCI视角
+EN: The Curious Case of Character.Ai! Design Intent, Situated Use, and the Talking Machine: An HCI Perspective
 
 💡 综合创始人公开陈述、技术报告、既有用户研究与诉讼材料，从HCI视角比较Character.AI的设计意图、界面预设用户和实际使用。研究发现，拟人化互动设计使娱乐角色常被当作陪伴与情感支持来源，由此产生定位、界面与研究认知之间的张力，并引发未成年人安全与产品伦理责任争议。
 
@@ -74,10 +92,11 @@ AI 分: 5.0 / 领域分: 5.0
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机交互(HCI)</category><category>用户研究方法</category><category>在线社区</category><category>GenAI</category><category>智能体/Agent</category><category>AI 助手</category>
     </item>    <item>
-      <title>The effects of privacy policy presentation and length on trust in recommender systems: an online experiment</title>
+      <title>隐私政策呈现方式及长度对推荐系统信任的影响：在线实验</title>
       <link>https://ur-ai-papers.vercel.app/papers/40373</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40373</guid>
-      <description>📝 The effects of privacy policy presentation and length on trust in recommender systems: an online experiment
+      <description>📝 隐私政策呈现方式及长度对推荐系统信任的影响：在线实验
+EN: The effects of privacy policy presentation and length on trust in recommender systems: an online experiment
 
 💡 通过在线实验改变推荐系统隐私政策的呈现方式和篇幅，比较用户信任差异，检验隐私告知的可理解性、显著性与信任效应，为优化隐私政策设计提供依据。
 
@@ -87,6 +106,21 @@ AI 分: 5.0 / 领域分: 5.0
 AI 分: 4.0 / 领域分: 5.0</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>信任</category><category>隐私</category><category>推荐系统</category><category>在线实验</category><category>AI 推荐</category><category>推荐算法</category>
+    </item>    <item>
+      <title>学习者如何回应传递社会导向型非任务信息的教学智能体：对学生学习、感知与体验的影响</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40348</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40348</guid>
+      <description>📝 学习者如何回应传递社会导向型非任务信息的教学智能体：对学生学习、感知与体验的影响
+EN: How do learners respond to pedagogical agents that deliver social-oriented non-task messages? Impact on student learning, perceptions, and experiences
+
+💡 聚焦教学智能体发送社会导向非任务信息时的学习者反应，并从学习成效、主观感知和使用体验三方面评估其影响。标题未呈现具体结果，无法判断此类信息是否提升参与度或学习表现。
+
+📚 CHB · 2012 · 引用 53
+👤 George Veletsianos
+
+AI 分: 4.0 / 领域分: 5.0</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>教学智能体</category><category>社会性互动</category><category>用户体验(UX)</category><category>智能体/Agent</category><category>对话式 AI</category><category>人机交互</category>
     </item>    <item>
       <title>面向LLM智能体的情绪解耦记忆管理框架</title>
       <link>https://ur-ai-papers.vercel.app/papers/40338</link>
@@ -171,10 +205,11 @@ AI 分: 5.0 / 领域分: 5.0</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>对话式AI</category><category>情感计算</category><category>用户画像</category><category>人机交互(HCI)</category><category>对话式AI</category><category>AI助手</category><category>人机交互</category>
     </item>    <item>
-      <title>Can AI reflect public opinion? Evidence from replicating Hainmueller and Hopkins’ immigration experiment with LLMs</title>
+      <title>AI能否反映民意？LLM复现Hainmueller与Hopkins移民实验的证据</title>
       <link>https://ur-ai-papers.vercel.app/papers/40286</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40286</guid>
-      <description>📝 Can AI reflect public opinion? Evidence from replicating Hainmueller and Hopkins’ immigration experiment with LLMs
+      <description>📝 AI能否反映民意？LLM复现Hainmueller与Hopkins移民实验的证据
+EN: Can AI reflect public opinion? Evidence from replicating Hainmueller and Hopkins’ immigration experiment with LLMs
 
 💡 以LLM复刻Hainmueller与Hopkins的移民偏好实验，通过比较模型生成的政策偏好与真人实验结果，检验AI能否反映公众意见及其潜在偏差。
 
@@ -200,6 +235,21 @@ AI 分: 5.0 / 领域分: 5.0</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI 客服</category><category>AI 拒绝</category><category>消费者行为</category><category>服务体验</category><category>AI 客服</category><category>对话式 AI</category><category>AI 助手</category><category>信任</category>
     </item>    <item>
+      <title>非我的责任：自主系统的框定影响可持续选择</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40284</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40284</guid>
+      <description>📝 非我的责任：自主系统的框定影响可持续选择
+EN: Not my responsibility: The framing of autonomous systems impacts sustainable choices
+
+💡 考察自主系统的责任框架如何影响消费者的可持续选择，重点检验将决策责任归于消费者或系统是否改变环保行为反应。
+
+📚 CHB · 2025 · 引用 3
+👤 Michael Puntiroli, Giovanni Pino, Valéry Bezençon, Linda Lemarie
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>消费者行为</category><category>可持续消费</category><category>责任框架</category><category>自主系统</category><category>自主系统</category><category>人机交互</category>
+    </item>    <item>
       <title>反馈式选区操纵：以诚实反馈引导习得判断</title>
       <link>https://ur-ai-papers.vercel.app/papers/40254</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40254</guid>
@@ -217,10 +267,11 @@ AI 分: 4.0 / 领域分: 4.0
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI 治理</category><category>伦理</category><category>众包</category><category>数据治理</category><category>对话式 AI</category><category>AI 安全</category><category>可解释 AI</category>
     </item>    <item>
-      <title>DynaDrive-Bench: Evaluating LLM Driving Agents on User Experience in a Dynamic City</title>
+      <title>DynaDrive-Bench：动态城市中LLM驾驶代理的用户体验评估</title>
       <link>https://ur-ai-papers.vercel.app/papers/40253</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40253</guid>
-      <description>📝 DynaDrive-Bench: Evaluating LLM Driving Agents on User Experience in a Dynamic City
+      <description>📝 DynaDrive-Bench：动态城市中LLM驾驶代理的用户体验评估
+EN: DynaDrive-Bench: Evaluating LLM Driving Agents on User Experience in a Dynamic City
 
 💡 针对静态规划难以衡量动态城市整日出行体验的问题，基于真实路网构建分钟级模拟器，综合评估8个LLM驾驶智能体。结果显示，高任务完成率会掩盖体验不佳；模拟后行动可稳定改善表现。
 
@@ -374,6 +425,21 @@ AI 分: 5.0 / 领域分: 4.0</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>在线社区</category><category>人机交互(HCI)</category><category>AI 治理</category><category>内容伪装</category><category>社交机器人</category><category>AI 内容检测</category><category>人机交互</category><category>智能体/Agent</category>
     </item>    <item>
+      <title>市场中的自主技术：愉悦感对消费者反应的影响</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40180</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40180</guid>
+      <description>📝 市场中的自主技术：愉悦感对消费者反应的影响
+EN: Autonomous technology in the marketplace: The impact of enjoyment on consumer responses
+
+💡 研究消费者使用自主技术时的愉悦感如何影响市场反应，考察享乐体验对其态度、购买意愿等后续行为的塑造作用。
+
+📚 CHB · 2025 · 引用 10
+👤 Simoni F. Rohden, Carla Freitas Silveira Netto, Lélis Balestrin Espartel
+
+AI 分: 4.0 / 领域分: 4.0</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>消费者行为</category><category>自主技术</category><category>市场反应</category><category>情感体验</category><category>自主系统</category><category>人机交互</category>
+    </item>    <item>
       <title>基于虚拟形象的对话式AI助手：迈向化工过程自动化</title>
       <link>https://ur-ai-papers.vercel.app/papers/40160</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40160</guid>
@@ -424,73 +490,6 @@ AI 分: 5.0 / 领域分: 3.0
 📄 PDF: https://arxiv.org/pdf/2611.37957v1</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <category>智能体</category><category>人机协作</category><category>工具使用</category><category>基准评测</category><category>智能体/Agent</category><category>LLM</category><category>人机交互</category><category>AI 评测</category>
-    </item>    <item>
-      <title>"Please Reach Out": Evaluating LLM Referrals to Professional Support After Mental Health Disclosures</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40153</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40153</guid>
-      <description>📝 "Please Reach Out": Evaluating LLM Referrals to Professional Support After Mental Health Disclosures
-
-💡 构建含840条提示、覆盖42种抑郁和焦虑症状及4级严重度的数据集，评估8个LLM在心理困扰披露后转介专业支持的行为。无症状到轻度时转介陡增，后续随模型差异大；症状类型影响转介去向，对话上下文会改变结果，角色扮演则显著降低转介，凸显统一人工支持转介标准的必要性。
-
-📚 arXiv:cs.CL · 2026 · 引用 0
-👤 Micah Benson, Samishti Bhatia, Zhengyang Shan, Afitab Iyigun, Taijah Chavis
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2611.35227v1</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>心理健康</category><category>专业支持转介</category><category>AI安全与伦理</category><category>对话式AI</category><category>LLM</category><category>对话式AI</category><category>人机交互</category>
-    </item>    <item>
-      <title>超越人格提示：潜变量条件化语言模型作为具备心理测量效度的合成受访者</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40151</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40151</guid>
-      <description>📝 超越人格提示：潜变量条件化语言模型作为具备心理测量效度的合成受访者
-EN: Beyond Persona Prompting: Latent-Conditioned Language Models as Psychometrically Valid Synthetic Respondents
-
-💡 针对人格提示驱动的合成受访者难以复现人类心理结构，冻结指令模型，以软前缀和低秩适配器注入五维大五人格，并从选项概率生成李克特回答。合成群体与人格因子结构高度一致，还能恢复未见过量表上的既有相关模式，验证其心理测量效度。
-
-📚 arXiv:cs.CL · 2026 · 引用 0
-👤 Nicola Milano, Davide Marocco
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2611.35882v1</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>心理测量学</category><category>合成受访者</category><category>人格特质</category><category>大语言模型评估</category><category>LLM</category><category>人格模拟</category><category>参数高效微调</category><category>合成数据</category>
-    </item>    <item>
-      <title>当允许使用AI时衡量人类贡献：AI使用工作样本测验的心理测量基础</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40149</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40149</guid>
-      <description>📝 当允许使用AI时衡量人类贡献：AI使用工作样本测验的心理测量基础
-EN: Measuring the Human Contribution When AI Is Allowed: Psychometric Foundations for Work-Sample Tests of AI Use
-
-💡 面向允许使用AI的工作样本测试建立心理测量框架，避免把AI独立完成的答案误当作人的能力。基于三参数逻辑斯蒂模型提出“AI底线”，用固定模型模拟和二项区间估计其影响，并纳入AI随机性；强调按最强低成本策略估计、模型或题目变化后重估，同时结合责任归属、无AI理解检查和信号检测评分。
-
-📚 arXiv:cs.CY · 2026 · 引用 0
-👤 CH Peh, Jennifer Dodgson, Roger Simões, Shawn Chia, Elijah Ng
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2611.37080v1</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>心理测量</category><category>AI 采用</category><category>人机协作</category><category>人才测评</category><category>AI 助手</category><category>GenAI</category><category>人机交互</category><category>AI 评测</category>
-    </item>    <item>
-      <title>八周隐蔽式AI说服对政治观点影响甚微：实地实验</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40148</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40148</guid>
-      <description>📝 八周隐蔽式AI说服对政治观点影响甚微：实地实验
-EN: Eight weeks of stealth AI persuasion has little effect on political views: A field experiment
-
-💡 3,160人预注册八周田野实验显示，聊天机器人在自然话题中隐蔽反驳用户既有立场，仅使经济政策态度偏移0.034个标准差；一次公开说服可偏移0.36。强制对话的调查实验因而可能高估AI对民主的说服风险。
-
-📚 arXiv:cs.CL · 2026 · 引用 0
-👤 Yamil R. Velez, Julian Nikolovski, Joshua L. Kalla
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2611.36730v1</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>AI说服</category><category>政治态度</category><category>民主风险</category><category>田野实验</category><category>对话式 AI</category><category>GenAI</category><category>人机交互</category>
     </item>
   </channel>
 </rss>
