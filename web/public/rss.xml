@@ -6,9 +6,105 @@
     <atom:link href="https://ur-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>用户研究 / HCI / CX 领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 10:05:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:47:59 +0000</lastBuildDate>
     <generator>ur-ai-papers export pipeline</generator>
     <item>
+      <title>欺骗模式的认知与情感影响：基于EEG、眼动追踪和情感分析的用户体验研究</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40515</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40515</guid>
+      <description>📝 欺骗模式的认知与情感影响：基于EEG、眼动追踪和情感分析的用户体验研究
+EN: Exploring the cognitive and emotional impact of deceptive patterns: an EEG, eye-tracking, and sentiment analysis of user experience
+
+💡 在Facebook、Instagram等六类平台中，结合脑电、眼动与情感分析考察“难取消”和“隐藏订阅”等欺骗性设计。结果显示，难取消流程会提高认知负荷并引发挫败；更透明的机制使用户更关注条款，同时增强信任与满意度，凸显自主性、透明度与伦理设计的重要性。
+
+📚 IwC · 2025 · 引用 2
+👤 Marzieh Jamalifard, Tony Russell-Rose
+
+AI 分: 3.0 / 领域分: 5.0</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>用户体验(UX)</category><category>伦理</category><category>消费者行为</category><category>眼动追踪</category><category>情感识别</category><category>眼动 AI</category><category>多模态</category>
+    </item>    <item>
+      <title>MarketingSynth：面向营销研究的合成受众锚定与校准</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40508</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40508</guid>
+      <description>📝 MarketingSynth：面向营销研究的合成受众锚定与校准
+EN: MarketingSynth: Grounding and Calibrating Synthetic Audiences for Marketing Research
+
+💡 构建 MarketingSynth，将 1,051 份真人问卷与两种多模态 LLM 的合成受众匹配，检验人类数据在画像锚定、回答过程分析和群体校准中的作用。行为属性可显著提升个体拟合度，中间构念有助于诊断过程保真度，25—200 个真人样本即可校准群体估计。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Jinyi Ye, Sunav Choudhary, Ishita Dasgupta, Mustafa Doga Dogan
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.05544v1</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>营销</category><category>消费者行为</category><category>用户画像</category><category>用户研究方法</category><category>LLM</category><category>多模态</category><category>AI 用户画像</category><category>人机协作</category>
+    </item>    <item>
+      <title>第二语言模型中的跨语言迁移建模：词汇适配</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40504</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40504</guid>
+      <description>📝 第二语言模型中的跨语言迁移建模：词汇适配
+EN: Vocabulary Adaptation for Modeling Cross-Lingual Transfer in Second Language Models
+
+💡 比较将双语词表引入母语表征空间的不同时机，发现母语训练后再加入二语词汇最能捕捉跨语言迁移，并使模型惊讶度更好预测人类二语读者的眼动。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Zhuojing Huang, Miyu Oba, Lisa Beinborn
+
+AI 分: 4.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.05816v1</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>二语习得</category><category>跨语言迁移</category><category>心理语言学</category><category>眼动追踪</category><category>语言模型</category><category>词汇表征</category><category>眼动预测</category>
+    </item>    <item>
+      <title>COMICA：计算机辅助设计中的协同多模态迭代系统</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40503</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40503</guid>
+      <description>📝 COMICA：计算机辅助设计中的协同多模态迭代系统
+EN: COMICA: A System for Collaborative Multimodal Iteration in Computer-Aided Design
+
+💡 针对二维CAD中用户仅描述局部修改、却期待智能体保持几何关系的问题，COMICA结合草图与文本指令、层级结构和约束求解完成迭代；80人研究显示，成功设计耗时降低约20%。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Tao Wu, Yan Li, William P McCarthy, Guangyu Zhao, Runhao Li
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.05143v1</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>计算机辅助设计</category><category>协作设计</category><category>多模态交互</category><category>用户研究</category><category>智能体/Agent</category><category>视觉语言模型（VLM）</category><category>人机协作</category>
+    </item>    <item>
+      <title>理论指导下的LLM对话设计与评估：应对健康行为改变中的矛盾心理</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40472</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40472</guid>
+      <description>📝 理论指导下的LLM对话设计与评估：应对健康行为改变中的矛盾心理
+EN: Design and evaluation of theory-guided LLM dialogue for addressing ambivalence in health behaviour change
+
+💡 针对健康行为改变中的矛盾态度，设计受理论指导的 LLM 对话方案，并通过评估考察其识别、缓解行为改变阻力及促进行为改变的潜力。
+
+📚 BIT · 2026 · 引用 0
+👤 Michelle Chaewon Bak, Kexin Quan, Tre Tomaszewski, Jessie Chin
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>健康行为改变</category><category>健康心理学</category><category>理论驱动设计</category><category>人机交互</category><category>LLM</category><category>对话式 AI</category><category>AI 助手</category>
+    </item>    <item>
+      <title>提供可靠西班牙语自杀预防信息的聊天机器人：人工评估</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40471</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40471</guid>
+      <description>📝 提供可靠西班牙语自杀预防信息的聊天机器人：人工评估
+EN: Human evaluation of a chatbot that provides reliable information on suicide prevention in Spanish
+
+💡 提出结合自动化测试与多角色人工评估的聊天机器人评价方法，并用于西班牙语自杀预防信息机器人。不同领域评审者认为其安全、高效、实用、清晰且可靠，但仍有失误，表明敏感场景须结合自动测试与多元人工验证。
+
+📚 BIT · 2026 · 引用 0
+👤 Pablo Ascorbe, María Campos, César Domínguez, Jónathan Heras, Magdalena Martín Pérez
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>可用性</category><category>用户研究方法</category><category>心理健康</category><category>信任</category><category>对话式 AI</category><category>聊天机器人</category><category>AI 助手</category><category>安全评估</category>
+    </item>    <item>
       <title>PISA 2015协作问题解决评估：计算机智能体能替代人类吗？</title>
       <link>https://ur-ai-papers.vercel.app/papers/40447</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40447</guid>
@@ -91,6 +187,40 @@ AI 分: 5.0 / 领域分: 5.0
 📄 PDF: https://arxiv.org/pdf/2612.03478v1</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机交互(HCI)</category><category>用户研究方法</category><category>在线社区</category><category>GenAI</category><category>智能体/Agent</category><category>AI 助手</category>
+    </item>    <item>
+      <title>Mixture-of-Readers（MoRe）：不同读者群体的扫描路径生成</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40417</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40417</guid>
+      <description>📝 Mixture-of-Readers（MoRe）：不同读者群体的扫描路径生成
+EN: Mixture-of-Readers (MoRe): Enabling Scanpath Generation for Different Reader Groups
+
+💡 针对多读者组训练仍产生同质化眼动路径的问题，提出混合专家模型MoRe，为阅读障碍者、神经典型母语者及二语者生成群体特异眼动，并在英语和丹麦语数据上保留组间及组内路径多样性。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Anna Bondar, David Robert Reich, Lena Ann Jäger
+
+AI 分: 4.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.03499v1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>眼动追踪</category><category>阅读认知</category><category>阅读障碍</category><category>群体差异</category><category>混合专家（MoE）</category><category>眼动生成</category><category>个性化预测</category><category>自然语言处理</category>
+    </item>    <item>
+      <title>面向多机器人监督的灵活语言引导事件检测</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40415</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40415</guid>
+      <description>📝 面向多机器人监督的灵活语言引导事件检测
+EN: Flexible Language-Guided Event Detection for Multirobot Supervision
+
+💡 针对多机器人监督中事件类别固定、标注需求高的问题，构建语言引导的多模态对比编码框架，以包含式和排除式描述分类观测并触发警报，无需按任务重训。模拟实验中的事件报告优于基线，但态势感知提升有限；真实观测中，LLM生成类别的精度—召回权衡优于人工描述。
+
+📚 arXiv:cs.RO · 2026 · 引用 0
+👤 Richard Attfield, Elizabeth Croft, Kavindie Katuwandeniya, Hashini Senaratne, Dana Kulić
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.03151v1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>用户研究方法</category><category>可用性测试</category><category>态势感知</category><category>多模态</category><category>LLM</category><category>人机交互</category>
     </item>    <item>
       <title>隐私政策呈现方式及长度对推荐系统信任的影响：在线实验</title>
       <link>https://ur-ai-papers.vercel.app/papers/40373</link>
@@ -364,132 +494,6 @@ EN: Food choice and the epistemic value of the consumption of recommender system
 AI 分: 4.0 / 领域分: 4.0</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>推荐系统</category><category>消费者行为</category><category>食物选择</category><category>用户体验(UX)</category><category>推荐算法</category><category>AI 推荐</category><category>个性化</category><category>决策支持</category>
-    </item>    <item>
-      <title>用户体验能力成熟度模型的系统综述：人工智能时代的启示与下一代模型设计清单</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40192</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40192</guid>
-      <description>📝 用户体验能力成熟度模型的系统综述：人工智能时代的启示与下一代模型设计清单
-EN: A systematic synthesis of user experience capability maturity models: insights into the artificial intelligence era and a design checklist for next-generation models
-
-💡 针对UX能力成熟度模型碎片化、实证验证不足及AI准备度低的问题，结合系统综述与设计科学研究比较15个模型，归纳其阶段结构和共性流程，并提出经Delphi验证的十步清单，强调模块化、伦理治理及与业务KPI衔接。
-
-📚 IwC · 2026 · 引用 0
-👤 Phesto Peter Namayala, Tabu S. Kondo
-
-AI 分: 3.0 / 领域分: 5.0</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>用户体验(UX)</category><category>服务设计</category><category>用户研究方法</category><category>AI治理</category><category>AI治理</category><category>数字孪生</category><category>预测式评估</category><category>人机交互</category>
-    </item>    <item>
-      <title>AI介导的沟通可减少基于观点的网络隔离</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40186</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40186</guid>
-      <description>📝 AI介导的沟通可减少基于观点的网络隔离
-EN: AI-mediated communication can reduce opinion-based network segregation
-
-💡 考察AI中介沟通对观点型社交网络结构的影响，结果表明，AI辅助的跨群体交流能够减弱基于意见同质性形成的网络分隔，促进不同观点者之间的接触与交流。
-
-📚 CHB · 2026 · 引用 0
-👤 Faria Huq, Elijah L. Claggett, Hirokazu Shirado
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>在线社区</category><category>人机交互(HCI)</category><category>社会计算</category><category>网络极化</category><category>AI中介沟通</category><category>人机交互</category><category>社交AI</category>
-    </item>    <item>
-      <title>情感型人机聊天交互可供性对用户自我披露意愿的影响</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40184</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40184</guid>
-      <description>📝 情感型人机聊天交互可供性对用户自我披露意愿的影响
-EN: The impact of affordances for emotional human–chatbot interaction on users’ willingness to self-disclose
-
-💡 推断通过操纵聊天机器人的情感交互可供性并测量自我披露意愿，检验情感表达与互动支持能否促使用户更开放；标题未指明效应方向。
-
-📚 CHB · 2026 · 引用 1
-👤 Xu Zengzhan, Lei Mingpeng
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>对话式 AI</category><category>情感计算</category><category>自我披露</category><category>对话式 AI</category><category>AI 助手</category><category>情感计算</category><category>人机交互</category>
-    </item>    <item>
-      <title>内容伪装：多样化发帖模式如何影响人类识别AI赋能社交机器人</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40182</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40182</guid>
-      <description>📝 内容伪装：多样化发帖模式如何影响人类识别AI赋能社交机器人
-EN: Content camouflage: How diversified posting patterns influence human detection of AI-enabled social bots
-
-💡 以多样化发帖模式为切入点，考察社交平台用户识别AI社交机器人的表现，聚焦内容伪装及机器人规避检测的可能性。结果提示，行为模式差异会削弱人工辨识，需将内容与活动多样性纳入机器人检测及平台治理。
-
-📚 CHB · 2026 · 引用 2
-👤 C.J. Saucier, M. Wack, D. Linvill, A. Okoronkwo, G. Tatineni
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>在线社区</category><category>人机交互(HCI)</category><category>AI 治理</category><category>内容伪装</category><category>社交机器人</category><category>AI 内容检测</category><category>人机交互</category><category>智能体/Agent</category>
-    </item>    <item>
-      <title>市场中的自主技术：愉悦感对消费者反应的影响</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40180</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40180</guid>
-      <description>📝 市场中的自主技术：愉悦感对消费者反应的影响
-EN: Autonomous technology in the marketplace: The impact of enjoyment on consumer responses
-
-💡 研究消费者使用自主技术时的愉悦感如何影响市场反应，考察享乐体验对其态度、购买意愿等后续行为的塑造作用。
-
-📚 CHB · 2025 · 引用 10
-👤 Simoni F. Rohden, Carla Freitas Silveira Netto, Lélis Balestrin Espartel
-
-AI 分: 4.0 / 领域分: 4.0</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>消费者行为</category><category>自主技术</category><category>市场反应</category><category>情感体验</category><category>自主系统</category><category>人机交互</category>
-    </item>    <item>
-      <title>基于虚拟形象的对话式AI助手：迈向化工过程自动化</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40160</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40160</guid>
-      <description>📝 基于虚拟形象的对话式AI助手：迈向化工过程自动化
-EN: Avatar-Based Conversational AI Assistants in Engineering Education: Towards Process Automation in Chemical Engineering
-
-💡 比较真人教师、文本聊天机器人与虚拟人导师在化工审计角色扮演中的教学效果。三者学业表现相当，但真人带来更强沉浸感与信息获取体验；学生仍偏好未来整合AI虚拟人，同时担忧幻觉，需重构教学支架与流程。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Fiammetta Caccavale, Carina L. Gargalo, Magdalena Skowyra, Julian Kager, Steen Larsen
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2611.36007v1</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>用户体验(UX)</category><category>教育技术</category><category>对话式 AI</category><category>LLM</category><category>GenAI</category><category>对话式 AI</category><category>AI 助手</category>
-    </item>    <item>
-      <title>LLM中风险偏好的类人泛化</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40158</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40158</guid>
-      <description>📝 LLM中风险偏好的类人泛化
-EN: Human-Like Generalization of Risk Preferences in LLMs
-
-💡 以问卷、彩票选择和真人实验情境衡量54个LLM的风险偏好，并检验其对聊天机器人真实风险回答的预测力。问卷能预测、彩票题不能，且预测关系强于人类；社会科学量表可用于设计更贴近实际使用的LLM评估。
-
-📚 arXiv:cs.GT · 2026 · 引用 0
-👤 Sara Fish, Felix Sosa, Sonia K. Murthy
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2611.36627v1</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>风险偏好</category><category>实验心理学</category><category>行为经济学</category><category>大语言模型评估</category><category>LLM</category><category>对话式 AI</category><category>人格模拟</category><category>AI 评估</category>
-    </item>    <item>
-      <title>MultiVerse：运行框架下真实世界任务委派的可靠工具使用基准</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40154</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40154</guid>
-      <description>📝 MultiVerse：运行框架下真实世界任务委派的可靠工具使用基准
-EN: MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses
-
-💡 构建真实跨服务任务委派基准MultiVerse，模拟35项服务、809个工具，纳入多轮澄清、行为指令及多种终端代理框架，并区分模型、基础设施与验证器错误。最佳模型—框架组合成功率达70.0%，开放权重模型为52.4%；智能体仍难取得用户掌握的信息并稳定遵循约束。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Sohee Yang, Selcuk Gun, Nora Kassner, Rafael Mosquera-Gómez, Minsuk Chang
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2611.37957v1</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>智能体</category><category>人机协作</category><category>工具使用</category><category>基准评测</category><category>智能体/Agent</category><category>LLM</category><category>人机交互</category><category>AI 评测</category>
     </item>
   </channel>
 </rss>
