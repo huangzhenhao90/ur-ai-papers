@@ -6,9 +6,77 @@
     <atom:link href="https://ur-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>用户研究 / HCI / CX 领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 09:47:59 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:53:40 +0000</lastBuildDate>
     <generator>ur-ai-papers export pipeline</generator>
     <item>
+      <title>PEER HELPER培训聊天机器人：面向工程专业同伴顾问的规模化培训</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40545</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40545</guid>
+      <description>📝 PEER HELPER培训聊天机器人：面向工程专业同伴顾问的规模化培训
+EN: The PEER HELPER Training Chatbot for Scalable Peer Advisor Training in Engineering Programs
+
+💡 PEER HELPER利用大语言模型、检索增强生成和情境角色扮演，为工程同伴顾问提供可重复训练、实时谈话意图提示及复盘引导。11名参与者的初步反馈显示可用性与练习价值较好，但反馈解释、教练建议和长期进度回顾仍需优化。
+
+📚 arXiv:cs.CY · 2026 · 引用 0
+👤 Yilin Zhang, Bruce F. Carroll, Jinnie Shin, Kent J. Crippen
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.06646v1</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>对话式 AI</category><category>AI 助手</category><category>可用性测试</category><category>用户体验(UX)</category><category>LLM</category><category>对话式 AI</category><category>AI 助手</category><category>检索增强生成(RAG)</category>
+    </item>    <item>
+      <title>理解隐私研究中人类与合成参与者之间的差异</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40543</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40543</guid>
+      <description>📝 理解隐私研究中人类与合成参与者之间的差异
+EN: Understanding the Divergence Between Human and Synthetic Participants in Privacy Research
+
+💡 针对LLM合成受众能否替代真人参与隐私研究，使用130个参与者匹配智能体，在5个模型和3种人物设定下比较回答分布、处理效应与结构关系。总体分布拟合并不保证个体、行为或结构忠实；部分配置虽复现效应方向，却扭曲幅度，且真人基准中的4项效应均不显著，说明合成受众应按具体实证主张验证，不能作为通用真人替代。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Md Rokonuzzaman Reza, Eren Celebi, William G. S. Vinning, Reza Ghaiumy Anaraky
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.06451v1</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>用户研究方法</category><category>隐私研究</category><category>合成受试者</category><category>实验效度</category><category>LLM</category><category>智能体/Agent</category><category>合成用户模拟</category>
+    </item>    <item>
+      <title>当AI智能体表现欠佳：评估用于非视觉交互的计算机操作智能体</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40541</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40541</guid>
+      <description>📝 当AI智能体表现欠佳：评估用于非视觉交互的计算机操作智能体
+EN: When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction
+
+💡 基于8名盲人屏幕阅读器用户三周日记数据，评测5个计算机操作智能体及无障碍原型OLLA。最佳智能体仅完成52.5%的日常命令，主要受界面定位、约束跟踪和任务终止影响；用户还要求情境化解释、即时协助及行动控制。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Satwik Ram Kodandaram, Monalika Padma Reddy, Xiaojun Bi, Jiawei Zhou, IV Ramakrishnan
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.07780v1</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>可访问性</category><category>用户研究方法</category><category>可用性测试</category><category>人机交互(HCI)</category><category>智能体/Agent</category><category>计算机操作智能体</category><category>人机交互</category><category>可用性 AI</category>
+    </item>    <item>
+      <title>将AI辅助编码追溯至多模态访谈证据：ChromaScribe的可用性研究</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40539</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40539</guid>
+      <description>📝 将AI辅助编码追溯至多模态访谈证据：ChromaScribe的可用性研究
+EN: Tracing AI-Assisted Codes to Multimodal Interview Evidence: A Usability Study of ChromaScribe
+
+💡 ChromaScribe通过颜色编码、可视化跨访谈编码及音文溯源，辅助21名定性研究者开展多模态访谈分析。研究发现其支持探索、比较与协作，但可视复杂度、学习成本、不确定性解释和数据治理仍待改善。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Ester Chen, Nikita Bhyri, Vidhi Rathod, Hidy Kong
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.07051v1</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>可视化</category><category>可解释性</category><category>用户体验(UX)</category><category>可用性测试</category><category>GenAI</category><category>多模态</category><category>可解释 AI</category><category>人机交互</category>
+    </item>    <item>
       <title>欺骗模式的认知与情感影响：基于EEG、眼动追踪和情感分析的用户体验研究</title>
       <link>https://ur-ai-papers.vercel.app/papers/40515</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40515</guid>
@@ -154,6 +222,23 @@ AI 分: 5.0 / 领域分: 3.0
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>用户研究方法</category><category>问卷</category><category>社会信念网络</category><category>人口统计偏差</category><category>LLM</category><category>AI用户画像</category><category>合成数据</category>
     </item>    <item>
+      <title>当LLMs代表群体发声：合成调查回答中的人口统计误表征</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40424</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40424</guid>
+      <description>📝 当LLMs代表群体发声：合成调查回答中的人口统计误表征
+EN: When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses
+
+💡 以10份美加高质量问卷为基准，在7个议题上用3个LLM及人物提示模拟不同人口群体，并比较回答准确性与群体差异。模型结果甚至不及直接采用总体平均值，对低教育、低收入、无业及少数族裔的偏差更大；其会压缩或夸大差异，且不同模型扭曲方向不一，难以可靠识别哪些群体真正分化。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Martin Lukk, Neemias B. da Silva, Ali Sutani, Abhishek Moturu, Harris Yang
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.04885v1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>问卷研究</category><category>用户画像</category><category>人口群体偏见</category><category>调查模拟</category><category>LLM</category><category>AI 用户画像</category><category>合成受访者</category>
+    </item>    <item>
       <title>Character.Ai的奇特案例：设计意图、情境化使用与会说话的机器：HCI视角</title>
       <link>https://ur-ai-papers.vercel.app/papers/40423</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40423</guid>
@@ -221,6 +306,23 @@ AI 分: 5.0 / 领域分: 4.0
 📄 PDF: https://arxiv.org/pdf/2612.03151v1</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机交互(HCI)</category><category>用户研究方法</category><category>可用性测试</category><category>态势感知</category><category>多模态</category><category>LLM</category><category>人机交互</category>
+    </item>    <item>
+      <title>EXPRESS：面向机器的营销：AI智能体如何响应促销线索</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40400</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40400</guid>
+      <description>📝 EXPRESS：面向机器的营销：AI智能体如何响应促销线索
+EN: EXPRESS: Marketing to Machines: How AI Agents Respond to Promotional Cues
+
+💡 通过Agentyx环境对6个AI模型开展重复选择实验，在8类商品中操纵7种促销线索、信息属性、位置和呈现模态。视觉促销线索多降低商品被选概率，结构化文本则产生更分化且常为正面的效应，社会证明尤为明显；位置也影响选择，而低价、高评分和更多评论的效应最稳定，显示AI代理已成为区别于真人的商业影响对象。
+
+📚 JIM · 2026 · 引用 1
+👤 Jafar Sabbah, Oguz Ali Acar
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://doi.org/10.2139/ssrn.6406639</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>营销</category><category>广告</category><category>消费者行为</category><category>促销策略</category><category>智能体/Agent</category><category>多模态</category>
     </item>    <item>
       <title>隐私政策呈现方式及长度对推荐系统信任的影响：在线实验</title>
       <link>https://ur-ai-papers.vercel.app/papers/40373</link>
@@ -396,104 +498,6 @@ AI 分: 4.0 / 领域分: 4.0
 📄 PDF: https://arxiv.org/pdf/2611.40097v1</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI 治理</category><category>伦理</category><category>众包</category><category>数据治理</category><category>对话式 AI</category><category>AI 安全</category><category>可解释 AI</category>
-    </item>    <item>
-      <title>DynaDrive-Bench：动态城市中LLM驾驶代理的用户体验评估</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40253</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40253</guid>
-      <description>📝 DynaDrive-Bench：动态城市中LLM驾驶代理的用户体验评估
-EN: DynaDrive-Bench: Evaluating LLM Driving Agents on User Experience in a Dynamic City
-
-💡 针对静态规划难以衡量动态城市整日出行体验的问题，基于真实路网构建分钟级模拟器，综合评估8个LLM驾驶智能体。结果显示，高任务完成率会掩盖体验不佳；模拟后行动可稳定改善表现。
-
-📚 arXiv:cs.CL · 2026 · 引用 0
-👤 Jingjie Hu, Lei Li, Jiayi Su, Runmin Cong, Cong Zhang
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2611.39889v1</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>用户体验(UX)</category><category>人机交互(HCI)</category><category>可用性</category><category>交通出行</category><category>LLM</category><category>智能体/Agent</category><category>人机交互</category>
-    </item>    <item>
-      <title>面向真实干预的合成参与者：微调LLM增强行为随机对照试验的局限</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40250</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40250</guid>
-      <description>📝 面向真实干预的合成参与者：微调LLM增强行为随机对照试验的局限
-EN: Synthetic Participants for Real Interventions: The Limits of Augmenting Behavioral RCTs with Fine-Tuned LLMs
-
-💡 用GPT-4o及四种开源模型模拟加纳、瑞典疫苗接种实验参与者，以检验LLM能否预判并提升RCT效果。模型经试点微调后虽可恢复总体接种率，却会复现试点而非留出样本的处理效应；仅瑞典问卷态度数据能改善个体预测，精度最高提升15%。
-
-📚 arXiv:econ.EM · 2026 · 引用 0
-👤 Tommaso Batistoni, Martina Beretta, Raymond Low, Ariele Niccoli, Raymond Duch
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2611.38608v1</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>用户研究方法</category><category>实验设计</category><category>行为预测</category><category>方法验证</category><category>LLM</category><category>GPT-4o</category><category>微调</category><category>合成参与者</category>
-    </item>    <item>
-      <title>一致性并非忠实性：将VLM角色作为合成视觉受众进行审计</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40249</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40249</guid>
-      <description>📝 一致性并非忠实性：将VLM角色作为合成视觉受众进行审计
-EN: Agreement Is Not Fidelity: Auditing VLM Personas as a Synthetic Visual Audience
-
-💡 检验VLM人格化“合成观众”与人评一致是否等于忠实。Qwen2-VL经统一校准后对照片和绘画评分，并分析群体差距、评论属性及编辑反馈；发现一致性可由校准、提示和群体偏差解释，去人格提示在照片上更准，群体差距多为偏移甚至反向，属性仍可从评论解码，且未改善图像编辑效果。
-
-📚 arXiv:cs.CV · 2026 · 引用 0
-👤 Sajjad Pakdamansavoji, Amin Fadaeinejad
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2611.38245v1</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>用户研究方法</category><category>人机交互(HCI)</category><category>合成受众</category><category>模型评测</category><category>多模态</category><category>视觉语言模型(VLM)</category><category>AI 用户画像</category><category>AI 评测</category>
-    </item>    <item>
-      <title>人类对AI的认知建构中的空间与时间</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40245</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40245</guid>
-      <description>📝 人类对AI的认知建构中的空间与时间
-EN: Space and Time in Human Construals of AI
-
-💡 两项开放式在线调查收集LLM用户对AI空间与时间位置的理解，结合生活世界现象学分析发现：人们以“此时此地”的自我为中心，通过定位、可达、耦合与重构理解AI，并形成异时同处、弥漫时空及可交互的域外存在等关系类型。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Jaime Banks
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2611.38839v1</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互</category><category>用户研究方法</category><category>问卷</category><category>用户认知</category><category>LLM</category><category>人机交互</category>
-    </item>    <item>
-      <title>EXPRESS：服务机器人角色与服务类型：消费者行为反应的多方法考察</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40219</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40219</guid>
-      <description>📝 EXPRESS：服务机器人角色与服务类型：消费者行为反应的多方法考察
-EN: EXPRESS: Service Robot Roles and Service Types: A Multi-method Investigation of Consumer Behavioral Responses
-
-💡 融合银行真实选择数据、邮件行为、眼动、支付意愿与在线实验，检验体验型/信任型服务和协助/替代机器人角色对消费者反应的影响。机器人角色仅在信任型服务中显著影响评价；机器心智与AI个性化会削弱该效应，能力感知和评价不确定性解释其成因。
-
-📚 JIM · 2026 · 引用 0
-👤 Qi Yao, Liangjun Peng, Wenkai Zhou
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>消费者行为</category><category>服务体验</category><category>服务机器人</category><category>个性化</category><category>服务机器人</category><category>个性化 AI</category><category>人机交互</category>
-    </item>    <item>
-      <title>食品选择与推荐系统使用的认识论价值：以法国Yuka的感知价值为例</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40194</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40194</guid>
-      <description>📝 食品选择与推荐系统使用的认识论价值：以法国Yuka的感知价值为例
-EN: Food choice and the epistemic value of the consumption of recommender systems: the case of Yuka’s perceived value in France
-
-💡 以法国Yuka食品推荐应用为案例，分析用户借助推荐系统进行食物选择时获得的价值，区分决策支持与知识、确定性等认知收益。研究揭示，推荐服务不仅影响“选什么”，还可能改变用户对食品信息可信度及自身选择质量的认知。
-
-📚 BIT · 2023 · 引用 18
-👤 Ronan de Kervenoael, Alexandre Schwob, Rajibul Hasan, Sara Kemari
-
-AI 分: 4.0 / 领域分: 4.0</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>推荐系统</category><category>消费者行为</category><category>食物选择</category><category>用户体验(UX)</category><category>推荐算法</category><category>AI 推荐</category><category>个性化</category><category>决策支持</category>
     </item>
   </channel>
 </rss>
