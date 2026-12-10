@@ -6,9 +6,124 @@
     <atom:link href="https://ur-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>用户研究 / HCI / CX 领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:10:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:16:21 +0000</lastBuildDate>
     <generator>ur-ai-papers export pipeline</generator>
     <item>
+      <title>语言作为数字公共基础设施的包容性治理：Kenya语言语料库拟议框架案例研究</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43104</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43104</guid>
+      <description>📝 语言作为数字公共基础设施的包容性治理：Kenya语言语料库拟议框架案例研究
+EN: Inclusive governance for language as digital public infrastructure: A case study of the proposed Kenya language corpus framework
+
+💡 针对语言数据治理中的殖民式知识抽取与社群受益不足，通过肯尼亚50余名利益相关者参与式研究，提出语言数字公共基础设施四支柱框架，涵盖权力共享、本地化公共品标准及分层制裁。
+
+📚 arXiv:cs.CY · 2026 · 引用 0
+👤 Melissa Omino, Leonida Mutuku, Loise Mboo, Lilian Wanzare, Mark Irura
+
+AI 分: 4.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.15297v1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI 治理</category><category>数据正义</category><category>参与式研究</category><category>访谈</category><category>自然语言处理</category><category>AI 治理</category><category>多语言/低资源语言</category>
+    </item>    <item>
+      <title>通过人机辩论中的认知扭曲模式观察信任：话语分析仪表板</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43103</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43103</guid>
+      <description>📝 通过人机辩论中的认知扭曲模式观察信任：话语分析仪表板
+EN: Observing Trust Through Cognitive Distortion Patterns in Human-AI Debate: A Discourse Analytics Dashboard
+
+💡 将认知行为治疗中的12类认知扭曲转化为跨对话轮次的语言特征，以人机辩论为案例构建信任观察仪表盘，通过呈现扭曲趋势与主导思维模式，提供可解释的用户信任变化指标。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Artin Tonekaboni, Xin Wang
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.15326v1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>信任</category><category>可视化</category><category>人机交互(HCI)</category><category>对话分析</category><category>对话式 AI</category><category>自然语言处理</category><category>可解释 AI</category><category>人机交互</category>
+    </item>    <item>
+      <title>AI赋能的苏格拉底式提问如何影响学生的信任与依赖？</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43102</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43102</guid>
+      <description>📝 AI赋能的苏格拉底式提问如何影响学生的信任与依赖？
+EN: How Does AI-Empowered Socratic Questioning Influence Students' Trust and Reliance?
+
+💡 针对学生盲信生成式AI、过度依赖与认知卸载问题，开发不直接作答、以六类苏格拉底式提问引导反思的智能体。对40名研究生的问卷与反思文本分析显示，信任呈上升趋势，易用感下降，依赖无显著变化，但主动认知参与支持批判性信任的形成。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Sihan Sun, Yankun Ma, Zhihao Cui, Ying Zhang, Shurui Bai
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.14610v1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI教育</category><category>信任</category><category>AI依赖</category><category>人机协作</category><category>GenAI</category><category>智能体/Agent</category><category>AI助手</category>
+    </item>    <item>
+      <title>人机混合步行导览的访客接受度</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43101</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43101</guid>
+      <description>📝 人机混合步行导览的访客接受度
+EN: Visitor Acceptance of a Hybrid Human-AI Walking Tour
+
+💡 在马耳他瓦莱塔开展人机混合徒步导览试点，让游客与历史人物的LLM人格对话并由真人向导讲解。34份问卷显示，97%满意，但53%仍偏好纯人工导览、仅18%偏好混合模式；与历史人格的准社会互动比技术流畅性更能解释满意度和形式偏好。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Mark Bugeja, Matthew Kenely, Matthew Mangion, Dylan Seychell
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.14714v1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互</category><category>服务体验</category><category>文化遗产</category><category>准社会互动</category><category>LLM</category><category>对话式AI</category><category>AI助手</category>
+    </item>    <item>
+      <title>Spatial++：与实时生成式AI共同创作的具身交互配置研究</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43097</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43097</guid>
+      <description>📝 Spatial++：与实时生成式AI共同创作的具身交互配置研究
+EN: Spatial++: Investigations in Embodied Interaction Configurations for Co-Creating with Real-Time Generative AI
+
+💡 以黏土、乐器和手势动作三种具身探针，探索实时生成式AI中的协同创作。24人研究发现，具身行动与即时反馈能促进探索和实验，但只有当动作与输出关系清晰、参与者能识别自身影响时，才会形成共创感和较强控制感；既有具身经验也会影响交互直觉。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Summer Chao, Dina El-Zanfaly
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.15248v1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互</category><category>多模态交互</category><category>协同创作</category><category>用户体验(UX)</category><category>GenAI</category><category>多模态</category><category>人机协作</category>
+    </item>    <item>
+      <title>生成式AI旅行建议的校准式依赖：信任校准模型</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43083</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43083</guid>
+      <description>📝 生成式AI旅行建议的校准式依赖：信任校准模型
+EN: Calibrated reliance on generative AI travel advice: a trust calibration model
+
+💡 聚焦生成式AI旅行建议中用户信任与实际依赖程度不匹配的问题，构建信任校准模型，以识别过度信任或信任不足，并指导人机决策关系调整。
+
+📚 BIT · 2026 · 引用 0
+👤 Yu-Kai Huang, Cheng-Hsien Hsieh, Yu-Chao Cheng, Jian Mou
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>信任</category><category>AI 依赖</category><category>人机交互(HCI)</category><category>可解释性</category><category>GenAI</category><category>AI 助手</category><category>人机交互</category><category>可解释 AI</category>
+    </item>    <item>
+      <title>同步性促进非人类虚拟角色的利他决策</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43063</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43063</guid>
+      <description>📝 同步性促进非人类虚拟角色的利他决策
+EN: Synchrony facilitates altruistic decision making for non-human avatars
+
+💡 以非人类虚拟化身的行为同步为操控条件，考察同步性对利他决策的影响。结果表明，同步能够促进利他选择，提示协调一致的化身行为可能增强社会联结与社会临场感。
+
+📚 CHB · 2022 · 引用 21
+👤 Ken Fujiwara, Rens Hoegen, Jonathan Gratch, Norah E. Dunbar
+
+AI 分: 3.0 / 领域分: 5.0</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>行为同步</category><category>利他决策</category><category>虚拟化身</category><category>人机交互</category><category>虚拟人/Avatar</category>
+    </item>    <item>
       <title>艺术家规避文本到图像生成中表征偏见与审查的策略</title>
       <link>https://ur-ai-papers.vercel.app/papers/43042</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43042</guid>
@@ -194,10 +309,11 @@ AI 分: 5.0 / 领域分: 5.0
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机交互(HCI)</category><category>认知负荷</category><category>有意摩擦</category><category>生成式 AI</category><category>GenAI</category><category>对话式 AI</category><category>人机协作</category><category>神经生理分析</category>
     </item>    <item>
-      <title>Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe</title>
+      <title>基于历史轨迹定制智能体：交互设计空间与自我锚定探针</title>
       <link>https://ur-ai-papers.vercel.app/papers/40618</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40618</guid>
-      <description>📝 Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe
+      <description>📝 基于历史轨迹定制智能体：交互设计空间与自我锚定探针
+EN: Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe
 
 💡 分析10个已部署系统并访谈6名开发者，构建自定义编码智能体的六层16维交互设计空间；利用本地会话日志生成交互示例的原型经5人评估后，发现开发者设计理据分化，现有实践仍存在系统性缺口。
 
@@ -210,10 +326,11 @@ AI 分: 5.0 / 领域分: 5.0
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机交互(HCI)</category><category>交互设计</category><category>用户研究方法</category><category>开发者工具</category><category>智能体/Agent</category><category>人机交互</category><category>个性化</category>
     </item>    <item>
-      <title>AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, Prompting, and Trust in AI Recommendations</title>
+      <title>AI使用限制与Token焦虑：资源可见性对模型选择、提示与AI推荐信任的影响</title>
       <link>https://ur-ai-papers.vercel.app/papers/40615</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40615</guid>
-      <description>📝 AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, Prompting, and Trust in AI Recommendations
+      <description>📝 AI使用限制与Token焦虑：资源可见性对模型选择、提示与AI推荐信任的影响
+EN: AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, Prompting, and Trust in AI Recommendations
 
 💡 对953名高频AI用户开展问卷，并以135人实验检验含资源追踪、成本估算和模型推荐的聊天界面。资源可见性虽增加模型切换与探索，却加剧令牌焦虑且未降低消耗；用户信任推荐但很少采纳，可见性未转化为资源可管理性。
 
@@ -226,10 +343,11 @@ AI 分: 5.0 / 领域分: 5.0
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机交互(HCI)</category><category>用户体验(UX)</category><category>信任</category><category>可用性</category><category>LLM</category><category>对话式 AI</category><category>可解释 AI</category>
     </item>    <item>
-      <title>It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication</title>
+      <title>它像我一样说话，但能替我发言吗：筛选面向职场委托沟通的模仿型智能体</title>
       <link>https://ur-ai-papers.vercel.app/papers/40614</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40614</guid>
-      <description>📝 It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication
+      <description>📝 它像我一样说话，但能替我发言吗：筛选面向职场委托沟通的模仿型智能体
+EN: It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication
 
 💡 34名职场用户利用工作资料构建模仿型智能体，并通过档案编辑或消息反馈进行校准。两种方式均提升语言准确感，消息反馈对齐度更高且更易用；但声音相似未带来同等代理接受度，用户对委托冲突处理和自我倡导更不放心。
 
@@ -386,121 +504,6 @@ AI 分: 5.0 / 领域分: 4.0
 📄 PDF: https://arxiv.org/pdf/2612.06451v1</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>用户研究方法</category><category>隐私研究</category><category>合成受试者</category><category>实验效度</category><category>LLM</category><category>智能体/Agent</category><category>合成用户模拟</category>
-    </item>    <item>
-      <title>当AI智能体表现欠佳：评估用于非视觉交互的计算机操作智能体</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40541</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40541</guid>
-      <description>📝 当AI智能体表现欠佳：评估用于非视觉交互的计算机操作智能体
-EN: When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction
-
-💡 基于8名盲人屏幕阅读器用户三周日记数据，评测5个计算机操作智能体及无障碍原型OLLA。最佳智能体仅完成52.5%的日常命令，主要受界面定位、约束跟踪和任务终止影响；用户还要求情境化解释、即时协助及行动控制。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Satwik Ram Kodandaram, Monalika Padma Reddy, Xiaojun Bi, Jiawei Zhou, IV Ramakrishnan
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.07780v1</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>可访问性</category><category>用户研究方法</category><category>可用性测试</category><category>人机交互(HCI)</category><category>智能体/Agent</category><category>计算机操作智能体</category><category>人机交互</category><category>可用性 AI</category>
-    </item>    <item>
-      <title>将AI辅助编码追溯至多模态访谈证据：ChromaScribe的可用性研究</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40539</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40539</guid>
-      <description>📝 将AI辅助编码追溯至多模态访谈证据：ChromaScribe的可用性研究
-EN: Tracing AI-Assisted Codes to Multimodal Interview Evidence: A Usability Study of ChromaScribe
-
-💡 ChromaScribe通过颜色编码、可视化跨访谈编码及音文溯源，辅助21名定性研究者开展多模态访谈分析。研究发现其支持探索、比较与协作，但可视复杂度、学习成本、不确定性解释和数据治理仍待改善。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Ester Chen, Nikita Bhyri, Vidhi Rathod, Hidy Kong
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.07051v1</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>可视化</category><category>可解释性</category><category>用户体验(UX)</category><category>可用性测试</category><category>GenAI</category><category>多模态</category><category>可解释 AI</category><category>人机交互</category>
-    </item>    <item>
-      <title>欺骗模式的认知与情感影响：基于EEG、眼动追踪和情感分析的用户体验研究</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40515</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40515</guid>
-      <description>📝 欺骗模式的认知与情感影响：基于EEG、眼动追踪和情感分析的用户体验研究
-EN: Exploring the cognitive and emotional impact of deceptive patterns: an EEG, eye-tracking, and sentiment analysis of user experience
-
-💡 在Facebook、Instagram等六类平台中，结合脑电、眼动与情感分析考察“难取消”和“隐藏订阅”等欺骗性设计。结果显示，难取消流程会提高认知负荷并引发挫败；更透明的机制使用户更关注条款，同时增强信任与满意度，凸显自主性、透明度与伦理设计的重要性。
-
-📚 IwC · 2025 · 引用 2
-👤 Marzieh Jamalifard, Tony Russell-Rose
-
-AI 分: 3.0 / 领域分: 5.0</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <category>用户体验(UX)</category><category>伦理</category><category>消费者行为</category><category>眼动追踪</category><category>情感识别</category><category>眼动 AI</category><category>多模态</category>
-    </item>    <item>
-      <title>通过韵律特征与眼动感知人格：基于社交机器人的认知建构主义方法</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40512</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40512</guid>
-      <description>📝 通过韵律特征与眼动感知人格：基于社交机器人的认知建构主义方法
-EN: Personality perception through prosodic features and eye movements: A cognitive constructionism approach using a social robot
-
-💡 考察社交机器人的韵律特征与眼动如何影响人格知觉，并从认知建构主义视角解释用户依据社会性线索形成机器人形象的过程，揭示多模态线索对人格判断的作用。
-
-📚 CHB · 2026 · 引用 1
-👤 Ritsuko Iwai, Yusuke Takahashi, Carlos Toshinori Ishi, Taiken Shintani, Takatsune Kumada
-
-AI 分: 4.0 / 领域分: 4.0</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>用户画像</category><category>多模态交互</category><category>社交机器人</category><category>多模态</category><category>眼动 AI</category><category>情感识别</category>
-    </item>    <item>
-      <title>MarketingSynth：面向营销研究的合成受众锚定与校准</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40508</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40508</guid>
-      <description>📝 MarketingSynth：面向营销研究的合成受众锚定与校准
-EN: MarketingSynth: Grounding and Calibrating Synthetic Audiences for Marketing Research
-
-💡 构建 MarketingSynth，将 1,051 份真人问卷与两种多模态 LLM 的合成受众匹配，检验人类数据在画像锚定、回答过程分析和群体校准中的作用。行为属性可显著提升个体拟合度，中间构念有助于诊断过程保真度，25—200 个真人样本即可校准群体估计。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Jinyi Ye, Sunav Choudhary, Ishita Dasgupta, Mustafa Doga Dogan
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.05544v1</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>营销</category><category>消费者行为</category><category>用户画像</category><category>用户研究方法</category><category>LLM</category><category>多模态</category><category>AI 用户画像</category><category>人机协作</category>
-    </item>    <item>
-      <title>第二语言模型中的跨语言迁移建模：词汇适配</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40504</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40504</guid>
-      <description>📝 第二语言模型中的跨语言迁移建模：词汇适配
-EN: Vocabulary Adaptation for Modeling Cross-Lingual Transfer in Second Language Models
-
-💡 比较将双语词表引入母语表征空间的不同时机，发现母语训练后再加入二语词汇最能捕捉跨语言迁移，并使模型惊讶度更好预测人类二语读者的眼动。
-
-📚 arXiv:cs.CL · 2026 · 引用 0
-👤 Zhuojing Huang, Miyu Oba, Lisa Beinborn
-
-AI 分: 4.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.05816v1</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>二语习得</category><category>跨语言迁移</category><category>心理语言学</category><category>眼动追踪</category><category>语言模型</category><category>词汇表征</category><category>眼动预测</category>
-    </item>    <item>
-      <title>COMICA：计算机辅助设计中的协同多模态迭代系统</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40503</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40503</guid>
-      <description>📝 COMICA：计算机辅助设计中的协同多模态迭代系统
-EN: COMICA: A System for Collaborative Multimodal Iteration in Computer-Aided Design
-
-💡 针对二维CAD中用户仅描述局部修改、却期待智能体保持几何关系的问题，COMICA结合草图与文本指令、层级结构和约束求解完成迭代；80人研究显示，成功设计耗时降低约20%。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Tao Wu, Yan Li, William P McCarthy, Guangyu Zhao, Runhao Li
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.05143v1</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>计算机辅助设计</category><category>协作设计</category><category>多模态交互</category><category>用户研究</category><category>智能体/Agent</category><category>视觉语言模型（VLM）</category><category>人机协作</category>
     </item>
   </channel>
 </rss>
