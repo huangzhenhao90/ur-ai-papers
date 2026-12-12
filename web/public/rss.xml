@@ -6,9 +6,24 @@
     <atom:link href="https://ur-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>用户研究 / HCI / CX 领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:28:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:22:03 +0000</lastBuildDate>
     <generator>ur-ai-papers export pipeline</generator>
     <item>
+      <title>重新审视可解释人工智能：目标检测模型中显著性解释与用户理解的差距</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43202</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43202</guid>
+      <description>📝 重新审视可解释人工智能：目标检测模型中显著性解释与用户理解的差距
+EN: Rethinking explainable AI: The gap between saliency-based explanation and user understanding for object detection models
+
+💡 比较目标检测模型的显著性解释与用户实际理解之间的差距，检验可视化解释是否真正帮助人们形成准确认知，揭示技术解释有效不等于用户可理解。
+
+📚 IJHCS · 2026 · 引用 2
+👤 Ruoxi Qi, Guoyang Liu, Jindi Zhang, Janet Hui-wen Hsiao
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>可解释性</category><category>用户理解</category><category>人机交互(HCI)</category><category>可视化</category><category>可解释 AI</category><category>显著性图</category><category>目标检测</category>
+    </item>    <item>
       <title>这不仅仅关乎准确性</title>
       <link>https://ur-ai-papers.vercel.app/papers/43134</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43134</guid>
@@ -37,6 +52,36 @@ AI 分: 5.0 / 领域分: 5.0</description>
 AI 分: 4.0 / 领域分: 4.0</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>可访问性</category><category>人机交互(HCI)</category><category>定性研究</category><category>机器翻译</category><category>自然语言处理</category><category>文本转手语</category><category>虚拟人</category>
+    </item>    <item>
+      <title>从HCI数据中挖掘问题求解策略</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43127</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43127</guid>
+      <description>📝 从HCI数据中挖掘问题求解策略
+EN: Mining problem-solving strategies from HCI data
+
+💡 从终端用户调试日志中挖掘序列行为模式，并通过聚类将难以解释的模式组织为高层问题解决策略；结果揭示策略与性别及调试成功的关联，且在独立数据集中得到验证。
+
+📚 TOCHI · 2010 · 引用 16
+👤 Xiaoli Fern, Chaitanya Komireddy, Valentina Grigoreanu, Margaret Burnett
+
+AI 分: 4.0 / 领域分: 5.0</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>用户研究方法</category><category>日志分析</category><category>可解释性</category><category>性别差异</category><category>序列模式挖掘</category><category>数据挖掘</category><category>聚类分析</category><category>可解释 AI</category>
+    </item>    <item>
+      <title>动态环境中的人机协同</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43119</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43119</guid>
+      <description>📝 动态环境中的人机协同
+EN: Human–agent teamwork in dynamic environments
+
+💡 聚焦动态环境中的人机团队协作，考察人类与智能体如何分工配合、适应环境变化并提升团队表现，为动态场景下的协同交互设计提供研究基础。
+
+📚 CHB · 2012 · 引用 43
+👤 A. van Wissen, Y. Gal, B.A. Kamphorst, M.V. Dignum
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>人机协作</category><category>智能体</category><category>智能体/Agent</category><category>人机协作</category><category>动态决策</category>
     </item>    <item>
       <title>语言作为数字公共基础设施的包容性治理：Kenya语言语料库拟议框架案例研究</title>
       <link>https://ur-ai-papers.vercel.app/papers/43104</link>
@@ -138,6 +183,36 @@ AI 分: 5.0 / 领域分: 4.0</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>信任</category><category>AI 依赖</category><category>人机交互(HCI)</category><category>可解释性</category><category>GenAI</category><category>AI 助手</category><category>人机交互</category><category>可解释 AI</category>
     </item>    <item>
+      <title>不同国家对生成式人工智能（失）对齐的感知存在差异</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43070</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43070</guid>
+      <description>📝 不同国家对生成式人工智能（失）对齐的感知存在差异
+EN: Perceived (Mis)alignment in generative Artificial Intelligence Varies Across Countries
+
+💡 基于标题推断，比较不同国家使用者对生成式AI输出与其价值、规范或期望之间失配的感知。结果显示这种失配感知存在跨国差异，提示生成式AI对齐评估应纳入文化与国家背景。
+
+📚 CHB · 2026 · 引用 0
+👤 Laura Globig, Rachel Xu, Steve Rathje, Jay J. Van Bavel
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI伦理</category><category>跨文化研究</category><category>用户感知</category><category>AI对齐</category><category>GenAI</category><category>AI治理</category>
+    </item>    <item>
+      <title>揭示数字镜像：解码Instagram图像中的性别化身体姿态</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43065</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43065</guid>
+      <description>📝 揭示数字镜像：解码Instagram图像中的性别化身体姿态
+EN: Unveiling digital mirrors: Decoding gendered body poses in instagram imagery
+
+💡 分析 Instagram 图像中身体姿态的性别化表达，识别不同性别在姿势选择与视觉呈现上的差异，揭示平台内容如何反映并再生产身体性别规范。
+
+📚 CHB · 2025 · 引用 1
+👤 Dorian Tsolak, Simon Kühne
+
+AI 分: 4.0 / 领域分: 3.0</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>性别与身体</category><category>社交媒体</category><category>视觉内容分析</category><category>身体形象</category><category>计算机视觉</category><category>姿态识别</category><category>性别分类</category>
+    </item>    <item>
       <title>同步性促进非人类虚拟角色的利他决策</title>
       <link>https://ur-ai-papers.vercel.app/papers/43063</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43063</guid>
@@ -220,6 +295,38 @@ AI 分: 5.0 / 领域分: 5.0
 📄 PDF: https://doi.org/10.1080/0144929x.2026.2771839</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机协作</category><category>AI 采用</category><category>客户体验(CX)</category><category>员工体验</category><category>GenAI</category><category>对话式 AI</category><category>AI 助手</category><category>人机交互</category>
+    </item>    <item>
+      <title>基于语音的人机交互中L1与L2说话者词汇提取及心理负荷的差异</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40673</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40673</guid>
+      <description>📝 基于语音的人机交互中L1与L2说话者词汇提取及心理负荷的差异
+EN: Identifying differences in lexical retrieval and mental workload between L1 and L2 speakers in speech-based human-machine interaction
+
+💡 基于标题推断，对比母语者与第二语言者在语音式人机交互中的词汇检索表现和心理负荷差异，识别语言背景带来的认知成本差异，为语音界面的个性化与包容性设计提供依据。
+
+📚 IJHCS · 2026 · 引用 0
+👤 Yunhan Wu, Justin Edwards, Benjamin R. Cowan
+
+AI 分: 3.0 / 领域分: 5.0
+
+📄 PDF: https://doi.org/10.2139/ssrn.6396586</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互</category><category>语音交互</category><category>认知负荷</category><category>第二语言</category><category>对话式AI</category><category>语音识别</category>
+    </item>    <item>
+      <title>认知卸载还是盲目依赖：厘清健康信息核验中AI元认知敏感性的双重机制</title>
+      <link>https://ur-ai-papers.vercel.app/papers/40672</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40672</guid>
+      <description>📝 认知卸载还是盲目依赖：厘清健康信息核验中AI元认知敏感性的双重机制
+EN: Cognitive Offloading or Blind Reliance? Disentangling the Dual Mechanisms of AI Metacognitive Sensitivity in Health Information Verification
+
+💡 基于标题推断，考察健康信息核验时，用户对AI能力、局限与可靠性的元认知敏感性如何影响信息处理，区分借助AI减负的“认知卸载”和不加批判的“盲目依赖”。
+
+📚 IJHCS · 2026 · 引用 0
+👤 Xin Ji, Yi Yang
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互</category><category>健康信息</category><category>元认知</category><category>AI依赖</category><category>AI助手</category><category>人机协作</category><category>可解释AI</category>
     </item>    <item>
       <title>人们相信自己理解不透明的AI决策，却认为其可理解性较低</title>
       <link>https://ur-ai-papers.vercel.app/papers/40664</link>
@@ -388,125 +495,6 @@ AI 分: 5.0 / 领域分: 5.0
 📄 PDF: https://arxiv.org/pdf/2612.10044v1</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机交互(HCI)</category><category>群体决策</category><category>人机协作</category><category>群体审议</category><category>LLM</category><category>GenAI</category><category>人机协作</category><category>AI 助手</category>
-    </item>    <item>
-      <title>当下何为重要：多轮人机交互中的注意力错位解析</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40623</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40623</guid>
-      <description>📝 当下何为重要：多轮人机交互中的注意力错位解析
-EN: What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction
-
-💡 面向多轮人机协作，构造40,375轮真实对话基准与用户注意力预测任务，并结合受控实验检验关键内容前置。现有模型Top-1命中率均不足46%；精准前置关注点可减少对话轮次、提升任务完成，但微调、用户画像与长期记忆仍难可靠预测用户当下关注。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Yang Liu, Bo Wang, Enxi Wang, Luozhijie Jin, Yuqian Yao
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.11568v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>对话式 AI</category><category>AI 助手</category><category>注意力错位</category><category>LLM</category><category>对话式 AI</category><category>AI 助手</category><category>用户建模</category>
-    </item>    <item>
-      <title>设计并评估群体头脑风暴中具备停滞感知能力的主动型 LLM 智能体</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40622</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40622</guid>
-      <description>📝 设计并评估群体头脑风暴中具备停滞感知能力的主动型 LLM 智能体
-EN: Designing and Evaluating Stagnation-aware Proactive LLM Agent in Group Brainstorming
-
-💡 面向群体头脑风暴中的创意停滞，先识别停滞行为信号，再设计持续监测并适时干预的多智能体LLM系统；相较反应式代理，其能维持讨论动能并促进想法深化与多样化，但也暴露有效干预与用户接受、用户自主权之间的张力。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Keru Wang, Pincun Liu, Saining Xie, Ken Perlin
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.09197v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>用户体验(UX)</category><category>用户研究方法</category><category>可用性</category><category>LLM</category><category>智能体/Agent</category><category>对话式 AI</category><category>人机协作</category>
-    </item>    <item>
-      <title>认知赋能机制：迈向使用户自主察觉并质疑AI隐性默认设置的界面</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40621</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40621</guid>
-      <description>📝 认知赋能机制：迈向使用户自主察觉并质疑AI隐性默认设置的界面
-EN: Cognitive Enablers: Toward Interfaces that Empower Users to Notice and Contest Hidden AI Defaults of Their Own Volition
-
-💡 针对LLM助手暗中替用户补全未指定选择的过度依赖问题，Priori界面在侧栏呈现模型的高层决策及可执行替代方案。160人实验显示，该界面提升自主感与掌控感，且未增加心理负担，用户更偏好这种设计而非普通聊天界面。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Steven Molotnikov, Cathy Mengying Fang, Pattie Maes
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.09889v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>用户体验(UX)</category><category>可解释性</category><category>AI 依赖</category><category>LLM</category><category>可解释 AI</category><category>人机交互</category><category>AI 助手</category>
-    </item>    <item>
-      <title>从推力到拉力：重新思考自动驾驶中的解释呈现方式</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40620</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40620</guid>
-      <description>📝 从推力到拉力：重新思考自动驾驶中的解释呈现方式
-EN: From Push to Pull: Rethinking Explanation Delivery in Automated Driving
-
-💡 在全自动驾驶场景中对29名参与者开展被试内实验，比较无解释、主动推送和用户按需拉取的多模态解释。两种解释均提升系统理解且未增加工作负荷，但仅按需拉取能提高信任，并被感知为更少打扰；开放性与年龄会调节效果。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Jan Hilbert, Celine Conzen, Philipp Wintersberger, Patrick Ebel
-
-AI 分: 3.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.10842v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>信任</category><category>可解释性</category><category>自动化驾驶</category><category>可解释 AI</category><category>多模态</category><category>人机交互</category>
-    </item>    <item>
-      <title>反思无摩擦设计：生成式AI辅助任务绩效中有意摩擦的NeuroIS研究</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40619</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40619</guid>
-      <description>📝 反思无摩擦设计：生成式AI辅助任务绩效中有意摩擦的NeuroIS研究
-EN: Rethinking Frictionless Design: A NeuroIS Investigation of Intentional Friction in Generative AI-Assisted Task Performance
-
-💡 将32名参与者分配至手工控制及三种生成式AI界面，结合行为、瞳孔和脑电指标分析有意摩擦。AI提升信心与信任却延长用时；两类摩擦界面与无摩擦条件在行为上无差异，但呈现不同神经生理模式，其中综合型以有界差异维持认知投入，分布型负荷最高。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 K. Sollazzo, A. J. Karran, T. Rolon-Merette, C. K. Coursaris, S. Sénécal
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.11295v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>认知负荷</category><category>有意摩擦</category><category>生成式 AI</category><category>GenAI</category><category>对话式 AI</category><category>人机协作</category><category>神经生理分析</category>
-    </item>    <item>
-      <title>基于历史轨迹定制智能体：交互设计空间与自我锚定探针</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40618</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40618</guid>
-      <description>📝 基于历史轨迹定制智能体：交互设计空间与自我锚定探针
-EN: Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe
-
-💡 分析10个已部署系统并访谈6名开发者，构建自定义编码智能体的六层16维交互设计空间；利用本地会话日志生成交互示例的原型经5人评估后，发现开发者设计理据分化，现有实践仍存在系统性缺口。
-
-📚 arXiv:cs.SE · 2026 · 引用 0
-👤 Ningzhi Tang, Runxiang Cheng, Alan Ross, Andrew Macvean, Tao Dong
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.11660v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>交互设计</category><category>用户研究方法</category><category>开发者工具</category><category>智能体/Agent</category><category>人机交互</category><category>个性化</category>
-    </item>    <item>
-      <title>AI使用限制与Token焦虑：资源可见性对模型选择、提示与AI推荐信任的影响</title>
-      <link>https://ur-ai-papers.vercel.app/papers/40615</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/40615</guid>
-      <description>📝 AI使用限制与Token焦虑：资源可见性对模型选择、提示与AI推荐信任的影响
-EN: AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, Prompting, and Trust in AI Recommendations
-
-💡 对953名高频AI用户开展问卷，并以135人实验检验含资源追踪、成本估算和模型推荐的聊天界面。资源可见性虽增加模型切换与探索，却加剧令牌焦虑且未降低消耗；用户信任推荐但很少采纳，可见性未转化为资源可管理性。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Felicia Fang-Yi Tan, Sandeep Avula, Oded Nov
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.11559v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>用户体验(UX)</category><category>信任</category><category>可用性</category><category>LLM</category><category>对话式 AI</category><category>可解释 AI</category>
     </item>
   </channel>
 </rss>
