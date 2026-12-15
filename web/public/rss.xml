@@ -6,9 +6,71 @@
     <atom:link href="https://ur-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>用户研究 / HCI / CX 领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:41:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:08:27 +0000</lastBuildDate>
     <generator>ur-ai-papers export pipeline</generator>
     <item>
+      <title>引出可解释性需求：方法比较与分类体系使用的作用</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43362</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43362</guid>
+      <description>📝 引出可解释性需求：方法比较与分类体系使用的作用
+EN: Eliciting Explainability Requirements: Comparing Methods and the Role of Taxonomy Use
+
+💡 比较焦点小组、访谈和在线问卷在企业人事软件中获取可解释性需求的差异及分类体系引入时机。访谈的独特需求和单位投入产出最高，问卷总量最大但重复较多；延迟引入分类体系与更多独特需求及略高的一致性相关，支持先开放式获取需求，再分类提示与整理。
+
+📚 arXiv:cs.SE · 2026 · 引用 0
+👤 Martin Obaidi, Jakob Droste, Hannah Deters, Marc Herrmann, Raymond Ochsner
+
+AI 分: 4.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.19366v1</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>用户研究方法</category><category>可解释性</category><category>访谈</category><category>问卷</category><category>可解释 AI</category>
+    </item>    <item>
+      <title>与AI及人工坐席互动如何影响消费者基于身份的选择：独特性与同化动机的作用</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43335</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43335</guid>
+      <description>📝 与AI及人工坐席互动如何影响消费者基于身份的选择：独特性与同化动机的作用
+EN: How Does Interacting with AI Versus Human Agents Influence Consumer Identity-Based Choices? The Roles of Distinctiveness and Assimilation Motives
+
+💡 比较消费者与AI代理、人类代理互动对身份导向选择的影响，并考察独特性与同化动机的不同作用，揭示AI与人工服务来源如何改变消费者选择。
+
+📚 JAR · 2026 · 引用 0
+👤 Yu Gu, Yimei Zhou
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>消费者行为</category><category>身份认同</category><category>人机交互</category><category>智能体/Agent</category><category>人机交互</category>
+    </item>    <item>
+      <title>像人一样感受，像机器一样行动：人工同理心对服务补救中顾客参与行为的影响</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43310</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43310</guid>
+      <description>📝 像人一样感受，像机器一样行动：人工同理心对服务补救中顾客参与行为的影响
+EN: Feeling human, acting machine: The influence of artificial empathy on customer engagement behaviour in service recovery
+
+💡 聚焦服务补救场景，考察AI运用拟人化同理心时对客户参与行为的影响，并分析消费者“感觉对方像人、实际交互像机器”的感知及其作用机制。
+
+📚 IJHCS · 2026 · 引用 2
+👤 Jing Guo, Xuecheng Yang, Siran Wang, Ting Jiang
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>客户体验(CX)</category><category>服务体验</category><category>情感计算</category><category>AI客服</category><category>情感计算</category><category>AI客服</category><category>人机交互</category>
+    </item>    <item>
+      <title>人机共生与错误信息传播：基于情绪感染视角探讨社交机器人参与机制</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43305</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43305</guid>
+      <description>📝 人机共生与错误信息传播：基于情绪感染视角探讨社交机器人参与机制
+EN: Human-bot symbiosis and misinformation propagation: Exploring the mechanisms of social bot participation from the perspective of emotional contagion
+
+💡 聚焦人机共生情境中社交机器人参与如何经情绪感染推动错误信息扩散，考察人、机器人与信息传播的互动机制，为平台治理及社交机器人设计提供启示。
+
+📚 CHB · 2026 · 引用 4
+👤 Shiying Zhang, Qing Ke, Linyi Zhang, Xuhong Zhang, Aijie Li
+
+AI 分: 5.0 / 领域分: 3.0</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>在线社区</category><category>社交机器人</category><category>错误信息传播</category><category>社交机器人</category><category>情感计算</category><category>人机交互</category>
+    </item>    <item>
       <title>从技术契合到贡献者契合：考虑人因因素的开源软件项目推荐方法</title>
       <link>https://ur-ai-papers.vercel.app/papers/43294</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43294</guid>
@@ -186,11 +248,26 @@ EN: Interaction modalities in generative fashion design education: a comparative
 💡 对36名时装设计学徒比较草图、文本提示和多模态三种生成式AI交互。多模态方案最受偏好，并显著提升 usefulness、满意度与设计空间探索；提示模式则呈现频繁短文本迭代。
 
 📚 IwC · 2026 · 引用 0
-👤 Kevin Fred Mwaita, Richard L Davis, Livia Müller, Antonella De Angeli, Michael Haller
+👤 Kevin Fred Mwaita, Richard L. Davis, Livia Müller, Antonella De Angeli, Michael Haller
 
 AI 分: 5.0 / 领域分: 5.0</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>生成式AI</category><category>多模态交互</category><category>时尚设计教育</category><category>用户体验</category><category>GenAI</category><category>多模态</category><category>人机交互</category><category>生成式设计</category>
+    </item>    <item>
+      <title>法律与秩序：德国样本中人工与自动驾驶冲突情境的影响研究</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43268</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43268</guid>
+      <description>📝 法律与秩序：德国样本中人工与自动驾驶冲突情境的影响研究
+EN: Law and order: Investigating the effects of conflictual situations in manual and automated driving in a German sample
+
+💡 以德国样本比较冲突情境下人工驾驶与自动驾驶的差异，考察法律与秩序因素对驾驶决策和安全表现的影响；因无摘要，具体效应方向尚不能判定。
+
+📚 IJHCS · 2024 · 引用 5
+👤 Annika Stampf, Ann-Kathrin Knuth, Mark Colley, Enrico Rukzio
+
+AI 分: 4.0 / 领域分: 5.0</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>自动驾驶</category><category>交通安全</category><category>法律与伦理</category><category>自动驾驶</category><category>人机交互</category>
     </item>    <item>
       <title>专题特刊社论：与AI系统交互——以人为本的新视角与挑战</title>
       <link>https://ur-ai-papers.vercel.app/papers/43244</link>
@@ -412,91 +489,6 @@ EN: Human–agent teamwork in dynamic environments
 AI 分: 5.0 / 领域分: 5.0</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机交互(HCI)</category><category>人机协作</category><category>智能体</category><category>智能体/Agent</category><category>人机协作</category><category>动态决策</category>
-    </item>    <item>
-      <title>语言作为数字公共基础设施的包容性治理：Kenya语言语料库拟议框架案例研究</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43104</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43104</guid>
-      <description>📝 语言作为数字公共基础设施的包容性治理：Kenya语言语料库拟议框架案例研究
-EN: Inclusive governance for language as digital public infrastructure: A case study of the proposed Kenya language corpus framework
-
-💡 针对语言数据治理中的殖民式知识抽取与社群受益不足，通过肯尼亚50余名利益相关者参与式研究，提出语言数字公共基础设施四支柱框架，涵盖权力共享、本地化公共品标准及分层制裁。
-
-📚 arXiv:cs.CY · 2026 · 引用 0
-👤 Melissa Omino, Leonida Mutuku, Loise Mboo, Lilian Wanzare, Mark Irura
-
-AI 分: 4.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.15297v1</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI 治理</category><category>数据正义</category><category>参与式研究</category><category>访谈</category><category>自然语言处理</category><category>AI 治理</category><category>多语言/低资源语言</category>
-    </item>    <item>
-      <title>通过人机辩论中的认知扭曲模式观察信任：话语分析仪表板</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43103</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43103</guid>
-      <description>📝 通过人机辩论中的认知扭曲模式观察信任：话语分析仪表板
-EN: Observing Trust Through Cognitive Distortion Patterns in Human-AI Debate: A Discourse Analytics Dashboard
-
-💡 将认知行为治疗中的12类认知扭曲转化为跨对话轮次的语言特征，以人机辩论为案例构建信任观察仪表盘，通过呈现扭曲趋势与主导思维模式，提供可解释的用户信任变化指标。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Artin Tonekaboni, Xin Wang
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.15326v1</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>信任</category><category>可视化</category><category>人机交互(HCI)</category><category>对话分析</category><category>对话式 AI</category><category>自然语言处理</category><category>可解释 AI</category><category>人机交互</category>
-    </item>    <item>
-      <title>AI赋能的苏格拉底式提问如何影响学生的信任与依赖？</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43102</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43102</guid>
-      <description>📝 AI赋能的苏格拉底式提问如何影响学生的信任与依赖？
-EN: How Does AI-Empowered Socratic Questioning Influence Students' Trust and Reliance?
-
-💡 针对学生盲信生成式AI、过度依赖与认知卸载问题，开发不直接作答、以六类苏格拉底式提问引导反思的智能体。对40名研究生的问卷与反思文本分析显示，信任呈上升趋势，易用感下降，依赖无显著变化，但主动认知参与支持批判性信任的形成。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Sihan Sun, Yankun Ma, Zhihao Cui, Ying Zhang, Shurui Bai
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.14610v1</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI教育</category><category>信任</category><category>AI依赖</category><category>人机协作</category><category>GenAI</category><category>智能体/Agent</category><category>AI助手</category>
-    </item>    <item>
-      <title>人机混合步行导览的访客接受度</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43101</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43101</guid>
-      <description>📝 人机混合步行导览的访客接受度
-EN: Visitor Acceptance of a Hybrid Human-AI Walking Tour
-
-💡 在马耳他瓦莱塔开展人机混合徒步导览试点，让游客与历史人物的LLM人格对话并由真人向导讲解。34份问卷显示，97%满意，但53%仍偏好纯人工导览、仅18%偏好混合模式；与历史人格的准社会互动比技术流畅性更能解释满意度和形式偏好。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Mark Bugeja, Matthew Kenely, Matthew Mangion, Dylan Seychell
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.14714v1</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互</category><category>服务体验</category><category>文化遗产</category><category>准社会互动</category><category>LLM</category><category>对话式AI</category><category>AI助手</category>
-    </item>    <item>
-      <title>Spatial++：与实时生成式AI共同创作的具身交互配置研究</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43097</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43097</guid>
-      <description>📝 Spatial++：与实时生成式AI共同创作的具身交互配置研究
-EN: Spatial++: Investigations in Embodied Interaction Configurations for Co-Creating with Real-Time Generative AI
-
-💡 以黏土、乐器和手势动作三种具身探针，探索实时生成式AI中的协同创作。24人研究发现，具身行动与即时反馈能促进探索和实验，但只有当动作与输出关系清晰、参与者能识别自身影响时，才会形成共创感和较强控制感；既有具身经验也会影响交互直觉。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Summer Chao, Dina El-Zanfaly
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.15248v1</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互</category><category>多模态交互</category><category>协同创作</category><category>用户体验(UX)</category><category>GenAI</category><category>多模态</category><category>人机协作</category>
     </item>
   </channel>
 </rss>
