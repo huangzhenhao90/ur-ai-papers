@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T13:11:14.401912Z",
+  "generated_at": "2026-12-17T08:09:41.480279Z",
   "totals": {
-    "papers_indexed": 37130,
-    "papers_scored": 20178,
-    "papers_ai_relevant": 2523
+    "papers_indexed": 37190,
+    "papers_scored": 20306,
+    "papers_ai_relevant": 2524
   },
   "journals": [
     {
@@ -20,8 +20,8 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/computers-in-human-behavior",
-      "papers_indexed": 6663,
-      "papers_ai_relevant": 426
+      "papers_indexed": 6679,
+      "papers_ai_relevant": 427
     },
     {
       "abbr": "TOCHI",
@@ -49,7 +49,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.tandfonline.com/journals/hhci20",
-      "papers_indexed": 401,
+      "papers_indexed": 403,
       "papers_ai_relevant": 17
     },
     {
@@ -63,7 +63,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies",
-      "papers_indexed": 2064,
+      "papers_indexed": 2067,
       "papers_ai_relevant": 269
     },
     {
@@ -77,7 +77,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/interacting-with-computers",
-      "papers_indexed": 762,
+      "papers_indexed": 766,
       "papers_ai_relevant": 43
     },
     {
@@ -107,7 +107,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.tandfonline.com/journals/tbit20",
-      "papers_indexed": 2062,
+      "papers_indexed": 2070,
       "papers_ai_relevant": 247
     },
     {
@@ -136,7 +136,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221036",
-      "papers_indexed": 853,
+      "papers_indexed": 855,
       "papers_ai_relevant": 70
     },
     {
@@ -151,7 +151,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://academic.oup.com/jcr",
-      "papers_indexed": 2527,
+      "papers_indexed": 2528,
       "papers_ai_relevant": 14
     },
     {
@@ -166,7 +166,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/loi/jmx",
-      "papers_indexed": 2369,
+      "papers_indexed": 2373,
       "papers_ai_relevant": 17
     },
     {
@@ -181,7 +181,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/loi/mrj",
-      "papers_indexed": 4857,
+      "papers_indexed": 4858,
       "papers_ai_relevant": 15
     },
     {
@@ -254,7 +254,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/journal-of-interactive-marketing",
-      "papers_indexed": 617,
+      "papers_indexed": 618,
       "papers_ai_relevant": 20
     },
     {
@@ -269,7 +269,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://onlinelibrary.wiley.com/journal/17456606",
-      "papers_indexed": 752,
+      "papers_indexed": 756,
       "papers_ai_relevant": 9
     },
     {
@@ -299,7 +299,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/loi/mre",
-      "papers_indexed": 556,
+      "papers_indexed": 557,
       "papers_ai_relevant": 13
     },
     {
@@ -328,7 +328,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/loi/mmr",
-      "papers_indexed": 389,
+      "papers_indexed": 390,
       "papers_ai_relevant": 2
     },
     {
@@ -567,7 +567,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://arxiv.org/",
-      "papers_indexed": 3347,
+      "papers_indexed": 3359,
       "papers_ai_relevant": 1019
     }
   ],
@@ -592,7 +592,7 @@
       "2012": 9,
       "2013": 13,
       "2014": 19,
-      "2015": 11,
+      "2015": 12,
       "2016": 17,
       "2017": 13,
       "2018": 15,
@@ -607,7 +607,7 @@
       "2027": 9
     },
     "journals": {
-      "CHB": 426,
+      "CHB": 427,
       "arXiv:cs.HC": 365,
       "IJHCS": 269,
       "BIT": 247,
@@ -730,7 +730,7 @@
       "AI治理": 48,
       "AI推荐": 38,
       "可用性 AI": 35,
-      "机器学习": 31,
+      "机器学习": 32,
       "AI 用户画像": 27,
       "情感计算": 26,
       "个性化": 25,

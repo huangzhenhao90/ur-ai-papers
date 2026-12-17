@@ -6,9 +6,24 @@
     <atom:link href="https://ur-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>用户研究 / HCI / CX 领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:11:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:09:41 +0000</lastBuildDate>
     <generator>ur-ai-papers export pipeline</generator>
     <item>
+      <title>利用传感器数据构建数字环境中的学生创造力模型</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43430</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43430</guid>
+      <description>📝 利用传感器数据构建数字环境中的学生创造力模型
+EN: Utilizing sensor data to model students’ creativity in a digital environment
+
+💡 利用数字学习环境中的传感器数据构建学生创造力的计算模型，以量化并预测学习过程中的创造表现；具体传感器、建模方法与结果尚无法从标题确定。
+
+📚 CHB · 2015 · 引用 51
+👤 Kasia Muldner, Winslow Burleson
+
+AI 分: 4.0 / 领域分: 3.0</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>创造力评估</category><category>学习分析</category><category>教育科技</category><category>传感器数据</category><category>机器学习</category><category>用户建模</category>
+    </item>    <item>
       <title>表达能动性：在线环境中人类与AI发言者的标注</title>
       <link>https://ur-ai-papers.vercel.app/papers/43421</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43421</guid>
@@ -483,23 +498,6 @@ EN: Editorial Special Issue Interaction With Artificial Intelligence Systems: Ne
 AI 分: 5.0 / 领域分: 4.0</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机交互(HCI)</category><category>以人为中心的 AI</category><category>用户体验(UX)</category><category>伦理</category><category>人机交互</category><category>人机协作</category>
-    </item>    <item>
-      <title>生成式知己：人们如何体验对 Generative AI 情感支持的信任？</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43204</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43204</guid>
-      <description>📝 生成式知己：人们如何体验对 Generative AI 情感支持的信任？
-EN: Generative confidants: How do people experience trust in emotional support from Generative AI?
-
-💡 聚焦生成式AI提供情感支持时用户如何建立和感知信任，考察系统可靠性、共情表达及用户依赖等体验因素，为可信情感支持型AI助手的交互设计提供用户视角的问题框架。
-
-📚 IJHCS · 2026 · 引用 8
-👤 Riccardo Volpato, Simone Stumpf, Lisa Marie DeBruine
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2601.16656</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>信任</category><category>情感计算</category><category>人机交互(HCI)</category><category>GenAI</category><category>AI 助手</category><category>情感计算</category><category>人机交互</category>
     </item>
   </channel>
 </rss>
