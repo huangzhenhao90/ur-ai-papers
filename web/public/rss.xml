@@ -6,7 +6,7 @@
     <atom:link href="https://ur-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>用户研究 / HCI / CX 领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 07:29:49 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:18:50 +0000</lastBuildDate>
     <generator>ur-ai-papers export pipeline</generator>
     <item>
       <title>重构社会化代理：人类—算法市场中消费者学习与保护的机制层面框架</title>
