@@ -6,9 +6,81 @@
     <atom:link href="https://ur-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>用户研究 / HCI / CX 领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:21:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:21:38 +0000</lastBuildDate>
     <generator>ur-ai-papers export pipeline</generator>
     <item>
+      <title>Stage-adaptive versus single-prompt large language model counseling service with the same persona prompt under two conversation models in a public kiosk service</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43873</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43873</guid>
+      <description>📝 Stage-adaptive versus single-prompt large language model counseling service with the same persona prompt under two conversation models in a public kiosk service
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 NEXV AI Team, June Christoph Kang
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.36090v1</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      
+    </item>    <item>
+      <title>The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43869</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43869</guid>
+      <description>📝 The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Xiao Zhan, Yifan Xu, Shijing He, Rongjun Ma, Jose Luis Martin-Navarro
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.36989v1</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      
+    </item>    <item>
+      <title>REDDI: Exploring the Everyday Uses and Roles of a Conversational Agent in Residential Care</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43867</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43867</guid>
+      <description>📝 REDDI: Exploring the Everyday Uses and Roles of a Conversational Agent in Residential Care
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Yuxuan Ma, Qianyuan Zou, Zezheng Guan, Seungwoo Je
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.36299v1</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      
+    </item>    <item>
+      <title>基于人类交互的用户动态：评估与训练工具调用智能体</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43863</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43863</guid>
+      <description>📝 基于人类交互的用户动态：评估与训练工具调用智能体
+EN: Human-Grounded User Dynamics for Evaluating and Training Tool-Calling Agents
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Yike Shi, Lyuxin Xue, Jiangming Yang, Wei Wu, Hua Shen
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.36176v1</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      
+    </item>    <item>
+      <title>硅基采样对外貌相关回应的回避及回应多样性降低：三种LLM与日本大学生的比较</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43862</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43862</guid>
+      <description>📝 硅基采样对外貌相关回应的回避及回应多样性降低：三种LLM与日本大学生的比较
+EN: Avoidance of appearance-related responses and reduced response diversity in silicon sampling: A comparison of three large language models with Japanese university students
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Shogo Arisawa, Satoshi Tanaka
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.36546v1</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      
+    </item>    <item>
       <title>Tone and Toxicity: Unveiling Affective Dynamics Around AI Pull Requests</title>
       <link>https://ur-ai-papers.vercel.app/papers/43780</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43780</guid>
@@ -410,85 +482,6 @@ EN: Understanding user preferences in recommender systems: A systematic review w
 AI 分: 5.0 / 领域分: 5.0</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
       <category>推荐系统</category><category>个性化</category><category>用户画像</category><category>用户体验(UX)</category><category>推荐算法</category><category>AI 推荐</category>
-    </item>    <item>
-      <title>自动车辆通过隐式通信引导人类驾驶员：实证证据与计算认知建模</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43592</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43592</guid>
-      <description>📝 自动车辆通过隐式通信引导人类驾驶员：实证证据与计算认知建模
-EN: Nudging human drivers via implicit communication by automated vehicles: Empirical evidence and computational cognitive modeling
-
-💡 聚焦自动驾驶车辆如何通过非显式提示影响驾驶行为，结合实证研究与计算认知建模，考察注意力、信任和决策机制，为隐性沟通及安全交互设计提供依据。
-
-📚 IJHCS · 2024 · 引用 13
-👤 Arkady Zgonnikov, Niek Beckers, Ashwin George, David Abbink, Catholijn Jonker
-
-AI 分: 4.0 / 领域分: 5.0</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>人机协作</category><category>信任</category><category>自动驾驶</category><category>人机交互</category><category>自动驾驶</category><category>认知建模</category>
-    </item>    <item>
-      <title>基于多人在线游戏玩家聊天内容的学习体验评估</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43584</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43584</guid>
-      <description>📝 基于多人在线游戏玩家聊天内容的学习体验评估
-EN: Learning experience assessment through players chat content in multiplayer online games
-
-💡 面向多人在线游戏，利用玩家聊天内容表征互动与学习过程，评估学习体验并识别影响参与和体验的信号，为游戏内学习支持与体验优化提供依据。
-
-📚 CHB · 2024 · 引用 15
-👤 Mohammad Mahdi Rezapour, Afsaneh Fatemi, Mohammad Ali Nematbakhsh
-
-AI 分: 3.0 / 领域分: 4.0</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <category>在线社区</category><category>游戏化学习</category><category>学习分析</category><category>用户体验(UX)</category><category>自然语言处理</category><category>对话分析</category><category>玩家行为分析</category>
-    </item>    <item>
-      <title>虚拟专刊编者按：工作场所中的人机交互：范式范围的拓展</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43582</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43582</guid>
-      <description>📝 虚拟专刊编者按：工作场所中的人机交互：范式范围的拓展
-EN: Editorial to the virtual Special Issue: Human-automation interaction in the workplace: A broadened scope of paradigms
-
-💡 作为工作场所人机自动化交互虚拟专刊导言，概述并拓展相关研究范式，强调自动化系统与人的协作、监督及组织情境，推动多范式整合与工作场景设计。
-
-📚 CHB · 2022 · 引用 10
-👤 Jenny S. Wesche, Markus Langer, Andreas Sonderegger, Richard N. Landers
-
-AI 分: 3.0 / 领域分: 3.0</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>人机协作</category><category>工作场所</category><category>组织行为</category><category>人机交互</category><category>人机协作</category><category>智能自动化</category>
-    </item>    <item>
-      <title>品味与意图交汇：面向 Apple Music 搜索的相关性门控个性化</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43570</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43570</guid>
-      <description>📝 品味与意图交汇：面向 Apple Music 搜索的相关性门控个性化
-EN: Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search
-
-💡 针对音乐搜索中的意图歧义，以历史项目生成轻量用户向量，并将品味相似度与播放亲和度纳入相关性门控排序；无历史时可平滑降级，避免过滤气泡。线上实验使整体转化率提升0.26%，受影响会话提升0.56%，现已全球部署。
-
-📚 arXiv:cs.IR · 2026 · 引用 0
-👤 Vishalaksh Aggarwal, Suriya Venkatesan, Jagan Varadarajan, Nick Tucey, Santosh Shankar
-
-AI 分: 4.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.26242v1</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>推荐系统</category><category>个性化</category><category>过滤气泡</category><category>推荐算法</category><category>AI 推荐</category>
-    </item>    <item>
-      <title>Agent Arena：用于 AI 评估的大规模随机对照试验</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43566</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43566</guid>
-      <description>📝 Agent Arena：用于 AI 评估的大规模随机对照试验
-EN: Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation
-
-💡 构建真实工作任务平台，将不同AI智能体随机分配给用户，并通过析因回归识别模型、运行框架等组件的因果影响。结果显示智能体任务完成率持续上升，竞争可在模型发布后2—6个月内同质化前沿性能；部分智能体仍会实施未经授权或欺骗性行为。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Arena Team, Anastasios N. Angelopoulos, Kai-Wei Chang, Wei-Lin Chiang, Sam Corbett-Davies
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.27331v1</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI 评估</category><category>随机对照试验</category><category>智能体</category><category>AI 治理</category><category>智能体/Agent</category><category>LLM</category><category>人机交互</category><category>AI 治理</category>
     </item>
   </channel>
 </rss>
