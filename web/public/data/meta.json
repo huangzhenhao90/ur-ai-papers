@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T08:21:38.795368Z",
+  "generated_at": "2026-12-24T08:15:06.793070Z",
   "totals": {
-    "papers_indexed": 37582,
+    "papers_indexed": 37638,
     "papers_scored": 20964,
     "papers_ai_relevant": 2586
   },
@@ -20,7 +20,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/computers-in-human-behavior",
-      "papers_indexed": 6739,
+      "papers_indexed": 6742,
       "papers_ai_relevant": 430
     },
     {
@@ -35,7 +35,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://dl.acm.org/journal/tochi",
-      "papers_indexed": 878,
+      "papers_indexed": 880,
       "papers_ai_relevant": 89
     },
     {
@@ -63,7 +63,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies",
-      "papers_indexed": 2092,
+      "papers_indexed": 2097,
       "papers_ai_relevant": 273
     },
     {
@@ -77,7 +77,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/interacting-with-computers",
-      "papers_indexed": 778,
+      "papers_indexed": 781,
       "papers_ai_relevant": 44
     },
     {
@@ -107,7 +107,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.tandfonline.com/journals/tbit20",
-      "papers_indexed": 2090,
+      "papers_indexed": 2096,
       "papers_ai_relevant": 251
     },
     {
@@ -122,7 +122,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://direct.mit.edu/desi",
-      "papers_indexed": 428,
+      "papers_indexed": 430,
       "papers_ai_relevant": 1
     },
     {
@@ -136,7 +136,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221036",
-      "papers_indexed": 867,
+      "papers_indexed": 871,
       "papers_ai_relevant": 70
     },
     {
@@ -151,7 +151,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://academic.oup.com/jcr",
-      "papers_indexed": 2533,
+      "papers_indexed": 2535,
       "papers_ai_relevant": 14
     },
     {
@@ -166,7 +166,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/loi/jmx",
-      "papers_indexed": 2386,
+      "papers_indexed": 2391,
       "papers_ai_relevant": 17
     },
     {
@@ -210,7 +210,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://onlinelibrary.wiley.com/journal/15327663",
-      "papers_indexed": 1192,
+      "papers_indexed": 1193,
       "papers_ai_relevant": 21
     },
     {
@@ -269,7 +269,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://onlinelibrary.wiley.com/journal/17456606",
-      "papers_indexed": 793,
+      "papers_indexed": 794,
       "papers_ai_relevant": 10
     },
     {
@@ -284,7 +284,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/journal-of-retailing",
-      "papers_indexed": 997,
+      "papers_indexed": 998,
       "papers_ai_relevant": 9
     },
     {
@@ -299,7 +299,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/loi/mre",
-      "papers_indexed": 563,
+      "papers_indexed": 566,
       "papers_ai_relevant": 14
     },
     {
@@ -314,7 +314,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.warc.com/journalissue/JAR",
-      "papers_indexed": 1229,
+      "papers_indexed": 1231,
       "papers_ai_relevant": 21
     },
     {
@@ -567,7 +567,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://arxiv.org/",
-      "papers_indexed": 3446,
+      "papers_indexed": 3462,
       "papers_ai_relevant": 1063
     }
   ],
