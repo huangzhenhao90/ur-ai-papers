@@ -6,9 +6,24 @@
     <atom:link href="https://ur-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>用户研究 / HCI / CX 领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:33:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:09:23 +0000</lastBuildDate>
     <generator>ur-ai-papers export pipeline</generator>
     <item>
+      <title>AI建议改变政治选择，而人们仍将其视为自主选择</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44009</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44009</guid>
+      <description>📝 AI建议改变政治选择，而人们仍将其视为自主选择
+EN: AI advice shifts political choices while people continue to experience them as their own
+
+💡 聚焦AI建议对政治选择及决策主观感受的影响，从选择变化与主观归属两个层面分析AI介入。结果表明，AI建议会改变人们的政治选择，但决策者仍将最终判断体验为自己的决定，揭示算法影响与感知自主性之间的张力。
+
+📚 CHB · 2026 · 引用 0
+👤 Esme Stanford-Durkin
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>AI辅助决策</category><category>政治行为</category><category>感知自主性</category><category>AI 决策支持</category><category>算法建议</category><category>人机交互</category>
+    </item>    <item>
       <title>Auth2State：LLM 智能体记忆中的个性化隐私基准评测</title>
       <link>https://ur-ai-papers.vercel.app/papers/44005</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44005</guid>
@@ -411,6 +426,21 @@ AI 分: 5.0 / 领域分: 5.0
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <category>问卷</category><category>用户研究方法</category><category>伦理</category><category>偏差与公平</category><category>LLM</category><category>AI 问卷生成</category><category>合成数据</category>
     </item>    <item>
+      <title>性别流动趋势的不对称性</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43815</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43815</guid>
+      <description>📝 性别流动趋势的不对称性
+EN: The Asymmetry of Gender-Fluid Trends
+
+💡 结合逾10万条婴儿姓名趋势、20万件商品的深度学习分析及系列实验，界定性别流动营销并区分相关概念。结果显示，现有趋势偏男性化，采用者主要为女性与非二元消费者；男性特权认知和较低的评价恐惧解释了较高采用意愿。
+
+📚 JCR · 2025 · 引用 1
+👤 Maren Hoff, Silvia Bellezza
+
+AI 分: 3.0 / 领域分: 5.0</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>消费者行为</category><category>营销</category><category>性别研究</category><category>社会规范</category><category>深度学习</category>
+    </item>    <item>
       <title>Humans incorrectly reject confident accusatory AI judgments</title>
       <link>https://ur-ai-papers.vercel.app/papers/43792</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43792</guid>
@@ -474,40 +504,6 @@ AI 分: 5.0 / 领域分: 4.0
 📄 PDF: https://arxiv.org/pdf/2612.31933v1</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机协作</category><category>软件工程</category><category>智能体评估</category><category>AI 治理</category><category>智能体/Agent</category><category>LLM</category><category>人机交互</category>
-    </item>    <item>
-      <title>对自动驾驶汽车的认知与使用意愿：巴塞罗那都会区的社会人口与行为不平等</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43764</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43764</guid>
-      <description>📝 对自动驾驶汽车的认知与使用意愿：巴塞罗那都会区的社会人口与行为不平等
-EN: Awareness and willingness to use autonomous vehicles: Sociodemographic and behavioural inequalities in the Barcelona metropolitan region
-
-💡 基于巴塞罗那约4,900名居民调查，分析自主驾驶汽车的认知与使用意愿。约六成受访者从未听说，认知差距集中于女性及低教育程度群体；使用意愿更多受年龄、公共交通评价和技术开放性影响，政策需结合定向沟通、信任建立与包容性服务设计。
-
-📚 arXiv:physics.soc-ph · 2026 · 引用 0
-👤 Aleix Bassolas, Jordi Martín-Oriol, Julian Vicens
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.31432v1</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>用户研究方法</category><category>用户画像</category><category>AI采用</category><category>信任</category><category>自动驾驶</category>
-    </item>    <item>
-      <title>被编辑、被拒绝、被记住：生成式AI辅助日常记忆中的对话与照片编辑</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43762</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43762</guid>
-      <description>📝 被编辑、被拒绝、被记住：生成式AI辅助日常记忆中的对话与照片编辑
-EN: Edited, Rejected, Remembered: Conversation and Photo Editing with Generative AI in Everyday Remembering
-
-💡 面向日常回忆，Memologue将实时语音对话与经授权的生成式照片编辑结合。基于12名成年人7天使用及两周后访谈发现，对话与编辑仅选择性关联；被拒绝的编辑仍可能进入后续记忆，生成细节也会持续显著，即使用户知道其由AI生成。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Yufeng Wu, Qing Li, Elise van den Hoven, A. Baki Kocaballi
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.33277v1</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>用户研究方法</category><category>访谈</category><category>多模态交互</category><category>GenAI</category><category>对话式 AI</category><category>图像生成</category><category>多模态</category>
     </item>
   </channel>
 </rss>
