@@ -6,7 +6,7 @@
     <atom:link href="https://ur-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>用户研究 / HCI / CX 领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 08:10:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:14:42 +0000</lastBuildDate>
     <generator>ur-ai-papers export pipeline</generator>
     <item>
       <title>大五人格特质与沟通技能：二语聊天机器人—人类互动中口语交际表现的预测因素</title>
@@ -207,10 +207,11 @@ AI 分: 5.0 / 领域分: 5.0
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
       <category>可视化</category><category>多模态交互</category><category>认知负荷</category><category>可用性测试</category><category>GenAI</category><category>智能体/Agent</category><category>多模态</category><category>图像生成</category>
     </item>    <item>
-      <title>You’re Not the Boss of me, Algorithm: Increased User Control and Positive Implicit Attitudes Are Related to Greater Adherence to an Algorithmic Aid</title>
+      <title>算法，并非我的主宰：用户控制增强和积极内隐态度与对算法辅助工具的更高依从性相关</title>
       <link>https://ur-ai-papers.vercel.app/papers/43969</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43969</guid>
-      <description>📝 You’re Not the Boss of me, Algorithm: Increased User Control and Positive Implicit Attitudes Are Related to Greater Adherence to an Algorithmic Aid
+      <description>📝 算法，并非我的主宰：用户控制增强和积极内隐态度与对算法辅助工具的更高依从性相关
+EN: You’re Not the Boss of me, Algorithm: Increased User Control and Positive Implicit Attitudes Are Related to Greater Adherence to an Algorithmic Aid
 
 💡 159人参与的在线实验操纵用户对算法成绩预测的可调整程度。控制越多，用户越常修改预测且挫败感更低；对算法持积极隐式态度者则更少偏离建议，显示控制权与算法态度会差异化影响采纳。
 
@@ -271,6 +272,23 @@ AI 分: 5.0 / 领域分: 5.0
 📄 PDF: https://arxiv.org/pdf/2612.39477v1</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机交互(HCI)</category><category>批判性思维</category><category>教育技术</category><category>用户中心设计</category><category>LLM</category><category>智能体/Agent</category><category>对话式 AI</category><category>人机协作</category>
+    </item>    <item>
+      <title>与汽车对话：行人—自动驾驶车辆交互中的情境陪伴</title>
+      <link>https://ur-ai-papers.vercel.app/papers/43924</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43924</guid>
+      <description>📝 与汽车对话：行人—自动驾驶车辆交互中的情境陪伴
+EN: Talking with Cars: Situational Companionship in Pedestrian-Autonomous Vehicle Interaction
+
+💡 行人可通过增强现实头环向自动驾驶车辆发出停车请求并获得视觉反馈。20人实地实验显示，接近预警可降低工作负荷；相较仅头环，请求模式提升安全感和车辆可理解、可预测性，但与预警模式差异不显著。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 André Clérigo, Maximilian Schrapel, Gonçalo Silva, Pedro Rito, Susana Sargento
+
+AI 分: 4.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.37975v1</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人车交互</category><category>人机交互(HCI)</category><category>增强现实</category><category>用户研究方法</category><category>自动驾驶</category><category>语音交互</category><category>多模态交互</category>
     </item>    <item>
       <title>探询求职者对算法招聘公平性的感知</title>
       <link>https://ur-ai-papers.vercel.app/papers/43923</link>
@@ -489,21 +507,6 @@ AI 分: 5.0 / 领域分: 5.0
 📄 PDF: https://arxiv.org/pdf/2612.36546v1</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <category>问卷</category><category>用户研究方法</category><category>伦理</category><category>偏差与公平</category><category>LLM</category><category>AI 问卷生成</category><category>合成数据</category>
-    </item>    <item>
-      <title>性别流动趋势的不对称性</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43815</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43815</guid>
-      <description>📝 性别流动趋势的不对称性
-EN: The Asymmetry of Gender-Fluid Trends
-
-💡 结合逾10万条婴儿姓名趋势、20万件商品的深度学习分析及系列实验，界定性别流动营销并区分相关概念。结果显示，现有趋势偏男性化，采用者主要为女性与非二元消费者；男性特权认知和较低的评价恐惧解释了较高采用意愿。
-
-📚 JCR · 2025 · 引用 1
-👤 Maren Hoff, Silvia Bellezza
-
-AI 分: 3.0 / 领域分: 5.0</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>消费者行为</category><category>营销</category><category>性别研究</category><category>社会规范</category><category>深度学习</category>
     </item>
   </channel>
 </rss>
