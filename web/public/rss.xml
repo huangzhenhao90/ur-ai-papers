@@ -6,9 +6,128 @@
     <atom:link href="https://ur-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>用户研究 / HCI / CX 领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:14:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:10:56 +0000</lastBuildDate>
     <generator>ur-ai-papers export pipeline</generator>
     <item>
+      <title>信任的证据：通过密码学证明实现私密AI治理的可验证声明</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44104</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44104</guid>
+      <description>📝 信任的证据：通过密码学证明实现私密AI治理的可验证声明
+EN: Evidence for Trust: Verifiable Claims for Private AI Governance via Cryptographic Proofs
+
+💡 针对企业AI承诺难以核验且专有信息不宜公开的问题，分析零知识证明在公共与私人治理中的作用，并提出兼顾AI组件、受众及证明时机的设计框架，使监管者和用户可独立验证承诺，增强问责与透明。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Simona Ramos, Vanesa Daza
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.45149v1</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI治理</category><category>信任</category><category>可验证性</category><category>隐私保护</category><category>零知识证明</category><category>隐私计算</category><category>可验证AI</category><category>AI治理</category>
+    </item>    <item>
+      <title>HandoffHarness：移动设备上跨人机交接的自适应任务恢复</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44102</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44102</guid>
+      <description>📝 HandoffHarness：移动设备上跨人机交接的自适应任务恢复
+EN: HandoffHarness: Adaptive Task Recovery Across Human-Agent Handoffs on Mobile Devices
+
+💡 针对手机GUI智能体在用户临时接管后重复操作或覆盖编辑的问题，构建含200个任务、18款应用和5类接管的基准，评测13个智能体，并提出恢复规划与界面执行解耦的框架，使聚合恢复率由57.48%升至68.15%。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Ruiqi Wang, Shengzhe Lyu, Chensheng Ling, Weitao Xu
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.44234v1</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>人机协作</category><category>移动交互</category><category>任务恢复</category><category>智能体/Agent</category><category>GUI智能体</category><category>人机交互</category>
+    </item>    <item>
+      <title>RespExBench：从用户行为到响应体验评估</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44096</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44096</guid>
+      <description>📝 RespExBench：从用户行为到响应体验评估
+EN: RespExBench: From User Behavior to Response Experience Evaluation
+
+💡 针对大语言模型评测偏重正确性、忽视回答体验的问题，基于中文网络互动构建涵盖呈现、内容组织、交互策略和情感反应的基准，以8万余偏好对训练风格奖励模型；结构化评分使专家严格一致性从52.3%升至65.4%，并揭示多维权衡。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Jingcheng Xie, Xiaoyu Liu, Hongzhan Chen, Yaozong Shen, Linjie Mu
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.44511v1</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>用户体验(UX)</category><category>对话式AI</category><category>大语言模型评估</category><category>在线社区</category><category>LLM</category><category>奖励模型</category><category>强化学习</category><category>评测基准</category>
+    </item>    <item>
+      <title>关于价值观的对话如何影响语言模型的选择</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44095</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44095</guid>
+      <description>📝 关于价值观的对话如何影响语言模型的选择
+EN: How Conversations About Values Influence Choices in Language Models
+
+💡 通过多轮脚本化对话实验比较三种大语言模型，发现用户表达的价值观会跨情境影响后续选择；这种影响可持续、取决于价值类型及表达者身份，不同价值维度的结果存在差异。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Naama Rozen, Ella Daniel
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.44708v1</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>对话式 AI</category><category>人机交互</category><category>价值观对齐</category><category>AI 伦理</category><category>LLM</category><category>对话式 AI</category><category>激活操控</category>
+    </item>    <item>
+      <title>促进人机协作中审慎互动的情境化设计阻力</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44089</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44089</guid>
+      <description>📝 促进人机协作中审慎互动的情境化设计阻力
+EN: Contextual Design Friction to Foster Mindful Interaction in Human-AI Collaboration
+
+💡 在四种认知需求情境中检验“刻意不确定”和“刻意保留”两类设计摩擦，发现其效果依任务而异：前者利于高风险任务批判思考，后者促进高创造任务自主性，却可能降低低创造任务准确性。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Junti Zhang, Yugin Tan, Renwen Zhang, Yitian Yang, Yi-Chieh Lee
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.44473v1</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>用户体验(UX)</category><category>设计摩擦</category><category>AI 依赖</category><category>GenAI</category><category>人机协作</category><category>可用性 AI</category>
+    </item>    <item>
+      <title>零点击新闻：演变的搜索界面如何塑造新闻搜寻</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44085</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44085</guid>
+      <description>📝 零点击新闻：演变的搜索界面如何塑造新闻搜寻
+EN: Zero-Click News: How Evolving Search Interfaces Shape News Seeking
+
+💡 一项预注册众包研究比较传统结果页、增强功能与聊天式 AI 搜索，发现三类工具的即时结果指标无显著差异，但 AI 模式中 86% 的搜索为零点击，效果还受议题和用户既有理解影响。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Alisa Rieger, Ardelia Christina, Vitalii Hirak, Stefan Dietze, Ran Yu
+
+AI 分: 4.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.44610v1</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>新闻搜寻</category><category>信息检索</category><category>用户研究方法</category><category>众包</category><category>LLM</category><category>GenAI</category><category>对话式 AI</category><category>AI 搜索</category>
+    </item>    <item>
+      <title>AI是新计算器吗：借助工具的增益与脱离工具的学习</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44084</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44084</guid>
+      <description>📝 AI是新计算器吗：借助工具的增益与脱离工具的学习
+EN: Is AI the new calculator? Gains with the tool and learning without it
+
+💡 综合39项随机与准实验研究，并分析130项研究及839名高中生的现场实验：生成式AI在允许使用时显著提分，但无工具测试收益很小且不确定，闭卷考试也未改善，说明借AI得高分不等于独立学习能力提升。
+
+📚 arXiv:cs.CY · 2026 · 引用 0
+👤 Seyed Mahmoud Sajjadi Mohammadabadi
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.45142v1</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI教育</category><category>学习成效</category><category>人机协作</category><category>AI依赖</category><category>GenAI</category><category>AI助手</category><category>人机协作</category>
+    </item>    <item>
       <title>大五人格特质与沟通技能：二语聊天机器人—人类互动中口语交际表现的预测因素</title>
       <link>https://ur-ai-papers.vercel.app/papers/44040</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44040</guid>
@@ -375,10 +494,11 @@ AI 分: 3.0 / 领域分: 5.0
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <category>消费者行为</category><category>用户体验(UX)</category><category>营销</category><category>人机交互(HCI)</category><category>智能体/Agent</category><category>人机交互</category>
     </item>    <item>
-      <title>Embodied Conversational Agents in eHealth: How Facial and Textual Expressions of Positive and Neutral Emotions Influence Perceptions of Mutual Understanding</title>
+      <title>电子健康中的具身对话代理：面部与文本的积极及中性情绪表达如何影响相互理解感知</title>
       <link>https://ur-ai-papers.vercel.app/papers/43891</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43891</guid>
-      <description>📝 Embodied Conversational Agents in eHealth: How Facial and Textual Expressions of Positive and Neutral Emotions Influence Perceptions of Mutual Understanding
+      <description>📝 电子健康中的具身对话代理：面部与文本的积极及中性情绪表达如何影响相互理解感知
+EN: Embodied Conversational Agents in eHealth: How Facial and Textual Expressions of Positive and Neutral Emotions Influence Perceptions of Mutual Understanding
 
 💡 通过63人参与的2×2对话实验比较具身对话智能体的面部与文字情绪表达。快乐表情配中性文字、或中性表情配快乐文字均能提升互惠理解，且后者在帮助性和愉悦感上表现更好。
 
@@ -388,125 +508,6 @@ AI 分: 3.0 / 领域分: 5.0
 AI 分: 5.0 / 领域分: 5.0</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机交互(HCI)</category><category>情感计算</category><category>健康服务</category><category>用户体验(UX)</category><category>具身对话智能体</category><category>对话式AI</category><category>多模态</category>
-    </item>    <item>
-      <title>公共自助终端中相同人格提示下阶段自适应与单提示LLM服务比较：两种对话模型</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43873</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43873</guid>
-      <description>📝 公共自助终端中相同人格提示下阶段自适应与单提示LLM服务比较：两种对话模型
-EN: Stage-adaptive versus single-prompt large language model counseling service with the same persona prompt under two conversation models in a public kiosk service
-
-💡 比较固定人格提示与阶段自适应提示的公共亭LLM辅导服务。基于8416次会话发现，在GPT-4o下，阶段自适应会延长用户发言并增加负面情绪与痛苦感，其影响大于模型版本差异，但未显示更长的持续使用。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 NEXV AI Team, June Christoph Kang
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.36090v1</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>对话式AI</category><category>AI助手</category><category>人机交互</category><category>情感计算</category><category>LLM</category><category>对话式AI</category><category>AI助手</category><category>情感识别</category>
-    </item>    <item>
-      <title>亲密识别鸿沟：浪漫AI伴侣应用中的政策、用户控制与问责</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43869</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43869</guid>
-      <description>📝 亲密识别鸿沟：浪漫AI伴侣应用中的政策、用户控制与问责
-EN: The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps
-
-💡 通过审查42款浪漫AI伴侣应用的政策、任务型UX/UI走查及界面可追溯性，发现平台对亲密对话、记忆和后续数据用途拥有广泛权力，用户控制却较零散；多数政策忽视亲密互动的特殊数据保护需求，形成“亲密识别缺口”。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Xiao Zhan, Yifan Xu, Shijing He, Rongjun Ma, Jose Luis Martin-Navarro
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.36989v1</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI治理</category><category>伦理</category><category>用户体验(UX)</category><category>信任</category><category>对话式AI</category><category>AI助手</category><category>AI治理</category><category>人机交互</category>
-    </item>    <item>
-      <title>提示、指导与验证：通过安全感知型开发者-AI交互预防安全缺陷</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43868</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43868</guid>
-      <description>📝 提示、指导与验证：通过安全感知型开发者-AI交互预防安全缺陷
-EN: Prompt, Guide, Verify: Preventing Security Defects Through Security-Aware Developer-AI Interaction
-
-💡 53名参与者完成五项安全敏感编程任务。无指导使用AI时，不安全提交占16.8%，安全引导下仅1.1%；各组信心相近，表明风险主要源于开发者难以准确评估代码安全，而非单纯过度自信。
-
-📚 arXiv:cs.SE · 2026 · 引用 0
-👤 José Guedes, Filipe F. Correia, Pavlína Wurzel Gonçalves
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.35367v1</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>AI治理</category><category>信任</category><category>AI助手</category><category>人机协作</category><category>可用性AI</category>
-    </item>    <item>
-      <title>REDDI：探索对话式智能体在养老机构中的日常用途与角色</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43867</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43867</guid>
-      <description>📝 REDDI：探索对话式智能体在养老机构中的日常用途与角色
-EN: REDDI: Exploring the Everyday Uses and Roles of a Conversational Agent in Residential Care
-
-💡 REDDI语音对话助手经9名照护者工作坊共创，在27名住养者中部署两周。683次会话、观察和54次访谈显示，其兼具媒体、帮手、环境存在与陪伴者角色，互动受照护流程和人际互动影响，故障也塑造关系理解，凸显用户控制与能力边界的重要性。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Yuxuan Ma, Qianyuan Zou, Zezheng Guan, Seungwoo Je
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.36299v1</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>田野研究</category><category>访谈</category><category>可访问性</category><category>对话式AI</category><category>AI助手</category><category>人机交互</category>
-    </item>    <item>
-      <title>迈向支持自主性的人—智能体交互：HCI与NLP研究者的共创设计研究</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43866</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43866</guid>
-      <description>📝 迈向支持自主性的人—智能体交互：HCI与NLP研究者的共创设计研究
-EN: Towards Autonomy-Supportive Human-Agent Interaction: A Co-Design Study with HCI and NLP Researchers
-
-💡 通过范围综述与17场HCI、NLP研究者共创，梳理LLM智能体支持用户自主的机制。研究认为，自主体现为用户能够判断并塑造委托工作，同时避免被监督负担压垮，需协同设计模型、工作流与交互。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Yumeng Wang, Yuchen Wu, Yi Evie Zhang, Yuanhao Zhang, Ge Wang
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.35811v1</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>人机协作</category><category>AI治理</category><category>LLM</category><category>智能体/Agent</category><category>人机交互</category><category>AI治理</category>
-    </item>    <item>
-      <title>基于人类交互的用户动态：评估与训练工具调用智能体</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43863</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43863</guid>
-      <description>📝 基于人类交互的用户动态：评估与训练工具调用智能体
-EN: Human-Grounded User Dynamics for Evaluating and Training Tool-Calling Agents
-
-💡 针对工具调用智能体评测依赖同质化模拟器、只看最终成败的问题，基于真实人机对话构建六维用户交互状态和逐轮评估。动态用户令任务成功率下降7.97—14.95个百分点，71.0%—91.8%的表面成功仍含局部失败；用动态轨迹微调可显著改善，4B模型超过27B基座。
-
-📚 arXiv:cs.CL · 2026 · 引用 0
-👤 Yike Shi, Lyuxin Xue, Jiangming Yang, Wei Wu, Hua Shen
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.36176v1</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>用户研究方法</category><category>人机交互(HCI)</category><category>可用性</category><category>智能体</category><category>LLM</category><category>智能体/Agent</category><category>对话式 AI</category><category>人机协作</category>
-    </item>    <item>
-      <title>硅基采样对外貌相关回应的回避及回应多样性降低：三种LLM与日本大学生的比较</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43862</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43862</guid>
-      <description>📝 硅基采样对外貌相关回应的回避及回应多样性降低：三种LLM与日本大学生的比较
-EN: Avoidance of appearance-related responses and reduced response diversity in silicon sampling: A comparison of three large language models with Japanese university students
-
-💡 以246名日本大学生对女性吸引力因素的真实回答为基准，比较3种LLM在5种提示条件下生成的3.9万份虚拟问卷响应，检验社会赞许偏差与回答多样性。人脸选项在人类中占72.0%，部分模型仅2.9%—6.8%；第三人称改写在六个模型—语言组合中的五个降低分布偏差，但效果受模型和语言制约。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Shogo Arisawa, Satoshi Tanaka
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.36546v1</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>问卷</category><category>用户研究方法</category><category>伦理</category><category>偏差与公平</category><category>LLM</category><category>AI 问卷生成</category><category>合成数据</category>
     </item>
   </channel>
 </rss>
