@@ -6,9 +6,26 @@
     <atom:link href="https://ur-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>用户研究 / HCI / CX 领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:58:13 +0000</lastBuildDate>
     <generator>ur-ai-papers export pipeline</generator>
     <item>
+      <title>“我能创造任何东西”：氛围编程如何塑造与儿童共创的动态</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44228</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44228</guid>
+      <description>📝 “我能创造任何东西”：氛围编程如何塑造与儿童共创的动态
+EN: "I Can Make Anything": How Vibe Coding Shapes Co-Design Dynamics with Children
+
+💡 面向6—11岁儿童的五场探索性研究显示，vibe coding让儿童通过自然语言主导共创成品，成人由技术中介转为关系支持者；AI理解偏差、视觉不匹配和模态限制仍会阻碍意图实现，儿童也会自行形成应对策略。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Daeun Hwang, Michele Newman, Zhiyu, Zhang, Jingyuan
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.47427v1</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>儿童</category><category>人机协作</category><category>共创设计</category><category>GenAI</category><category>自然语言编程</category><category>人机交互</category>
+    </item>    <item>
       <title>大语言模型反映临床相关性与社会污名，而非患者感知的疾病控制</title>
       <link>https://ur-ai-papers.vercel.app/papers/44167</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44167</guid>
@@ -92,6 +109,21 @@ AI 分: 5.0 / 领域分: 5.0</description>
       <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机交互(HCI)</category><category>自适应系统</category><category>认知状态识别</category><category>认知状态预测</category><category>实时预测</category><category>自适应决策</category>
     </item>    <item>
+      <title>超越趋平效应：生成式 AI、行为不平等与平台中介工作中的评价标准转变</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44132</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44132</guid>
+      <description>📝 超越趋平效应：生成式 AI、行为不平等与平台中介工作中的评价标准转变
+EN: Beyond the leveling effect: generative AI, behavioral inequality, and shifting evaluation criteria in platform-mediated work
+
+💡 基于89篇文献的整合综述构建权变框架：生成式AI能在简单任务上缩小新手作品差距，但质量核验、适应能力、评价线索与平台分配决定收益，AI既可能拉平也可能放大优势；数字鸿沟正由产出能力转向验证及机会转化能力。
+
+📚 BIT · 2026 · 引用 0
+👤 Yoris A. Au
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI 采用</category><category>数字鸿沟</category><category>平台劳动</category><category>职业机会</category><category>GenAI</category><category>人机协作</category>
+    </item>    <item>
       <title>信任的证据：通过密码学证明实现私密AI治理的可验证声明</title>
       <link>https://ur-ai-papers.vercel.app/papers/44104</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44104</guid>
@@ -108,6 +140,23 @@ AI 分: 5.0 / 领域分: 3.0
 📄 PDF: https://arxiv.org/pdf/2612.45149v1</description>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI治理</category><category>信任</category><category>可验证性</category><category>隐私保护</category><category>零知识证明</category><category>隐私计算</category><category>可验证AI</category><category>AI治理</category>
+    </item>    <item>
+      <title>我们能否记住仅经推断的信息：语言、记忆与对话式AI</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44103</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44103</guid>
+      <description>📝 我们能否记住仅经推断的信息：语言、记忆与对话式AI
+EN: Can We Remember What We Have Only Inferred? Language, Memory, and Conversational AI
+
+💡 考察对话助手压缩历史后能否保留“亲历”与“转述”的记忆来源。分析英汉例句及96组构造对话：仅记录结果时，披露判断准确率上限为50%；保留首尾证据可升至75%。据此区分重复报告与事件复发，并提出完整对话下的来源判断测试。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Ran Pei, Edward Ruoyang Shi
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.42722v1</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>对话式 AI</category><category>语言与记忆</category><category>对话历史压缩</category><category>对话式 AI</category><category>人机交互</category><category>自然语言推理</category>
     </item>    <item>
       <title>HandoffHarness：移动设备上跨人机交接的自适应任务恢复</title>
       <link>https://ur-ai-papers.vercel.app/papers/44102</link>
@@ -159,6 +208,23 @@ AI 分: 5.0 / 领域分: 3.0
 📄 PDF: https://arxiv.org/pdf/2612.44708v1</description>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
       <category>对话式 AI</category><category>人机交互</category><category>价值观对齐</category><category>AI 伦理</category><category>LLM</category><category>对话式 AI</category><category>激活操控</category>
+    </item>    <item>
+      <title>AcreWise：面向 Illinois 农民的 AI 辅助决策支持</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44091</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44091</guid>
+      <description>📝 AcreWise：面向 Illinois 农民的 AI 辅助决策支持
+EN: AcreWise: AI-Mediated Decision Support for Illinois Farmers
+
+💡 梳理农业决策支持文献与现有服务，归纳农民面临信息分散、关联决策割裂、建议难核验、AI与信任来源割裂及记录控制不足五项挑战，并据此构建AcreWise移动原型，统一作物规划、营销、储存与补贴支持。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Yang Hong, A. T. M Mizanur Rahman, Zepei Li, Ricky Kim, Miss Rokeya Akter
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.43374v1</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>农业决策支持</category><category>服务设计</category><category>信任</category><category>信息整合</category><category>AI 助手</category><category>AI 决策支持</category><category>人机交互</category>
     </item>    <item>
       <title>AI 辅助个性化瑜伽：提升个体整体健康与公共卫生的挑战与机遇</title>
       <link>https://ur-ai-papers.vercel.app/papers/44090</link>
@@ -436,72 +502,6 @@ AI 分: 5.0 / 领域分: 3.0
 📄 PDF: https://arxiv.org/pdf/2612.40457v1</description>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机交互(HCI)</category><category>心理学</category><category>拟人化</category><category>人机关系</category><category>LLM</category><category>对话式 AI</category><category>可解释 AI</category><category>人机交互</category>
-    </item>    <item>
-      <title>LLM人格作为创意伙伴：合成利益相关者角色如何塑造视频创意构想</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43992</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43992</guid>
-      <description>📝 LLM人格作为创意伙伴：合成利益相关者角色如何塑造视频创意构想
-EN: LLM Personas as Creative Partners: How Synthetic Stakeholder Roles Shape Video-Based Ideation
-
-💡 40名设计师参与组间实验，比较利益相关者、同事和通用三种LLM角色。角色化输出更具相关性与现实性，利益相关者方案更具体，两类角色均提升同理心但信任无差异；创意来源分析支持生成对角色的条件依赖。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Tianhao He, Yonghao Hu, Ruben Jöres, Evangelos Niforatos, Gerd Kortuem
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.40674v1</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>人机协作</category><category>信任</category><category>LLM</category><category>GenAI</category><category>对话式 AI</category>
-    </item>    <item>
-      <title>智能眼镜辅助程序性任务中的用户AI依赖研究</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43990</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43990</guid>
-      <description>📝 智能眼镜辅助程序性任务中的用户AI依赖研究
-EN: Understanding User Reliance on AI with Smart Glasses in Procedural Tasks
-
-💡 在智能眼镜辅助奶茶制作和货架装配任务中对36人开展眼动追踪，并用离线分类器识别过度依赖。推荐对象与正确对象间的注视切换率可区分恰当拒绝与过度依赖；仅用早期注视特征预测能力接近随机，引入情境信息也未显著改善。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Xianhao Carton Liu, Bingkun Xie, Ruiheng Wang, Zhiyuan Wang, Chen Zhu-Tian
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.40848v1</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>眼动追踪</category><category>AI 依赖</category><category>人机交互(HCI)</category><category>眼动 AI</category><category>可用性 AI</category><category>人机交互</category>
-    </item>    <item>
-      <title>ExpoComic：从说明性文本生成交互式且内容忠实的漫画</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43989</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43989</guid>
-      <description>📝 ExpoComic：从说明性文本生成交互式且内容忠实的漫画
-EN: ExpoComic: Generating Interactive and Content-Faithful Comics from Expository Texts
-
-💡 ExpoComic浏览器扩展以多智能体分别规划解释内容与表达方式，生成忠于原文、可交互的说明漫画，并保留视觉元素与原句的语义链接。专家评估显示其结构连贯性和隐喻质量更优；16人研究表明其可降低多数认知负荷维度并提高测验成绩。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Sizhe Cheng, Black Sun, Fengyan Lin, Zhilan Zhou, Yong Wang
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.40830v1</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>可视化</category><category>多模态交互</category><category>认知负荷</category><category>可用性测试</category><category>GenAI</category><category>智能体/Agent</category><category>多模态</category><category>图像生成</category>
-    </item>    <item>
-      <title>算法，并非我的主宰：用户控制增强和积极内隐态度与对算法辅助工具的更高依从性相关</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43969</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43969</guid>
-      <description>📝 算法，并非我的主宰：用户控制增强和积极内隐态度与对算法辅助工具的更高依从性相关
-EN: You’re Not the Boss of me, Algorithm: Increased User Control and Positive Implicit Attitudes Are Related to Greater Adherence to an Algorithmic Aid
-
-💡 159人参与的在线实验操纵用户对算法成绩预测的可调整程度。控制越多，用户越常修改预测且挫败感更低；对算法持积极隐式态度者则更少偏离建议，显示控制权与算法态度会差异化影响采纳。
-
-📚 IwC · 2023 · 引用 6
-👤 Ben W Morrison, Joshua N Kelson, Natalie M V Morrison, J Michael Innes, Gregory Zelic
-
-AI 分: 4.0 / 领域分: 5.0</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>用户控制</category><category>算法信任</category><category>AI依赖</category><category>算法决策支持</category><category>预测算法</category><category>人机协作</category>
     </item>
   </channel>
 </rss>
