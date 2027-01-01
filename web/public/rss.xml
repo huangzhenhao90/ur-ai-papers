@@ -6,7 +6,7 @@
     <atom:link href="https://ur-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>用户研究 / HCI / CX 领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:58:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:11:10 +0000</lastBuildDate>
     <generator>ur-ai-papers export pipeline</generator>
     <item>
       <title>“我能创造任何东西”：氛围编程如何塑造与儿童共创的动态</title>
@@ -25,6 +25,36 @@ AI 分: 5.0 / 领域分: 5.0
 📄 PDF: https://arxiv.org/pdf/2612.47427v1</description>
       <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
       <category>儿童</category><category>人机协作</category><category>共创设计</category><category>GenAI</category><category>自然语言编程</category><category>人机交互</category>
+    </item>    <item>
+      <title>脱欧营销：年轻选民参与欧盟公投的探索性研究</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44221</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44221</guid>
+      <description>📝 脱欧营销：年轻选民参与欧盟公投的探索性研究
+EN: Marketing Brexit: An exploratory study of young voter engagement in relation to the EU referendum
+
+💡 考察英国脱欧公投中年轻选民的参与。以多阶段问卷、Twitter社交网络纵向分析和情感分析刻画其认知、情感与行为参与；发现参与呈多维且个体差异显著，尤其线上行为差异大，并形成“原型参与画像”分类框架。
+
+📚 IJMR · 2018 · 引用 9
+👤 Christopher Pich, John Harvey, Guja Armannsdottir, Mojtaba Poorrezaei, Ines Branco-Illodo
+
+AI 分: 3.0 / 领域分: 5.0</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>政治营销</category><category>选民参与</category><category>社交媒体分析</category><category>用户画像</category><category>情感识别</category><category>自然语言处理</category>
+    </item>    <item>
+      <title>认知助手</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44182</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44182</guid>
+      <description>📝 认知助手
+EN: Cognitive assistants
+
+💡 聚焦认知助手对用户记忆、推理、决策等认知活动的支持，讨论其概念、交互方式、能力边界与应用价值；具体技术方案及实证效果需结合正文判断。
+
+📚 IJHCS · 2018 · 引用 11
+👤 Angelo Costa, Paulo Novais, Vicente Julian, Grzegorz J. Nalepa
+
+AI 分: 4.0 / 领域分: 4.0</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>认知辅助</category><category>AI助手</category><category>AI助手</category><category>人机交互</category>
     </item>    <item>
       <title>大语言模型反映临床相关性与社会污名，而非患者感知的疾病控制</title>
       <link>https://ur-ai-papers.vercel.app/papers/44167</link>
@@ -468,40 +498,6 @@ AI 分: 5.0 / 领域分: 5.0
 📄 PDF: https://arxiv.org/pdf/2612.40436v1</description>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机交互(HCI)</category><category>用户体验(UX)</category><category>儿童/老人/无障碍</category><category>人机协作</category><category>智能体/Agent</category><category>AI 助手</category><category>人机协作</category>
-    </item>    <item>
-      <title>GenAI 教育界面设计：HCI 与 AIED 研究中交互系统的系统性综述</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43995</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43995</guid>
-      <description>📝 GenAI 教育界面设计：HCI 与 AIED 研究中交互系统的系统性综述
-EN: Designing Interfaces for GenAI in Education: A Systematic Survey of Interactive Systems in HCI and AIED Research
-
-💡 系统综述HCI与AIED领域111篇经评估的生成式AI交互系统，归纳学习者与教育者的共同需求及对应机制，形成“需求—机制”设计空间。批判通用聊天界面的“预言机式”一次输出，强调定制控件、可视化与分阶段工作流。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Sizhe Cheng, Black Sun, Fengyan Lin, Zhilan Zhou, Yong Wang
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.40831v1</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>教育技术</category><category>可视化</category><category>交互设计</category><category>GenAI</category><category>LLM</category><category>对话式 AI</category><category>人机交互</category>
-    </item>    <item>
-      <title>LLM 作为社会行动者：迈向会话式 AI 的二元心理学</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43993</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43993</guid>
-      <description>📝 LLM 作为社会行动者：迈向会话式 AI 的二元心理学
-EN: The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI
-
-💡 将LLM视为能够感知并适应用户的“社会行动者”，以二元心理学同时分析模型与用户相互形成的社会表征。串联机械可解释性、角色设计、拟人化、拟社会关系与亲密过程，解释人机关系发展，并呼吁以心理学指导模型设计及实证研究。
-
-📚 arXiv:cs.CY · 2026 · 引用 0
-👤 Luke Nicholls, Cheryl L. Carmichael
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.40457v1</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>心理学</category><category>拟人化</category><category>人机关系</category><category>LLM</category><category>对话式 AI</category><category>可解释 AI</category><category>人机交互</category>
     </item>
   </channel>
 </rss>
