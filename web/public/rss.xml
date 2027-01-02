@@ -6,9 +6,74 @@
     <atom:link href="https://ur-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>用户研究 / HCI / CX 领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:11:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:49:28 +0000</lastBuildDate>
     <generator>ur-ai-papers export pipeline</generator>
     <item>
+      <title>对话式AI用于大学生心理健康：关系过程、心理社会调节因素及面对面心理治疗比较</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44278</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44278</guid>
+      <description>📝 对话式AI用于大学生心理健康：关系过程、心理社会调节因素及面对面心理治疗比较
+EN: Conversational AI for University Student Mental Health: Relational Processes, Psychosocial Moderators, and Comparison with Face-to-Face Psychotherapy
+
+💡 面向大学生心理健康，比较对话式AI与面对面心理治疗的服务过程及效果，并考察关系建立和心理社会因素的调节作用；因缺少摘要，具体研究设计、样本与结果无法确定。
+
+📚 CHB · 2027 · 引用 0
+👤 Anat Shoshani, Ariel Kor
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>对话式 AI</category><category>心理健康</category><category>心理治疗</category><category>人机交互</category><category>对话式 AI</category><category>AI 助手</category><category>人机交互</category>
+    </item>    <item>
+      <title>AIDA：通过闭环规划统一多模态抑郁评估与干预</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44272</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44272</guid>
+      <description>📝 AIDA：通过闭环规划统一多模态抑郁评估与干预
+EN: AIDA: Unifying Multimodal Depression Assessment and Intervention through Closed-Loop Planning
+
+💡 AIDA融合面部、声音和语言线索评估抑郁严重度，依据用户关切、目标与行动意愿制定CBT干预，并在遇到障碍时闭环修订计划。其PHQ-8预测MAE为3.37，优于对比方法，还构建了含1292条决策轨迹的双语数据集与基准。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Yibo Wang, Jisheng Dang, Bimei Wang, Jingwen Zhao, Wenjun Ma
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.49588v1</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <category>情感计算</category><category>多模态交互</category><category>心理健康</category><category>个性化</category><category>多模态</category><category>对话式 AI</category><category>情感识别</category><category>智能体/Agent</category>
+    </item>    <item>
+      <title>语言模型角色即使人物—情境动态减弱仍能表达特质</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44269</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44269</guid>
+      <description>📝 语言模型角色即使人物—情境动态减弱仍能表达特质
+EN: Language model personas express traits despite attenuated person-situation dynamics
+
+💡 以600个身份型角色驱动11种模型变体，并与622名真人在62个匹配情境中比较。角色能体现人格差异，但状态范围更窄、更具社会期许性，随情境重构及个体反应性减弱，说明人格一致性不足以证明其可替代真人模拟异质行为。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Qingyue Cai, Xixian Yong, Jianxun Lian, Liming Jiang, Xiao Zhou
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.50055v1</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <category>用户研究方法</category><category>用户画像</category><category>行为模拟</category><category>心理测量</category><category>LLM</category><category>AI 用户画像</category><category>合成参与者</category><category>人格模拟</category>
+    </item>    <item>
+      <title>Whose Line Is It Anyway? LLM-Mediated Interaction Design in Dramamancer</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44267</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44267</guid>
+      <description>📝 Whose Line Is It Anyway? LLM-Mediated Interaction Design in Dramamancer
+
+💡 针对开放式LLM智能体轨迹难以预测和约束的问题，结合8个月公众部署日志、2个月参与式实践及7名作者经验，识别出人类叙事经LLM呈现时的解释不确定性。作者以确定性工具绕开不确定性，并调节所控内容的风格、范围与抽象层级，提示设计工具应支持行为理解和边界设定。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Shm Garanganao Almeda, Tiffany Wang, Nicholas Jennings, Hongwei Zhou, Yuqian Sun
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.50896v1</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>交互设计</category><category>创作者工具</category><category>LLM</category><category>智能体/Agent</category><category>GenAI</category><category>人机交互</category>
+    </item>    <item>
       <title>“我能创造任何东西”：氛围编程如何塑造与儿童共创的动态</title>
       <link>https://ur-ai-papers.vercel.app/papers/44228</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44228</guid>
@@ -26,6 +91,22 @@ AI 分: 5.0 / 领域分: 5.0
       <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
       <category>儿童</category><category>人机协作</category><category>共创设计</category><category>GenAI</category><category>自然语言编程</category><category>人机交互</category>
     </item>    <item>
+      <title>Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44227</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44227</guid>
+      <description>📝 Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions
+
+💡 分析两份公开日志中21,289次LLM智能体澄清提问及3,000余人回答，比较开发者、普通用户与Claude模拟者。真实用户常脱离预设菜单自行作答或放弃，而模拟者极少这样做，导致其过度选择首项；一旦进入菜单，模拟者与真人的选择接近，预测概率时更准确。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Zihan Chen, Di Zhu, Zixuan Li, Lei Nico Zheng
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.49042v1</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>对话式 AI</category><category>AI 助手</category><category>用户研究方法</category><category>人机交互(HCI)</category><category>LLM</category><category>智能体/Agent</category><category>对话式 AI</category><category>模拟用户</category>
+    </item>    <item>
       <title>脱欧营销：年轻选民参与欧盟公投的探索性研究</title>
       <link>https://ur-ai-papers.vercel.app/papers/44221</link>
       <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44221</guid>
@@ -40,6 +121,80 @@ EN: Marketing Brexit: An exploratory study of young voter engagement in relation
 AI 分: 3.0 / 领域分: 5.0</description>
       <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
       <category>政治营销</category><category>选民参与</category><category>社交媒体分析</category><category>用户画像</category><category>情感识别</category><category>自然语言处理</category>
+    </item>    <item>
+      <title>The human overload trap in AI-embedded work: calibrating AI intensity to employees’ information-processing capacity for organizational resilience</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44193</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44193</guid>
+      <description>📝 The human overload trap in AI-embedded work: calibrating AI intensity to employees’ information-processing capacity for organizational resilience
+
+💡 基于台湾半导体与精密机械业452家企业、2,034名员工的三期多来源问卷，以多层结构方程和响应面分析检验AI嵌入度、信息处理能力与组织韧性。AI嵌入既提升韧性，也经信息与沟通负荷产生反向间接效应；高嵌入、低能力企业陷入“人类过载陷阱”，支持性AI气候可缓解该路径。
+
+📚 BIT · 2026 · 引用 0
+👤 Kuo‐Ming Chu, Hui-Chun Chan
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI 采用</category><category>人机协作</category><category>认知负荷</category><category>组织韧性</category><category>人机协作</category><category>负责任 AI</category>
+    </item>    <item>
+      <title>考察IT身份认同及对人机AI混合体的信任对虚拟团队的影响</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44191</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44191</guid>
+      <description>📝 考察IT身份认同及对人机AI混合体的信任对虚拟团队的影响
+EN: Examining the effects of IT identity and trust in human-AI hybrids in virtual teams
+
+💡 聚焦虚拟团队中的人机混合协作，考察成员的IT认同及其对AI伙伴的信任如何影响协作态度与绩效，并关注如何降低跨地域协作中的不确定感。
+
+📚 BIT · 2025 · 引用 4
+👤 Denise J. McWilliams, Adriane B. Randolph, Reza Vaezi, Michelle Carter
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>信任</category><category>人机协作</category><category>虚拟团队</category><category>IT认同</category><category>人机协作</category><category>AI助手</category>
+    </item>    <item>
+      <title>真实驾驶条件下自动驾驶车辆用户对突发危险情境的感知风险与接受度</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44190</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44190</guid>
+      <description>📝 真实驾驶条件下自动驾驶车辆用户对突发危险情境的感知风险与接受度
+EN: Perceived risk and acceptance of automated vehicles users to unexpected hazard situations in real driving conditions
+
+💡 在真实驾驶中设置自动化车辆用户遭遇突发危险的场景，考察风险感知、技术接受与应对意愿之间的关系，识别异常事件对安全信任和交互设计的冲击。
+
+📚 BIT · 2025 · 引用 7
+👤 Elisa Pérez-Moreno, José E. Naranjo, María J. Hernández, Trinidad Ruíz, Alfredo Valle
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>感知风险</category><category>AI接受</category><category>自动驾驶</category><category>真实驾驶测试</category><category>自动驾驶</category><category>人机交互</category>
+    </item>    <item>
+      <title>不同视觉类型引导的范式界面对MI-BCI性能的影响</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44189</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44189</guid>
+      <description>📝 不同视觉类型引导的范式界面对MI-BCI性能的影响
+EN: The influence of paradigm interface guided by different visual types on MI-BCI performance
+
+💡 比较不同视觉类型引导的范式界面对运动想象脑机接口（MI-BCI）表现的影响，考察视觉提示与界面设计对用户控制效果的作用。
+
+📚 BIT · 2024 · 引用 3
+👤 Jiang Shao, Yuxin Bai, Jun Yao, Ying Zhang, Fangyuan Tian
+
+AI 分: 3.0 / 领域分: 4.0</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互(HCI)</category><category>可视化</category><category>脑机接口</category><category>脑机接口</category><category>人机交互</category>
+    </item>    <item>
+      <title>“他们没告诉我什么？”学习机器学习：新手面临的挑战解析</title>
+      <link>https://ur-ai-papers.vercel.app/papers/44183</link>
+      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44183</guid>
+      <description>📝 “他们没告诉我什么？”学习机器学习：新手面临的挑战解析
+EN: “What are they not telling me?” Learning machine learning: Understanding the challenges for novices
+
+💡 聚焦机器学习初学者在概念、工具与实践环节遇到的障碍，分析课程和同伴解释中容易被忽略的知识缺口，指出新手需要更循序渐进、显性化的教学支持。
+
+📚 IJHCS · 2025 · 引用 3
+👤 Robert Cinca, Enrico Costanza, Mirco Musolesi, Muna Alebri
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>新手学习</category><category>机器学习教育</category><category>学习障碍</category><category>机器学习</category>
     </item>    <item>
       <title>认知助手</title>
       <link>https://ur-ai-papers.vercel.app/papers/44182</link>
@@ -340,164 +495,6 @@ AI 分: 5.0 / 领域分: 4.0
 📄 PDF: https://arxiv.org/pdf/2612.45142v1</description>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI教育</category><category>学习成效</category><category>人机协作</category><category>AI依赖</category><category>GenAI</category><category>AI助手</category><category>人机协作</category>
-    </item>    <item>
-      <title>课堂视频分析中的人机协作：评估多模态大语言模型识别非言语行为的可行性与可用性</title>
-      <link>https://ur-ai-papers.vercel.app/papers/44076</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44076</guid>
-      <description>📝 课堂视频分析中的人机协作：评估多模态大语言模型识别非言语行为的可行性与可用性
-EN: Human-AI collaboration in classroom video analysis: evaluating the feasibility and usability of multimodal large language models for nonverbal behavior recognition
-
-💡 评估多模态大语言模型在课堂视频中识别非言语行为的可行性与可用性，并考察人机协作对教学分析效率和结果质量的支持。
-
-📚 BIT · 2026 · 引用 1
-👤 Yiqiu Zhou, Jina Kang, Ha Nguyen
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>可用性</category><category>多模态交互</category><category>人机协作</category><category>多模态</category><category>LLM</category><category>人机协作</category><category>人机交互</category>
-    </item>    <item>
-      <title>改善医患关系：在线医疗咨询中加强生成式人工智能（AI）工具整合的启示</title>
-      <link>https://ur-ai-papers.vercel.app/papers/44075</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44075</guid>
-      <description>📝 改善医患关系：在线医疗咨询中加强生成式人工智能（AI）工具整合的启示
-EN: Improving the doctor-patient relationship: insights from enhancing the integration of generative artificial intelligence (AI) tools in online medical consultation
-
-💡 探讨将生成式AI整合至在线医疗咨询的方式及其对医患关系的改善作用，关注AI在信息支持、沟通促进与信任构建中的应用。
-
-📚 BIT · 2026 · 引用 1
-👤 Minghuan Shou, Furong Jia, Ruihan Yang, Jie Yu
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <category>服务体验</category><category>医患沟通</category><category>人机交互(HCI)</category><category>信任</category><category>GenAI</category><category>AI 助手</category><category>人机协作</category>
-    </item>    <item>
-      <title>观察个人智能体的亲社会行为：对所有者福祉、亲社会意愿与自我感知的影响</title>
-      <link>https://ur-ai-papers.vercel.app/papers/44073</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44073</guid>
-      <description>📝 观察个人智能体的亲社会行为：对所有者福祉、亲社会意愿与自我感知的影响
-EN: Observing personal agents’ prosocial behaviors: Effects on owners’ well-being, prosocial willingness, and self-perception
-
-💡 考察个人智能体展现亲社会行为后，对其拥有者的幸福感、亲社会意愿与自我感知的影响，揭示代理行为如何通过观察效应塑造用户心理状态。
-
-📚 IJHCS · 2026 · 引用 0
-👤 Zicheng Zhu, Zimo Xia, Tianqi Song, Yugin Tan, Renwen Zhang
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>人机协作</category><category>伦理</category><category>用户画像</category><category>智能体/Agent</category><category>AI 助手</category><category>人机交互</category>
-    </item>    <item>
-      <title>大五人格特质与沟通技能：二语聊天机器人—人类互动中口语交际表现的预测因素</title>
-      <link>https://ur-ai-papers.vercel.app/papers/44040</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44040</guid>
-      <description>📝 大五人格特质与沟通技能：二语聊天机器人—人类互动中口语交际表现的预测因素
-EN: Big five personality traits and communication skills as the predictors of oral communication performance in chatbot-human interaction in a second language
-
-💡 以二语聊天机器人交互为场景，分析大五人格特质与沟通技能对口头沟通表现的预测作用，表明人格与沟通能力是影响用户互动表现的重要个体因素。
-
-📚 BIT · 2025 · 引用 2
-👤 Fidel Çakmak
-
-AI 分: 4.0 / 领域分: 5.0</description>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <category>用户画像</category><category>沟通能力</category><category>二语学习</category><category>人机交互(HCI)</category><category>对话式 AI</category><category>聊天机器人</category>
-    </item>    <item>
-      <title>数字安全警示中的共情生成式AI：在多情境风险下塑造保护性合规意向</title>
-      <link>https://ur-ai-papers.vercel.app/papers/44036</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44036</guid>
-      <description>📝 数字安全警示中的共情生成式AI：在多情境风险下塑造保护性合规意向
-EN: Empathetic generative AI in digital safety warnings: shaping protective compliance intention across multi-context risks
-
-💡 考察数字安全警示中，生成式AI的共情表达如何影响不同风险情境下的保护性遵从意愿；结果表明，共情式警示有助于促使用户采取防护行动。
-
-📚 IJHCS · 2027 · 引用 0
-👤 Yuyue Hao, Siqian He
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <category>数字安全</category><category>风险沟通</category><category>用户行为</category><category>情感计算</category><category>GenAI</category><category>情感计算</category><category>人机交互</category>
-    </item>    <item>
-      <title>AI建议改变政治选择，而人们仍将其视为自主选择</title>
-      <link>https://ur-ai-papers.vercel.app/papers/44009</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44009</guid>
-      <description>📝 AI建议改变政治选择，而人们仍将其视为自主选择
-EN: AI advice shifts political choices while people continue to experience them as their own
-
-💡 聚焦AI建议对政治选择及决策主观感受的影响，从选择变化与主观归属两个层面分析AI介入。结果表明，AI建议会改变人们的政治选择，但决策者仍将最终判断体验为自己的决定，揭示算法影响与感知自主性之间的张力。
-
-📚 CHB · 2026 · 引用 0
-👤 Esme Stanford-Durkin
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>AI辅助决策</category><category>政治行为</category><category>感知自主性</category><category>AI 决策支持</category><category>算法建议</category><category>人机交互</category>
-    </item>    <item>
-      <title>Auth2State：LLM 智能体记忆中的个性化隐私基准评测</title>
-      <link>https://ur-ai-papers.vercel.app/papers/44005</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44005</guid>
-      <description>📝 Auth2State：LLM 智能体记忆中的个性化隐私基准评测
-EN: Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory
-
-💡 面向LLM智能体记忆的个性化授权，构建含60个合成用户、491条事实和72次生命周期事件的Auth2State基准，审计授权判断、记忆存储及后续回答。九模型实验显示，模型能遵循明确授权，却难推断和持续维护；默认写入使Mem0隐私合规率下降37—57个百分点，到期记忆也可能继续泄露。
-
-📚 arXiv:cs.CR · 2026 · 引用 0
-👤 Haotian Chen
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.40465v1</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI治理</category><category>隐私</category><category>智能体</category><category>个性化</category><category>LLM</category><category>智能体/Agent</category><category>AI治理</category>
-    </item>    <item>
-      <title>面向手写大学英语写作的本地部署可验证AI反馈系统：设计与评估</title>
-      <link>https://ur-ai-papers.vercel.app/papers/44001</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44001</guid>
-      <description>📝 面向手写大学英语写作的本地部署可验证AI反馈系统：设计与评估
-EN: Design and Evaluation of an On-Premises Verifiable AI Feedback System for Handwritten College English Writing
-
-💡 为降低手写大学英语作文评估中的费用、评分不透明与数据风险，开发本地部署系统：视觉语言模型逐字转录，本地大语言模型按CET量规评分并生成双语纠错与练习，再经代码验证、名单核查和教师仲裁。六批808份提交实现当日反馈、近零边际成本，并拦截26.7%的记录中的幻觉引文；学生总体体验积极，但引导和移动端可用性仍待改善。
-
-📚 arXiv:cs.CL · 2026 · 引用 0
-👤 Baorong Huang
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.40355v1</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>教育科技</category><category>用户体验(UX)</category><category>AI治理</category><category>可用性</category><category>多模态</category><category>LLM</category><category>GenAI</category><category>本地部署</category>
-    </item>    <item>
-      <title>确定性设计：生产级对话式旅行智能体的构建与评估</title>
-      <link>https://ur-ai-papers.vercel.app/papers/44000</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/44000</guid>
-      <description>📝 确定性设计：生产级对话式旅行智能体的构建与评估
-EN: Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent
-
-💡 为降低生产旅行智能体的不确定性与业务错误，重构为“LLM理解意图并生成回复、代码依据类型化数据决定金额、筛选、地图与保存”的确定性架构，并采用离线测试、黄金案例、模拟旅客和真实会话四层评测。308项修复中80%仅改代码；模拟评测确认121项真实缺陷，也揭示评审模型视野不足和数据过期会扭曲结论。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Anantharaman Janakiraman
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.40356v1</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>对话式AI</category><category>智能体</category><category>服务设计</category><category>软件工程</category><category>对话式 AI</category><category>LLM</category><category>智能体/Agent</category><category>人机交互</category>
-    </item>    <item>
-      <title>Domo：AI 介导亲子协作下 ADHD 儿童常规管理的规划、追踪与反思支架</title>
-      <link>https://ur-ai-papers.vercel.app/papers/43997</link>
-      <guid isPermaLink="true">https://ur-ai-papers.vercel.app/papers/43997</guid>
-      <description>📝 Domo：AI 介导亲子协作下 ADHD 儿童常规管理的规划、追踪与反思支架
-EN: Domo: Scaffolding Routine Management for Children with ADHD through AI-mediated Child-Parent Collaboration on Planning, Tracking, and Reflection
-
-💡 面向ADHD儿童与家长开发AI介导的Domo，以规划、追踪和联合复盘支持家庭日常管理。16对亲子三周部署显示，儿童自我效能、独立性和例程投入提升，症状减少；家长更理解儿童挑战并校准期待。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Yoon Jeong Cha, Sang Won Lee, Sun Young Park, Kyungah Lee, Young-Ho Kim
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.40436v1</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互(HCI)</category><category>用户体验(UX)</category><category>儿童/老人/无障碍</category><category>人机协作</category><category>智能体/Agent</category><category>AI 助手</category><category>人机协作</category>
     </item>
   </channel>
 </rss>
